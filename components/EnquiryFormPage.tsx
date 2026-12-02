@@ -151,7 +151,7 @@ const EnquiryFormPage: React.FC = () => {
     const newErrors: FormErrors = {};
     let isValid = true;
 
-    if (formData.exhibit_country.length === 0) {
+    if (targetEvent !== 'india' && formData.exhibit_country.length === 0) {
       newErrors.exhibit_country = 'Please select at least one exhibit location';
       isValid = false;
     }
@@ -545,7 +545,11 @@ const EnquiryFormPage: React.FC = () => {
               {/* Exhibit Country Checkboxes */}
               <div className="space-y-3 pt-2 border-t border-archive-charcoal/10">
                 <h2 className="text-[17px] font-semibold text-archive-charcoal pt-2">
-                  {targetEvent ? 'Selected event edition:*' : 'Select exhibit country:*'}
+                  {targetEvent === 'india'
+                    ? 'Selected event edition (Optional):'
+                    : targetEvent
+                    ? 'Selected event edition:*'
+                    : 'Select exhibit country:*'}
                 </h2>
                 <div className={`grid gap-3 ${targetEvent ? 'grid-cols-1 max-w-md' : 'grid-cols-1 sm:grid-cols-2 md:grid-cols-4'}`}>
                   {EXHIBIT_LOCATIONS.map((loc) => {
@@ -569,7 +573,7 @@ const EnquiryFormPage: React.FC = () => {
                             value={loc.value}
                             checked={isChecked}
                             onChange={handleInputChange}
-                            disabled={!!targetEvent}
+                            disabled={!!targetEvent && targetEvent !== 'india'}
                             className="w-4 h-4 accent-archive-clay rounded cursor-pointer mt-1"
                           />
                         </div>
