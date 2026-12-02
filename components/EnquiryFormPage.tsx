@@ -92,7 +92,7 @@ const EnquiryFormPage: React.FC = () => {
 
   const [formData, setFormData] = useState<FormDataState>({
     exhibit_type: isSponsorEnquiry ? 'I would like to be one of the Sponsor' : 'I would like to Exhibit',
-    exhibit_country: targetEvent ? [getEventCountry(targetEvent)] : ['Sri Lanka'],
+    exhibit_country: targetEvent === 'india' ? [] : targetEvent ? [getEventCountry(targetEvent)] : ['Sri Lanka'],
     fname: '',
     designation: '',
     organisation: '',
@@ -122,7 +122,7 @@ const EnquiryFormPage: React.FC = () => {
     if (targetEvent) {
       setFormData((prev) => ({
         ...prev,
-        exhibit_country: [getEventCountry(targetEvent)],
+        exhibit_country: targetEvent === 'india' ? [] : [getEventCountry(targetEvent)],
       }));
     }
   }, [targetEvent]);
@@ -322,7 +322,7 @@ const EnquiryFormPage: React.FC = () => {
         });
         setFormData({
           exhibit_type: isSponsorEnquiry ? 'I would like to be one of the Sponsor' : 'I would like to Exhibit',
-          exhibit_country: targetEvent ? [getEventCountry(targetEvent)] : ['Sri Lanka'],
+          exhibit_country: targetEvent === 'india' ? [] : targetEvent ? [getEventCountry(targetEvent)] : ['Sri Lanka'],
           fname: '',
           designation: '',
           organisation: '',
