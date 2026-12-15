@@ -6,7 +6,6 @@ import { useNavigate } from 'react-router-dom';
 interface HeroEventCard {
   id: string;
   title: string;
-  edition: string;
   date: string;
   location: string;
   venue: string;
@@ -23,7 +22,6 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   {
     id: 'ex-bg',
     title: 'INTEX Bangladesh',
-    edition: '17th Edition',
     date: '22-23-24 June, 2027',
     location: 'Dhaka, Bangladesh',
     venue: 'ICCB, Dhaka',
@@ -34,7 +32,6 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   {
     id: 'ex-sl',
     title: 'INTEX Sri Lanka',
-    edition: '17th Edition',
     date: '4-5-6 August, 2027',
     location: 'Colombo, Sri Lanka',
     venue: 'BMICH, Colombo',
@@ -44,7 +41,6 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   {
     id: 'ex-in',
     title: 'INTEX India',
-    edition: '17th Edition',
     date: 'Dates & Venue Announcing Soon',
     location: '',
     venue: '',
@@ -55,7 +51,6 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
 const ASEAN_EVENT: HeroEventCard = {
   id: 'ex-id',
   title: 'INTEX Indonesia',
-  edition: '1st Edition',
   date: '11-12-13 November, 2027',
   location: 'Jakarta, Indonesia',
   venue: 'JICC, Jakarta',
@@ -84,10 +79,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
       }`}
     >
       <div className="space-y-3.5">
-        <div className="flex items-center justify-between gap-2">
-          <span className="inline-block whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-clay/15 group-hover:bg-archive-clay/25 text-archive-clay text-[10px] font-black uppercase tracking-wider transition-colors">
-            {ev.edition}
-          </span>
+        <div className="flex items-center justify-end gap-2">
           {ev.featured ? (
             <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-[10px] font-black uppercase tracking-wider transition-colors">
               <span className="relative flex w-1.5 h-1.5">
