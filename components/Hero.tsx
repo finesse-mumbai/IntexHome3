@@ -74,9 +74,8 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
   return (
     <div
       onClick={() => onOpen(ev.route)}
-      className={`group relative h-full cursor-pointer rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-6 transition-all duration-300 hover:-translate-y-1 shadow-[0_8px_30px_-12px_rgba(47,44,44,0.25)] hover:shadow-2xl ${
-        dark ? 'bg-archive-charcoal hover:bg-[#3a3636]' : 'bg-white/50 backdrop-blur-xl hover:bg-archive-charcoal'
-      }`}
+      className={`group relative h-full cursor-pointer rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-6 transition-all duration-300 hover:-translate-y-1 shadow-[0_8px_30px_-12px_rgba(47,44,44,0.25)] hover:shadow-2xl ${dark ? 'bg-archive-charcoal hover:bg-[#3a3636]' : 'bg-white/50 backdrop-blur-xl hover:bg-archive-charcoal'
+        }`}
     >
       <div className="space-y-3.5">
         <div className="flex items-center justify-end gap-2">
@@ -126,13 +125,12 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
             e.stopPropagation();
             onOpen(ev.route);
           }}
-          className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider transition-colors ${
-            ev.featured
-              ? 'bg-archive-clay text-white group-hover:bg-white group-hover:text-archive-charcoal'
-              : dark
+          className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider transition-colors ${ev.featured
+            ? 'bg-archive-clay text-white group-hover:bg-white group-hover:text-archive-charcoal'
+            : dark
               ? 'bg-white text-archive-charcoal group-hover:bg-archive-clay group-hover:text-white'
               : 'bg-white/80 text-archive-charcoal group-hover:bg-archive-clay group-hover:text-white'
-          }`}
+            }`}
         >
           View Details
         </button>
@@ -197,8 +195,7 @@ const Hero: React.FC = () => {
             className="flex flex-col items-center gap-6 text-center"
           >
             <p className="max-w-2xl text-sm sm:text-base md:text-lg font-medium leading-relaxed text-archive-charcoal/75">
-              The premier international textile &amp; apparel sourcing shows, connecting global suppliers with
-              serious buyers across South Asia and ASEAN.
+              The Premier International Textile Sourcing Shows, Connecting Global Suppliers with Professional Buyers across South Asia and ASEAN.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
