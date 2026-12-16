@@ -384,8 +384,8 @@ const EnquiryFormPage: React.FC = () => {
       id: 'in',
       value: 'India',
       label: 'Intex India',
-      dates: '03-04-05 December, 2026',
-      venue: 'Announcing Soon'
+      dates: '',
+      venue: 'Dates & Venue Announcing Soon'
     },
     {
       id: 'id',
@@ -577,9 +577,11 @@ const EnquiryFormPage: React.FC = () => {
                             className="w-4 h-4 accent-archive-clay rounded cursor-pointer mt-1"
                           />
                         </div>
-                        <span className="text-xs text-archive-clay font-medium">
-                          [{loc.dates}]
-                        </span>
+                        {loc.dates && (
+                          <span className="text-xs text-archive-clay font-medium">
+                            [{loc.dates}]
+                          </span>
+                        )}
                         {loc.venue && (
                           <span className="text-[11px] text-archive-charcoal/60 mt-1">
                             {loc.venue}

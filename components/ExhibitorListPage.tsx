@@ -26,8 +26,8 @@ const SHOWS = [
     name: 'Intex India',
     location: 'Announcing Soon',
     status: 'Upcoming',
-    year: '2026',
-    date: '03-05 December',
+    year: '',
+    date: 'Announcing Soon',
     pdf: null
   }
 ];
