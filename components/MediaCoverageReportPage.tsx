@@ -12,6 +12,8 @@ interface MediaReport {
 }
 
 const REPORTS_DATA: MediaReport[] = [
+  { id: 'REP_SL_26', event: 'Intex Sri Lanka', year: '2026', title: 'Media Coverage Report - 2026', fileSize: '5.79 MB', url: '/assets/intex-srilanka/pdf/media-coverage-intex-srilanka-2026.pdf' },
+  { id: 'REP_BD_26', event: 'Intex Bangladesh', year: '2026', title: 'Media Coverage Report - 2026', fileSize: '3.74 MB', url: '/assets/intex-bangladesh/pdf/media-coverage-intex-bangladesh-2026.pdf' },
   { id: 'REP_BD_25', event: 'Intex Bangladesh', year: '2025', title: 'Media Coverage Report - 2025', fileSize: '23.4 MB', url: '/assets/pdf/Intex-Bangladesh-Media-Coverage-2025.pdf' },
   { id: 'REP_SL_25', event: 'Intex Sri Lanka', year: '2025', title: 'Media Coverage Report - 2025', fileSize: '14.2 MB', url: '/assets/pdf/Intex-Sri-Lanka-Media-Coverage-2025.pdf' },
   { id: 'REP_BD_24', event: 'Intex Bangladesh', year: '2024', title: 'Media Coverage Report - 2024', fileSize: '8.5 MB', url: '/assets/pdf/Intex-Bangladesh-Media-Coverage-2024.pdf' },
