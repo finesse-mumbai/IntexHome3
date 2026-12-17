@@ -34,7 +34,7 @@ interface ContactPerson {
 
 interface FactsheetItem {
   id: string;
-  countryCode: 'BD' | 'SL' | 'IN';
+  countryCode: 'BD' | 'SL' | 'IN' | 'ID';
   name: string;
   edition: string;
   logo: string;
@@ -148,6 +148,79 @@ const FACTSHEET_DATA: FactsheetItem[] = [
       { date: '04 August', day: 'Wednesday', hours: '10.00 a.m. - 7.00 p.m.' },
       { date: '05 August', day: 'Thursday', hours: '10.00 a.m. - 7.00 p.m.' },
       { date: '06 August', day: 'Friday', hours: '10.00 a.m. - 6.00 p.m.' }
+    ],
+    highlights: [
+      'Grand Opening Ceremony',
+      'Country Pavilions',
+      'Domestic + International Exhibitors',
+      'Innovation & Trends Showcase',
+      'Interactive Business Forum Seminar Series',
+      'Textile Fashion Week',
+      'Buyer Delegations + International Hosted Buyers',
+      'Networking Reception',
+      'Trade Media Corner',
+      'VIP Platinum Lounge for B2B Meetings'
+    ],
+    countries: [
+      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia', 
+      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey', 
+      'Italy', 'UK', 'Egypt', 'USA', 'and more...'
+    ],
+    categories: [
+      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics', 
+      'Clothing Accessories', 'Design Studios', 'Trends & Fashion Forecasters', 'Allied Services', 'and more...'
+    ],
+    buyerProfiles: [
+      'Apparel Manufacturers',
+      'Apparel Exporters',
+      'Apparel Brands',
+      'Buying Houses & International Sourcing Offices',
+      'Buying Agents',
+      'Fashion Labels',
+      'Design Studios',
+      'Fashion Designers',
+      'Importers, Distributors & Wholesalers',
+      'Intimate & Undergarments Brands',
+      'Textile Manufacturers & Exporters',
+      'Government & Trade Body Representatives',
+      'Apparel Retailers & E-tailers',
+      'Sales & Marketing Consultants',
+      'Textile Trading Houses and more'
+    ],
+    formatRules: [
+      'Business to Business (B2B)',
+      'For Trade Visitors with a Valid Business Card (By pre-registration online & on-site registration)',
+      'Rights of Admission Reserved',
+      'No Registration Fees',
+      'Entry below 18 years will not be permitted'
+    ],
+    boothContacts: [
+      { name: 'Marian Freiter', phone: '+91 8007525035' },
+      { name: 'Prashant Savle', phone: '+91 7977343487' }
+    ],
+    showContacts: [
+      { name: 'Zahir Merchant', phone: '+91 7506028359' }
+    ],
+    email: 'intexfair@worldexindia.com'
+  },
+  {
+    id: 'FS_ID_01',
+    countryCode: 'ID',
+    name: 'Intex Indonesia',
+    edition: '1st Edition',
+    logo: 'https://sl.intexsouthasia.com/_next/image?url=%2Fassets%2Fimg%2Forgi.png&w=384&q=75',
+    theme: 'The Premier International Textile Sourcing Show of South Asia',
+    date: '1st Edition · 11-12-13 November, 2027',
+    time: '10:00 AM - 07:00 PM',
+    venue: 'JICC, Jakarta',
+    venueFull: 'Jakarta International Convention Center (JICC), Jakarta',
+    website: 'www.intexworldexpo.com',
+    pdfUrl: 'https://sl.intexsouthasia.com/assets/pdf/Brochure.pdf',
+    regUrl: '/buyer-registration?country=id',
+    timings: [
+      { date: '11 November', day: 'Thursday', hours: '10.00 a.m. - 7.00 p.m.' },
+      { date: '12 November', day: 'Friday', hours: '10.00 a.m. - 7.00 p.m.' },
+      { date: '13 November', day: 'Saturday', hours: '10.00 a.m. - 6.00 p.m.' }
     ],
     highlights: [
       'Grand Opening Ceremony',
@@ -325,6 +398,16 @@ const FactsheetPage: React.FC = () => {
               Sri Lanka
             </button>
             <button
+              onClick={() => setSelectedTab('ID')}
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
+                selectedTab === 'ID'
+                  ? 'bg-archive-clay text-white shadow-md'
+                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+              }`}
+            >
+              Indonesia
+            </button>
+            <button
               onClick={() => setSelectedTab('IN')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
                 selectedTab === 'IN'
@@ -405,7 +488,7 @@ const FactsheetPage: React.FC = () => {
                       REGISTER NOW <ArrowUpRight size={14} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                     </a>
                     <a
-                      href={`#enquiry-form?event=${item.countryCode === 'BD' ? 'bangladesh' : item.countryCode === 'SL' ? 'srilanka' : 'india'}`}
+                      href={`#enquiry-form?event=${item.countryCode === 'BD' ? 'bangladesh' : item.countryCode === 'SL' ? 'srilanka' : item.countryCode === 'ID' ? 'indonesia' : 'india'}`}
                       className="w-full bg-archive-charcoal text-white py-4 px-6 text-[12px] font-black tracking-[0.21em] hover:bg-archive-clay transition-all flex items-center justify-between group/btn shadow-md uppercase"
                     >
                       EXHIBIT ENQUIRY <ArrowUpRight size={14} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
