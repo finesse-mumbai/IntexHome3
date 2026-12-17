@@ -177,10 +177,12 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
       );
     }
 
+    const regionRank = (r: string) => (r === 'SL' ? 0 : r === 'BD' ? 1 : 2);
     return combined.sort((a, b) => {
-      const yearA = a.id.includes('2025') ? 2025 : 2024;
-      const yearB = b.id.includes('2025') ? 2025 : 2024;
-      return yearB - yearA;
+      const yearA = parseInt(a.id.match(/\d{4}/)?.[0] || '0', 10);
+      const yearB = parseInt(b.id.match(/\d{4}/)?.[0] || '0', 10);
+      if (yearB !== yearA) return yearB - yearA;
+      return regionRank(a.regionKey) - regionRank(b.regionKey);
     });
   }, [region]);
 
@@ -237,10 +239,12 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
       );
     }
 
+    const regionRank = (r: string) => (r === 'SL' ? 0 : r === 'BD' ? 1 : 2);
     return combined.sort((a, b) => {
-      const yearA = a.id.includes('2025') ? 2025 : 2024;
-      const yearB = b.id.includes('2025') ? 2025 : 2024;
-      return yearB - yearA;
+      const yearA = parseInt(a.id.match(/\d{4}/)?.[0] || '0', 10);
+      const yearB = parseInt(b.id.match(/\d{4}/)?.[0] || '0', 10);
+      if (yearB !== yearA) return yearB - yearA;
+      return regionRank(a.regionKey) - regionRank(b.regionKey);
     });
   }, [region]);
 

@@ -20,6 +20,15 @@ const ShramanjiIndustries = "/assets/img/exhibitortestinomial/SL/Shramanji-Indus
 const LiJunTextile = "/assets/img/exhibitortestinomial/SL/LiJunTextile.png";
 const ABPF = "/assets/img/exhibitortestinomial/SL/ABPF.png";
 
+// Sri Lanka 2026 Exhibitor Images (Local Verified)
+const WINTEX2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/WINTEX.png";
+const JAY2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/jayjay.png";
+const SinaPataruna2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/SinaPataruna.png";
+const OWNWAY2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/OWNWAY.png";
+const SQUARE2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/SQUARECORP.png";
+const jayashreetextile2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/jayashreetextile.png";
+const SUZHOUCOLORFULFISHTEXTILE2026 = "/assets/intex-srilanka/img/exhibitortestinomial/2026/SUZHOUCOLORFULFISHTEXTILE.png";
+
 export const exhibitorstestBD = {
   2024: [
     {
@@ -206,6 +215,57 @@ export const exhibitorstestSL = {
       designation: "Linda Chuai, Phoenix Flame Holdings LTD,",
       compnay: 'China',
       para: "This is our first time here, and we hope to connect with the right customers in Sri Lanka. I am very pleased to have chosen this exhibition, as I have heard a lot of good things about it. This exhibition is truly excellent, and I wish it great success. I believe it will help Chinese companies, as well as fabric and accessories suppliers, to find the right customers here. Thank you",
+      video: "",
+    },
+  ],
+  2026: [
+    {
+      Img: WINTEX2026,
+      designation: "WINTEX CHEMICAL (PVT) LTD, Bora Aytekin",
+      compnay: "Sri Lanka",
+      para: "We have been doing business in Sri Lanka for more than 20 years, and Intex Inmac is a great venue for us to meet our customers. Here, customers are more relaxed and open-minded, allowing us to discuss new projects as well as business. We had many visitors and are considering committing to the next edition with our partner.",
+      video: "",
+    },
+    {
+      Img: JAY2026,
+      designation: "JAY JAY CORPORATION, CHANDIMA MENDIS",
+      compnay: "Korea",
+      para: "We started operations in 2023, so Intex Inmac was the ideal chance for us to do some advertising and create brand awareness. The response from buyers has been very good, with factories and brands visiting us and showing interest in our products. Having Intex and Inmac at one venue gives us more exposure and more chances to showcase our products to customers.",
+      video: "",
+    },
+    {
+      Img: SinaPataruna2026,
+      designation: "PT Sina Pataruna, Glen Go",
+      compnay: "Indonesia",
+      para: "We always receive a good response at Intex Sri Lanka. While we have existing customers, we are looking to connect with more garment factories. As buyers are increasingly focusing on green and sustainable solutions, our certifications make us well-suited to meet their requirements. Overall, the response and engagement have been very positive.",
+      video: "",
+    },
+    {
+      Img: OWNWAY2026,
+      designation: "OWN WAY, LING CHIEN",
+      compnay: "Taiwan (ROC)",
+      para: "This is our second time joining Intex Sri Lanka, and we are happy to be back. We are excited to reconnect with the old buyers we met last year and meet new potential customers this year. We are also glad to have the chance to showcase our latest collection and build stronger partnerships in the Sri Lankan market.",
+      video: "",
+    },
+    {
+      Img: SQUARE2026,
+      designation: "SQUARE CORPORATION, Nitika Mahajan",
+      compnay: "India",
+      para: "Sri Lanka is a very niche and highly value-added market, with garment manufacturers working with prestigious global brands. For us as fabric manufacturers and spinners, building associations with Sri Lankan manufacturers is very enriching. Intex is a great platform for us. The footfall has been very good, and our discussions with important buyers have been very fruitful.",
+      video: "",
+    },
+    {
+      Img: jayashreetextile2026,
+      designation: "Akash Deep Goyal, Grasim Industries Ltd - Jayashree Textile",
+      compnay: "India",
+      para: "Sri Lanka is a very important market for us as one of the largest garment manufacturers. We exhibited to present our range of wool yarn, wool worsted yarn, linen yarns and linen fabrics, using completely natural fibers. We have received very good interest from buyers who find our products relevant to the coming industry as a sustainable powerhouse.",
+      video: "",
+    },
+    {
+      Img: SUZHOUCOLORFULFISHTEXTILE2026,
+      designation: "SUZHOU COLORFUL FISH TEXTILE CO LTD",
+      compnay: "China",
+      para: "This is our first time at Intex Sri Lanka, and it has been a great experience. We’ve met many professional buyers and seen strong sourcing activity. Buyers have shown great interest in our products, selected high-quality samples, and we have already started building strong business relationships with them.",
       video: "",
     },
   ],

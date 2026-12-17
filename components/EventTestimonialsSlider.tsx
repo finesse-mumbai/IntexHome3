@@ -116,7 +116,15 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
       );
     }
 
-    return list.sort((a, b) => Number(b.year) - Number(a.year));
+    const regionRank = (showName: string) => {
+      const upper = showName.toUpperCase();
+      return upper.includes('SRI LANKA') ? 0 : upper.includes('BANGLADESH') ? 1 : 2;
+    };
+    return list.sort((a, b) => {
+      const yearDiff = Number(b.year) - Number(a.year);
+      if (yearDiff !== 0) return yearDiff;
+      return regionRank(a.showName) - regionRank(b.showName);
+    });
   }, [region]);
 
   const filteredItems = useMemo(() => {

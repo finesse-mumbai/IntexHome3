@@ -17,6 +17,91 @@ interface Testimonial {
 }
 
 const TESTIMONIALS_CONTENT: Testimonial[] = [
+  // SRI LANKA 2026
+  {
+    id: 'ET_SL_26_01',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/WINTEX.png',
+    name: 'Bora Aytekin',
+    designation: 'Representative',
+    company: 'WINTEX CHEMICAL (PVT) LTD',
+    country: 'Sri Lanka',
+    message: "We have been doing business in Sri Lanka for more than 20 years, and Intex Inmac is a great venue for us to meet our customers. Here, customers are more relaxed and open-minded, allowing us to discuss new projects as well as business. We had many visitors and are considering committing to the next edition with our partner.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_02',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/jayjay.png',
+    name: 'CHANDIMA MENDIS',
+    designation: 'Representative',
+    company: 'JAY JAY CORPORATION',
+    country: 'Korea',
+    message: "We started operations in 2023, so Intex Inmac was the ideal chance for us to do some advertising and create brand awareness. The response from buyers has been very good, with factories and brands visiting us and showing interest in our products. Having Intex and Inmac at one venue gives us more exposure and more chances to showcase our products to customers.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_03',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/SinaPataruna.png',
+    name: 'Glen Go',
+    designation: 'Representative',
+    company: 'PT Sina Pataruna',
+    country: 'Indonesia',
+    message: "We always receive a good response at Intex Sri Lanka. While we have existing customers, we are looking to connect with more garment factories. As buyers are increasingly focusing on green and sustainable solutions, our certifications make us well-suited to meet their requirements. Overall, the response and engagement have been very positive.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_04',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/OWNWAY.png',
+    name: 'LING CHIEN',
+    designation: 'Representative',
+    company: 'OWN WAY',
+    country: 'Taiwan (ROC)',
+    message: "This is our second time joining Intex Sri Lanka, and we are happy to be back. We are excited to reconnect with the old buyers we met last year and meet new potential customers this year. We are also glad to have the chance to showcase our latest collection and build stronger partnerships in the Sri Lankan market.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_05',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/SQUARECORP.png',
+    name: 'Nitika Mahajan',
+    designation: 'Representative',
+    company: 'SQUARE CORPORATION',
+    country: 'India',
+    message: "Sri Lanka is a very niche and highly value-added market, with garment manufacturers working with prestigious global brands. For us as fabric manufacturers and spinners, building associations with Sri Lankan manufacturers is very enriching. Intex is a great platform for us. The footfall has been very good, and our discussions with important buyers have been very fruitful.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_06',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/jayashreetextile.png',
+    name: 'Akash Deep Goyal',
+    designation: 'Representative',
+    company: 'Grasim Industries Ltd - Jayashree Textile',
+    country: 'India',
+    message: "Sri Lanka is a very important market for us as one of the largest garment manufacturers. We exhibited to present our range of wool yarn, wool worsted yarn, linen yarns and linen fabrics, using completely natural fibers. We have received very good interest from buyers who find our products relevant to the coming industry as a sustainable powerhouse.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
+  {
+    id: 'ET_SL_26_07',
+    logo: '/assets/intex-srilanka/img/exhibitortestinomial/2026/SUZHOUCOLORFULFISHTEXTILE.png',
+    name: 'Representative',
+    designation: 'Management',
+    company: 'SUZHOU COLORFUL FISH TEXTILE CO LTD',
+    country: 'China',
+    message: "This is our first time at Intex Sri Lanka, and it has been a great experience. We’ve met many professional buyers and seen strong sourcing activity. Buyers have shown great interest in our products, selected high-quality samples, and we have already started building strong business relationships with them.",
+    showName: 'Intex Sri Lanka',
+    year: 2026,
+    region: 'SRI LANKA'
+  },
   // BANGLADESH
   {
     id: 'ET_BD_01',
@@ -243,17 +328,24 @@ const ExhibitorsTestimonialPage: React.FC = () => {
   const [filterYear, setFilterYear] = useState('ALL');
 
   const filteredData = useMemo(() => {
+    const regionRank = (r: string) => {
+      const upper = r.toUpperCase();
+      return upper === 'SRI LANKA' ? 0 : upper === 'BANGLADESH' ? 1 : 2;
+    };
     return TESTIMONIALS_CONTENT.filter(item => {
       const locationMatch = filterLocation === 'ALL' || item.region.toUpperCase() === filterLocation;
       const yearMatch = filterYear === 'ALL' || item.year.toString() === filterYear;
       return locationMatch && yearMatch;
+    }).sort((a, b) => {
+      if (b.year !== a.year) return b.year - a.year;
+      return regionRank(a.region) - regionRank(b.region);
     });
   }, [filterLocation, filterYear]);
 
 
 
-  const locations = ['ALL', 'BANGLADESH', 'SRI LANKA'];
-  const years = ['ALL', '2025', '2024'];
+  const locations = ['ALL', 'SRI LANKA', 'BANGLADESH'];
+  const years = ['ALL', '2026', '2025', '2024'];
 
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">

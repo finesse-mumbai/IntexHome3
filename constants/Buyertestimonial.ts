@@ -16,6 +16,13 @@ const mas = "https://sl.intexsouthasia.com/assets/img/testimonials/buyer-testimo
 const sigma = "https://sl.intexsouthasia.com/assets/img/testimonials/buyer-testimonials/sigma.png";
 const intexlogo = "https://sl.intexsouthasia.com/assets/img/Download-Logo.png";
 
+// Sri Lanka 2026 Buyer Images (Local Verified)
+const amirul2026 = "/assets/intex-srilanka/img/buyertestinomial/buyers-testimonial-26/amirul-islam.png";
+const ananda2026 = "/assets/intex-srilanka/img/buyertestinomial/buyers-testimonial-26/ananda-sirisena.png";
+const forhad2026 = "/assets/intex-srilanka/img/buyertestinomial/buyers-testimonial-26/forhad-hossain.png";
+const lucy2026 = "/assets/intex-srilanka/img/buyertestinomial/buyers-testimonial-26/lucy-merrin.png";
+const sachini2026 = "/assets/intex-srilanka/img/buyertestinomial/buyers-testimonial-26/sachini-mikra-maharashi.png";
+
 export const buyertestBD = {
   2024: [
     {
@@ -158,6 +165,50 @@ export const buyertestSL = {
       designation: "Ishara Wijemanne, Head of Marketing and Sales, Garment Services Ltd, Sri Lanka",
       compnay: "Ishara Wijemanne",
       para: "I am here to look at the new fabrics, it’s really nice to have an exhibition like this for us to see what’s happening in the textile world. Having an exhibition of this scale, with all the amazing suppliers here, is fantastic. Thank you.",
+      video: ""
+    }
+  ],
+  2026: [
+    {
+      Img: amirul2026,
+      designation: "Amirul Islam, General Manager - Operation",
+      compnay: "Pantex Dress Ltd. (Bangladesh)",
+      para: "We had a fantastic experience at Intex Sri Lanka 2026. Our main interest was yarn sourcing and machinery, and we also found some fabrics. The yarn prices are competitive, and we are negotiating for future business. We liked the environment, people, behaviour and culture, and we look forward to future editions.",
+      video: ""
+    },
+    {
+      Img: ananda2026,
+      designation: "Ananda Sirisena, Rm Holdings Ltd – Sri Lanka",
+      compnay: "Rm Holdings Ltd – Sri Lanka",
+      para: "Intex is very useful for Sri Lankan textile and garment manufacturers. We are looking for cotton and synthetic fabrics, new qualities, techniques and a wide variety of products. Since our local sources are limited, Intex gives us a great opportunity to explore new fabric qualities at competitive prices and develop new garments.",
+      video: ""
+    },
+    {
+      Img: forhad2026,
+      designation: "Forhad Hossain, Head Of Business Development & Owner",
+      compnay: "JBCI APPAREL EXCHANGE (Bangladesh)",
+      para: "I'm here to source fabrics and accessories at Intex Sri Lanka. I attended Intex Bangladesh in 2022 and have now come to the Colombo fair. We found a lot of fabrics that match our requirements, and I believe we can benefit greatly from this exhibition. This is my first time in Sri Lanka, and I'm impressed by the good environment. Thank you to Intex for inviting us.",
+      video: ""
+    },
+    {
+      Img: lucy2026,
+      designation: "Lucy Merrin, Next Sourcing – United Kingdom",
+      compnay: "Next Sourcing – United Kingdom",
+      para: "This is our third year coming to Intex Sri Lanka, and we always find it great for building relationships and networking with Sri Lankan and international suppliers. It’s really great for Sri Lanka and one of the key events of the year for us.",
+      video: ""
+    },
+    {
+      Img: intexlogo,
+      designation: "Manish Gangwani, Partner",
+      compnay: "Manjay International FZCO (UAE)",
+      para: "Intex Sri Lanka has been a wonderful experience for us. We are one of the biggest wholesalers in Dubai, and this was our first visit. We explored around 10 exhibitors and found a wide range of fabrics, including knitting and shirting items suitable for our market. Intex is an excellent platform to connect with manufacturers and explore future business opportunities.",
+      video: ""
+    },
+    {
+      Img: sachini2026,
+      designation: "Sachini Mikra Maharashi, Senior Business Analyst",
+      compnay: "Panty Promise LLC (USA)",
+      para: "I'm representing a US-based brand in Sri Lanka, where we are doing manufacturing. This is my second time participating in Intex and InMac. I learned a lot in terms of knowledge and got many of my suppliers from Intex. Now we have a strong supplier range for our business.",
       video: ""
     }
   ]
