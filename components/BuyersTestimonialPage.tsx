@@ -163,6 +163,59 @@ const BUYERS_TESTIMONIALS: BuyerTestimonial[] = [
     showCountry: 'Sri Lanka',
     year: 2025
   },
+  // Bangladesh 2025 Records
+  {
+    id: 'BT_BD_25_01',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Gardin',
+    designation: 'Manager',
+    company: 'Artextile',
+    country: 'Spain',
+    message: "We are based in Spain our company name is Artextile our company is into garments and purchasing fancy yarns, we are here to check some new innovations of yarn do the sourcing of new supplier. we are finding many interesting things that will be helpful for our business we are happy to be here at Intex.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2025
+  },
+  {
+    id: 'BT_BD_25_02',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Jan Russell',
+    designation: 'Country Manager',
+    company: 'Sports Group',
+    country: 'Denmark',
+    message: "We are a sportswear company based in Denmark, and we’re here at Intex to explore performance fabrics, synthetics, and discover new fabric suppliers. During the exhibition, we connected with several promising suppliers primarily from India with whom we are looking to establish future collaborations. I came across some truly innovative materials and concepts this year. We attend Intex every year, and it continues to be a valuable platform for us. Thank you, Intex, for inviting us and for consistently creating such an impactful event.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2025
+  },
+  {
+    id: 'BT_BD_25_03',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Md. Janib ul Haq',
+    designation: 'DGM R&D',
+    company: 'FCIBD LTD (Fashion Club International)',
+    country: 'Bangladesh',
+    message: "It’s a good initiative by Intex to organize such exhibitions. Events like these bring together a wide range of exhibitors showcasing innovation and the latest developments in the industry. One of the key advantages is the opportunity to discover new technologies and sourcing solutions. For those looking to build or strengthen their supply chains, this exhibition offers a valuable platform. Often, sourcing certain raw materials or specialized fabrics can be challenging—but here, we find all the suppliers under one roof, making the process much more efficient and beneficial for us.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2025
+  },
+  {
+    id: 'BT_BD_25_04',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Tushar',
+    designation: 'Senior Merchandiser',
+    company: 'Sainsbury (India)',
+    country: 'India',
+    message: "we are a supermarket based out of UK and we have office in Bangladesh as well and we have offices in major sourcing countries. I am here for the yarn point of view, this is the first time it is very good from networking point of view. From yarn sourcing we get to meet different set of mills. From sustainability perspective there are different set of mills. So, it is really good to visit. The overall experience is really good. Thank you Intex.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2025
+  },
   // 2024 Records
   {
     id: 'BT_24_01',
@@ -227,6 +280,72 @@ const BUYERS_TESTIMONIALS: BuyerTestimonial[] = [
     showName: 'Intex Sri Lanka',
     dates: '07-09 August',
     showCountry: 'Sri Lanka',
+    year: 2024
+  },
+  // Bangladesh 2024 Records
+  {
+    id: 'BT_BD_24_01',
+    logo: '/assets/img/buyertestinomial/BD/cotton.png',
+    name: 'Anup Kanti Datta',
+    designation: 'SEO - Procurement',
+    company: 'Cotton Group',
+    country: 'Bangladesh',
+    message: "We visited the show looking for fibers & yarns. We majorly source from India, China, Thailand and Indonesia. We are happy with the product mix of exhibitors here at Intex. We have met many suppliers in the exhibition. The facilities and ambience is very good. Overall, this is a good exhibition in our country.",
+    showName: 'Intex Bangladesh',
+    dates: '30 May - 01 June',
+    showCountry: 'Bangladesh',
+    year: 2024
+  },
+  {
+    id: 'BT_BD_24_02',
+    logo: '/assets/img/buyertestinomial/BD/synargia.png',
+    name: 'Md. Minhaz Ahmed',
+    designation: 'Merchandiser',
+    company: 'Synergies Worldwide',
+    country: 'Bangladesh',
+    message: "We are an international buying office in Bangladesh. Our team and myself visited Intex looking for yarns and clothing accessories. We are quite satisfied with the mix of exhibitors here. Intex has helped to identify new suppliers for our business. We would be definetely visiting the next edition too.",
+    showName: 'Intex Bangladesh',
+    dates: '30 May - 01 June',
+    showCountry: 'Bangladesh',
+    year: 2024
+  },
+  {
+    id: 'BT_BD_24_03',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Md. Bakul Hossain',
+    designation: 'Partner',
+    company: 'Casestudy Europe',
+    country: 'Bangladesh',
+    message: "We are based out of Amsterdam and Los Angeles. Our company designs, develops and produce items for the fashion industry. We were able to identify suppliers exhibiting here for our future business. We are happy to be here at Intex and would recommend this show to other stakeholders in Bangladesh.",
+    showName: 'Intex Bangladesh',
+    dates: '30 May - 01 June',
+    showCountry: 'Bangladesh',
+    year: 2024
+  },
+  {
+    id: 'BT_BD_24_04',
+    logo: '/assets/img/buyertestinomial/BD/zz.png',
+    name: 'Md. Mokhlesur Rahman',
+    designation: 'Deputy Manager - Procurement',
+    company: 'Zaber & Zuber Fabrics',
+    country: 'Bangladesh',
+    message: "We have been sourcing textiles from South Korea, Pakistan, Turkey and Italy for our export business. Intex is a good show. It has helped to find new suppliers of fibres, yarns and fabrics. Overall we are happy with the product mix and facilities at the exhibition.",
+    showName: 'Intex Bangladesh',
+    dates: '30 May - 01 June',
+    showCountry: 'Bangladesh',
+    year: 2024
+  },
+  {
+    id: 'BT_BD_24_05',
+    logo: 'https://sl.intexsouthasia.com/assets/img/Download-Logo.png',
+    name: 'Md. Imtiaz',
+    designation: 'Asst. Manager - Fabrics',
+    company: 'HOW are you textile industry (Crystal Martin Group - Hong Kong)',
+    country: 'Bangladesh',
+    message: "The show helped us to connect with suppliers from differernt countries of fibers, yarns and fabrics that we are looking for our garment manufacturing business here. Thank you for organising Intex in Bangladesh. We will visit again next year.",
+    showName: 'Intex Bangladesh',
+    dates: '30 May - 01 June',
+    showCountry: 'Bangladesh',
     year: 2024
   }
 ];

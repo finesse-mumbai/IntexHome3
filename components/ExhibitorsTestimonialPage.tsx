@@ -102,6 +102,91 @@ const TESTIMONIALS_CONTENT: Testimonial[] = [
     year: 2026,
     region: 'SRI LANKA'
   },
+  // BANGLADESH 2025
+  {
+    id: 'ET_BD_25_01',
+    logo: '/assets/img/exhibitortestinomial/BD/Acme-Yarns.png',
+    name: 'Acme Yarns',
+    designation: 'Representative',
+    company: 'Acme Yarns',
+    country: 'India',
+    message: "I owe all the gratitude to Mrs arti bhagat for organising such a show, this is an excellent opportunity for both the countries to display their products and improve the business relationship, Intex provides us the opportunities where buyers and seller can come and meet directly and this an excellent thing for business, and we would like have it more often instead once an a year so would like to request Intex to have atleast twice an year. thank you so much and all the very best.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_02',
+    logo: '/assets/img/exhibitortestinomial/BD/Alok-Industries.png',
+    name: 'ALOK',
+    designation: 'Representative',
+    company: 'ALOK Industries',
+    country: 'India',
+    message: "we have been participating in Intex since last two years, and we have a good customer base in Bangladesh, it’s been a great platform to connect with existing as well as new buyers, the footfalls were very good as expected, thank you Intex.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_03',
+    logo: '/assets/img/exhibitortestinomial/BD/Bansal-spinning.png',
+    name: 'Bansal Spinning',
+    designation: 'Representative',
+    company: 'Bansal Spinning',
+    country: 'India',
+    message: "Intex has done a fantastic job in bringing leading textile companies at one single platform, it has given us a very big opportunity for company like us to come and present our product to all the Bangladeshi and international customers, it is indeed a very big opportunity thank you Intex.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_04',
+    logo: '/assets/img/exhibitortestinomial/BD/Talisman.png',
+    name: 'Nadeem Talisman Performance',
+    designation: 'Representative',
+    company: 'Nadeem Talisman Performance',
+    country: 'Bangladesh',
+    message: "We are manufacturer of activewear, formal wear, jacquards, and a diverse range of synthetic fibers, Intex has given our brand great exposure, we have got lots of buyer and connections that were really good, the overall experience at Intex was really positive.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_05',
+    logo: '/assets/img/exhibitortestinomial/BD/Fujian-Yaoyuan-Textile.png',
+    name: 'Yaoyuan Textile',
+    designation: 'Representative',
+    company: 'Fujian Yaoyuan Textile',
+    country: 'China',
+    message: "We're from Yaoyuan Textile China. We are into performance wear manufacturing of the psf polyester fiber and chips, polyester spun yarn and polyester filament yarn. it been 2nd time we been exhibiting in Intex the experience is very good and getting more and more better, this time we have seen many good buyers and have build connection with business owner, the overall experience was very good.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_06',
+    logo: '/assets/img/exhibitortestinomial/BD/Ningbo-Baina-Fashion.png',
+    name: 'Ningbo Phynex',
+    designation: 'Representative',
+    company: 'Ningbo Phynex',
+    country: 'China',
+    message: "Intex has been a very professionally organized fair. This year, we connected with many potential and professional buyers, my overall experience with Intex was very exciting and I would love to be a part of Intex again next year.",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
+  {
+    id: 'ET_BD_25_07',
+    logo: '/assets/img/exhibitortestinomial/BD/Credence-Ecofibre.png',
+    name: 'Credence',
+    designation: 'Representative',
+    company: 'Credence Ecofibre',
+    country: 'India',
+    message: "We are the manufacturer of recycled polyester fiber, this is the first time we have exhibited in Intex Bangladesh, Intex has help us to build up connection and explore different set of buyers, thank you Intex",
+    showName: 'Intex Bangladesh',
+    year: 2025,
+    region: 'BANGLADESH'
+  },
   // BANGLADESH
   {
     id: 'ET_BD_01',

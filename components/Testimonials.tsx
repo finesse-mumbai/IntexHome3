@@ -192,12 +192,13 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
       return (list as any[])
         .filter((item) => Boolean(item.para && item.para.trim()))
         .map((item, i) => {
-          const parts = (item.designation || "").split(',');
+          const parts = (item.designation || "").split(',').map((p: string) => p.trim()).filter(Boolean);
+          const startsWithName = item.compnay && parts[0]?.toLowerCase() === item.compnay.toLowerCase();
           return {
             id: `buy-bd-${year}-${i}`,
-            author: parts[0]?.trim() || item.compnay || 'Buyer',
-            role: parts[1]?.trim() || "Industry Leader",
-            company: item.compnay,
+            author: item.compnay || parts[0] || 'Buyer',
+            role: (startsWithName ? parts[1] : parts[0]) || "Industry Leader",
+            company: (startsWithName ? parts.slice(2) : parts.slice(1)).join(', ') || `Intex Bangladesh ${year}`,
             quote: item.para,
             imageUrl: item.Img,
             type: `Bangladesh ${year}`,
