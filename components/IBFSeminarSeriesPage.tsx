@@ -55,56 +55,6 @@ const HIGH_TEA = "Followed by Networking and High Tea Reception.";
 
 const ibfEditions: IbfEdition[] = [
   {
-    id: "bd-2027",
-    country: "Bangladesh",
-    year: "2027",
-    dates: "22 – 24 June 2027",
-    venue: DHAKA_HALL,
-    upcoming: true,
-    sessions: [
-      {
-        label: "Invitation Only Session",
-        title: "Textile Genesis Industry Session",
-        date: "22 June 2027",
-        time: "3.30 pm to 6.00 pm",
-        venue: DHAKA_HALL,
-        access: "By Invitation Only",
-        note: HIGH_TEA,
-        partner: "Textile Genesis",
-        partnerLogo: "/assets/img/mediaPartner/textilegenesis.jpeg",
-      },
-      {
-        label: "Day 1",
-        title: "Driving Sustainable Growth through Circular Textiles in Bangladesh",
-        date: "23 June 2027",
-        time: "4.00 pm to 5.30 pm",
-        venue: DHAKA_HALL,
-        note: HIGH_TEA,
-        partner: "In Association with Textile Focus",
-        partnerLogo: "/assets/img/mediaPartner/TextileFocus.png",
-        speakers: [
-          { name: "Mohammad Rashed", role: "Vice President, BKMEA", photo: "2026/Rashed_BKMEA.jpeg" },
-          { name: "Md. Roman Mia", role: "Vice President (Admin), BGBA", photo: "2026/Md-Roman-Mia.jpeg" },
-          { name: "Md. Akter Hossain", role: "Managing Director, K.A. Design Wear Ltd.", photo: "2026/Akter-K-A-Design.jpeg" },
-          { name: "Engr. Dewan Mahbub Kamran", role: "Executive Director (Operations), Pretty Group", photo: "2026/Engr-Dewan-Mahbub-Kamran.jpeg" },
-          { name: "Shahana Akter Kiron", role: "Regional Lead, Textile Genesis", photo: "2026/Shahana-Akter-Kiron-Regional-Lead-Textile-Genesis.jpeg" },
-          { name: "Mohammad Monower Hossain", role: "Head of Sustainability, TEAM Group", photo: "2026/Monowar_Moderator.png", moderator: true },
-        ],
-      },
-      {
-        label: "Day 2",
-        title: "From Factory Floor to Global Fashion Influence: Bridging the Branding Gap in Bangladesh",
-        date: "24 June 2027",
-        time: "11.30 am to 1.00 pm",
-        venue: DHAKA_HALL,
-        note: HIGH_TEA,
-        partner: "In Association with Fashion & Beauty Journal",
-        partnerLogo: "/assets/img/mediaPartner/FBj-logo.png",
-        speakersStatus: "Speakers and moderator coming soon.",
-      },
-    ],
-  },
-  {
     id: "sl-2026",
     country: "Sri Lanka",
     year: "2026",
@@ -333,10 +283,15 @@ const ibfEditions: IbfEdition[] = [
   },
 ];
 
-const glimpseSl2026 = Array.from({ length: 13 }, (_, index) => `/assets/img/glimpsesofibf/sl2026/${index + 1}.jpg`);
-const glimpseBd2026 = Array.from({ length: 12 }, (_, index) => `/assets/img/glimpsesofibf/bd2026/${index + 1}.jpg`);
-const glimpse2025 = Array.from({ length: 12 }, (_, index) => `/assets/img/glimpsesofibf/2025/${index + 1}.png`);
-const glimpse2024 = Array.from({ length: 8 }, (_, index) => `/assets/img/glimpsesofibf/${index + 1}.jpg`);
+const glimpseSl2026 = [
+  "1.png", "2.png", "3.png", "4.png", "5.png", "6.png", "7.png", "8.png", "9.png",
+  "10.jpg", "11.jpg", "12.jpg", "13.png",
+].map((file) => `/assets/intex-srilanka/img/glimpsesofibf/2026/${file}`);
+const glimpseSl2025 = Array.from({ length: 11 }, (_, index) => `/assets/intex-srilanka/img/glimpsesofibf/2025/${index + 1}.jpg`);
+const glimpseSl2024 = Array.from({ length: 9 }, (_, index) => `/assets/intex-srilanka/img/glimpsesofibf/${index + 1}.jpg`);
+const glimpseBd2026 = Array.from({ length: 12 }, (_, index) => `/assets/intex-bangladesh/img/glimpsesofibf/2026/${index + 1}.png`);
+const glimpse2025 = Array.from({ length: 12 }, (_, index) => `/assets/intex-bangladesh/img/glimpsesofibf/2025/${index + 1}.png`);
+const glimpse2024 = Array.from({ length: 14 }, (_, index) => `/assets/intex-bangladesh/img/glimpsesofibf/${index + 1}.jpg`);
 
 const speakerTestimonials = [
   {
@@ -565,7 +520,7 @@ const IbfYearWiseTopics: React.FC = () => {
         </div>
 
         {/* Year-wise edition tabs */}
-        <div className="flex gap-3 overflow-x-auto pb-3 -mx-1 px-1">
+        <div className="flex flex-wrap gap-3 pb-3">
           {years.map((year) => (
             <div key={year} className="flex items-center gap-2 shrink-0">
               <span className="text-2xl font-black text-slate-300 pr-1">{year}</span>
@@ -671,18 +626,6 @@ const IBFSeminarSeriesPage: React.FC = () => {
               >
                 Register Now <ArrowRight size={16} />
               </a>
-              <a
-                href="#ibf-details"
-                className="inline-flex items-center border border-white/30 px-8 py-4 text-white text-[14px] font-black tracking-[0.25em] uppercase hover:bg-white hover:text-archive-charcoal transition-colors"
-              >
-                Topics Covered
-              </a>
-              <a
-                href="#contact"
-                className="inline-flex items-center border border-white/30 px-8 py-4 text-white text-[14px] font-black tracking-[0.25em] uppercase hover:bg-white hover:text-archive-charcoal transition-colors"
-              >
-                Partner Enquiry
-              </a>
             </div>
           </div>
         </div>
@@ -757,15 +700,121 @@ const IBFSeminarSeriesPage: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-20 px-6 md:px-12 bg-archive-cream">
-        <div className="max-w-[1200px] mx-auto space-y-16">
-          <GalleryBlock title="Glimpses of IBF Seminar Series Sri Lanka 2026" images={glimpseSl2026} />
-          <GalleryBlock title="Glimpses of IBF Seminar Series Bangladesh 2026" images={glimpseBd2026} />
-          <GalleryBlock title="Glimpses of IBF Seminar Series 2025" images={glimpse2025} />
-          <GalleryBlock title="Glimpses of IBF Seminar Series 2024" images={glimpse2024} />
-        </div>
-      </section>
+      <IbfGlimpsesSection />
     </div>
+  );
+};
+
+interface GlimpseCollection {
+  id: string;
+  title: string;
+  country: "Sri Lanka" | "Bangladesh";
+  year: "2026" | "2025" | "2024";
+  images: string[];
+}
+
+const glimpseCollections: GlimpseCollection[] = [
+  { id: "sl-2026", title: "Glimpses of IBF Seminar Series Sri Lanka 2026", country: "Sri Lanka", year: "2026", images: glimpseSl2026 },
+  { id: "bd-2026", title: "Glimpses of IBF Seminar Series Bangladesh 2026", country: "Bangladesh", year: "2026", images: glimpseBd2026 },
+  { id: "sl-2025", title: "Glimpses of IBF Seminar Series Sri Lanka 2025", country: "Sri Lanka", year: "2025", images: glimpseSl2025 },
+  { id: "bd-2025", title: "Glimpses of IBF Seminar Series Bangladesh 2025", country: "Bangladesh", year: "2025", images: glimpse2025 },
+  { id: "sl-2024", title: "Glimpses of IBF Seminar Series Sri Lanka 2024", country: "Sri Lanka", year: "2024", images: glimpseSl2024 },
+  { id: "bd-2024", title: "Glimpses of IBF Seminar Series Bangladesh 2024", country: "Bangladesh", year: "2024", images: glimpse2024 },
+];
+
+const IbfGlimpsesSection: React.FC = () => {
+  const [selectedCountry, setSelectedCountry] = useState<"ALL" | "Sri Lanka" | "Bangladesh">("ALL");
+  const [selectedYear, setSelectedYear] = useState<"ALL" | "2026" | "2025" | "2024">("2026");
+
+  const availableYears = Array.from(
+    new Set(
+      glimpseCollections
+        .filter((g) => selectedCountry === "ALL" || g.country === selectedCountry)
+        .map((g) => g.year)
+    )
+  );
+
+  const handleCountryChange = (country: "ALL" | "Sri Lanka" | "Bangladesh") => {
+    setSelectedCountry(country);
+    const nextYears = glimpseCollections
+      .filter((g) => country === "ALL" || g.country === country)
+      .map((g) => g.year);
+    if (selectedYear !== "ALL" && !nextYears.includes(selectedYear)) {
+      setSelectedYear(nextYears[0] ?? "ALL");
+    }
+  };
+
+  const filteredCollections = glimpseCollections.filter((g) => {
+    const countryMatch = selectedCountry === "ALL" || g.country === selectedCountry;
+    const yearMatch = selectedYear === "ALL" || g.year === selectedYear;
+    return countryMatch && yearMatch;
+  });
+
+  return (
+    <section className="py-20 px-6 md:px-12 bg-archive-cream">
+      <div className="max-w-[1200px] mx-auto">
+        <div className="mb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 border-b border-slate-200 pb-8">
+          <div>
+            <span className="text-[14px] font-black tracking-[0.45em] text-archive-clay uppercase block mb-3">
+              Photo Archive
+            </span>
+            <h2 className="text-3xl md:text-5xl font-black tracking-tight text-slate-900 uppercase">
+              Glimpses of IBF
+            </h2>
+          </div>
+
+          <div className="flex flex-wrap gap-6">
+            <div className="space-y-2">
+              <span className="text-[11px] font-black tracking-[0.25em] text-slate-500 uppercase block">
+                Country
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {(["ALL", "Sri Lanka", "Bangladesh"] as const).map((country) => (
+                  <button
+                    key={country}
+                    onClick={() => handleCountryChange(country)}
+                    className={`px-4 py-2 text-[12px] font-black tracking-[0.15em] uppercase border transition-colors ${
+                      selectedCountry === country
+                        ? "bg-archive-charcoal text-white border-archive-charcoal"
+                        : "bg-white text-slate-700 border-slate-300 hover:border-archive-charcoal"
+                    }`}
+                  >
+                    {country}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <span className="text-[11px] font-black tracking-[0.25em] text-slate-500 uppercase block">
+                Year
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {(["ALL", ...availableYears] as const).map((year) => (
+                  <button
+                    key={year}
+                    onClick={() => setSelectedYear(year)}
+                    className={`px-4 py-2 text-[12px] font-black tracking-[0.15em] uppercase border transition-colors ${
+                      selectedYear === year
+                        ? "bg-archive-clay text-white border-archive-clay"
+                        : "bg-white text-slate-700 border-slate-300 hover:border-archive-clay hover:text-archive-clay"
+                    }`}
+                  >
+                    {year}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-14">
+          {filteredCollections.map((collection) => (
+            <GalleryBlock key={collection.id} title={collection.title} images={collection.images} />
+          ))}
+        </div>
+      </div>
+    </section>
   );
 };
 
@@ -776,7 +825,7 @@ interface GalleryBlockProps {
 
 const GalleryBlock: React.FC<GalleryBlockProps> = ({ title, images }) => (
   <div>
-    <h2 className="text-2xl md:text-3xl font-black tracking-tight uppercase text-center mb-8">{title}</h2>
+    <h3 className="text-xl md:text-2xl font-black tracking-tight uppercase mb-6 text-slate-900">{title}</h3>
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
       {images.map((image, index) => (
         <a
@@ -789,7 +838,8 @@ const GalleryBlock: React.FC<GalleryBlockProps> = ({ title, images }) => (
           <img
             src={image}
             alt={`${title} ${index + 1}`}
-            className="w-full h-full min-h-36 object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
         </a>
       ))}
