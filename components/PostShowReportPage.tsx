@@ -1,13 +1,14 @@
 
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, FileText, Search, Database, ShieldCheck, History, ArrowUpRight, BarChart3 } from 'lucide-react';
+import { ExternalLink, FileText, Search, Database, ShieldCheck, History, ArrowUpRight, BarChart3, Download } from 'lucide-react';
 
 interface PostShowReport {
   id: string;
   img: string;
   text: string;
   link: string;
+  downloadUrl?: string;
   year: string;
   country: 'Sri Lanka' | 'Bangladesh' | 'India' | 'Sri Lanka & Bangladesh';
   countries: ('Sri Lanka' | 'Bangladesh' | 'India')[];
@@ -133,8 +134,15 @@ const PostShowReportPage: React.FC = () => {
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1], delay: idx * 0.04 }}
                 className="bg-white group relative aspect-[3/5] overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-700"
               >
-                {/* Visual Frame */}
-                <div className="h-[100%] relative overflow-hidden bg-archive-cream/30 p-6 group-hover:p-4 transition-all duration-700">
+                {/* Visual Frame (Clickable Cover) */}
+                <a
+                  href={report.downloadUrl || report.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download={report.downloadUrl ? `${report.text}.pdf` : undefined}
+                  className="h-[100%] relative overflow-hidden bg-archive-cream/30 p-6 group-hover:p-4 transition-all duration-700 block cursor-pointer"
+                  title={`Download / Open ${report.text}`}
+                >
                   <div className="w-full h-full border border-archive-charcoal/5 flex items-center justify-center relative overflow-hidden bg-white shadow-sm group-hover:shadow-md transition-all duration-700">
                     <img
                       src={report.img}
@@ -144,7 +152,12 @@ const PostShowReportPage: React.FC = () => {
                         (e.target as HTMLImageElement).src = `https://ui-avatars.com/api/?name=${report.text}&background=DBD3D0&color=2F2C2C&bold=true`;
                       }}
                     />
-                    <div className="absolute inset-0 bg-archive-charcoal/10 group-hover:bg-transparent transition-colors"></div>
+                    <div className="absolute inset-0 bg-archive-charcoal/10 group-hover:bg-archive-charcoal/30 transition-colors flex items-center justify-center">
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-archive-clay text-white px-4 py-2 text-[12px] font-black tracking-[0.2em] uppercase flex items-center gap-2 shadow-lg">
+                        <Download size={14} />
+                        DOWNLOAD REPORT
+                      </span>
+                    </div>
                   </div>
                   {/* Year & Country Badges */}
                   <div className="absolute top-4 left-4 flex items-center gap-2 z-10">
@@ -155,7 +168,7 @@ const PostShowReportPage: React.FC = () => {
                       {report.country}
                     </div>
                   </div>
-                </div>
+                </a>
 
                 {/* Info Frame */}
                 <div className="h-[25%] p-6 flex flex-col justify-between group-hover:text-white transition-colors duration-700">
@@ -166,16 +179,27 @@ const PostShowReportPage: React.FC = () => {
                     </h3>
                   </div>
 
-                  <div className="pt-3 border-t border-archive-charcoal/5 group-hover:border-white/10 flex justify-between items-center">
+                  <div className="pt-3 border-t border-archive-charcoal/5 group-hover:border-white/10 flex justify-between items-center gap-4">
                     <a
                       href={report.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-3 text-[14px] font-black tracking-[0.15em] text-archive-charcoal group-hover:text-white transition-colors group/btn"
+                      className="flex items-center gap-2 text-[13px] font-black tracking-[0.15em] text-archive-charcoal group-hover:text-white transition-colors group/btn"
                     >
                       READ REPORT
+                      <ArrowUpRight size={14} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                     </a>
-                    <ArrowUpRight size={14} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform uppercase" />
+                    <a
+                      href={report.downloadUrl || report.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      download={report.downloadUrl ? `${report.text}.pdf` : undefined}
+                      className="flex items-center gap-1.5 text-[12px] font-black tracking-[0.15em] text-archive-clay hover:text-archive-charcoal group-hover:hover:text-white transition-colors uppercase"
+                      title={`Download ${report.text}`}
+                    >
+                      <Download size={14} />
+                      DOWNLOAD
+                    </a>
                   </div>
                 </div>
               </motion.div>
