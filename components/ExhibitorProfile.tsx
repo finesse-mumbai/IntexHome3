@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, MapPin } from 'lucide-react';
-import { useNavigate, Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 interface Exhibition {
   id: string;
@@ -304,25 +304,6 @@ const ExhibitorProfile: React.FC = () => {
                       <p className="text-sm font-bold text-white tracking-wide uppercase">
                         Join Upcoming Editions
                       </p>
-                    </div>
-                    <div className="flex flex-wrap items-center gap-3 shrink-0">
-                      <Link
-                        to="/buyer-registration?country=sl"
-                        className="px-5 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal transition-all duration-300 font-bold text-[13px] uppercase tracking-[0.2em] rounded flex items-center gap-2 group/btn"
-                      >
-                        <span>Buyer Registration</span>
-                        <ArrowUpRight size={16} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
-                      </Link>
-                      <button
-                        onClick={() => {
-                          navigate('/#enquiry-form?event=indonesia');
-                          window.scrollTo(0, 0);
-                        }}
-                        className="px-5 py-3.5 border border-white/20 hover:border-archive-clay bg-white/5 hover:bg-archive-clay text-white transition-all duration-300 font-bold text-[13px] uppercase tracking-[0.2em] rounded flex items-center gap-2 group/btn"
-                      >
-                        <span>Exhibitor Enquiry</span>
-                        <ArrowUpRight size={16} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
-                      </button>
                     </div>
                   </div>
                 </div>
