@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { ArrowRight, CalendarDays, Clock, MapPin, Quote, Users, Mic, Lock, Phone } from "lucide-react";
 
-const PHOTO_BASE = "/assets/img/IBF-sessions/";
+const PHOTO_BASE = "/assets/intex-bangladesh/img/IBF-sessions/";
 
 interface Speaker {
   name: string;
@@ -69,11 +69,11 @@ const ibfEditions: IbfEdition[] = [
         venue: SL_HALL,
         note: "Followed by High-Tea and Networking Reception.",
         speakers: [
-          { name: "Dr. Prabod Munasinghe", role: "Senior Lecturer", org: "University of Moratuwa, Sri Lanka", photo: "SL2026/Prabod-Munasinghe.jpg" },
-          { name: "Dr. Leonie Vaas", role: "General Manager – Group Sustainability", org: "Hirdaramani Apparel", photo: "SL2026/Leonie-Vaas.jpg" },
-          { name: "Mr. Mendaka Hettithanthri", role: "Deputy General Manager, Head of Sustainability and Engineering", org: "Teejay Lanka PLC", photo: "SL2026/Mendaka-Hettithanthri.jpg" },
-          { name: "Mr. Dhammika Fernando", role: "Chairman", org: "Free Trade Zone Manufacturers Association (FTZMA)", photo: "SL2026/Dhammika-Fernando.jpg" },
-          { name: "Ms. Eranthi Premaratne", role: "National Consultant", org: "International Trade Centre (UN/WTO)", photo: "SL2026/Eranthi-Premaratne.jpg", moderator: true },
+          { name: "Dr. Prabod Munasinghe", role: "Senior Lecturer", org: "University of Moratuwa, Sri Lanka", photo: "/assets/intex-srilanka/img/IBF/2026/Prabhod.jpg" },
+          { name: "Dr. Leonie Vaas", role: "General Manager – Group Sustainability", org: "Hirdaramani Apparel", photo: "/assets/intex-srilanka/img/IBF/2026/Leonie.jpg" },
+          { name: "Mr. Mendaka Hettithanthri", role: "Deputy General Manager, Head of Sustainability and Engineering", org: "Teejay Lanka PLC", photo: "/assets/intex-srilanka/img/IBF/2026/Mendaka.jpg" },
+          { name: "Mr. Dhammika Fernando", role: "Chairman", org: "Free Trade Zone Manufacturers Association (FTZMA)", photo: "/assets/intex-srilanka/img/IBF/2026/Dhammikha.jpg" },
+          { name: "Ms. Eranthi Premaratne", role: "National Consultant", org: "International Trade Centre (UN/WTO)", photo: "/assets/intex-srilanka/img/IBF/2026/Eranthi.jpg", moderator: true },
         ],
       },
       {
@@ -84,13 +84,13 @@ const ibfEditions: IbfEdition[] = [
         venue: SL_HALL,
         note: "Followed by High-Tea and Networking Reception.",
         partner: "In Association with MUTA",
-        partnerLogo: "/assets/img/Muta-logo.png",
+        partnerLogo: "/assets/intex-srilanka/img/Muta-logo.png",
         speakers: [
-          { name: "Mr. Hasib Omar", role: "CEO and Founder", org: "The Moose Clothing Company (Moose)", photo: "SL2026/Hasib-Omar.jpg" },
-          { name: "Mr. Ahmed Irfan", role: "COO - Wearables and Growth Platforms", org: "MAS Holdings", photo: "SL2026/Ahmed-Irfan.jpg" },
-          { name: "Mr. Darpan Shukla", role: "Chief Supply Chain & Sourcing Officer", org: "Brandix Apparel Limited", photo: "SL2026/Darpan-Shukla.jpg" },
-          { name: "Mrs. Ruwanthi Fernando", role: "Global Director SAP Fashion Vertical Business", org: "Nagarro", photo: "SL2026/Ruwanthi-Fernando.jpg" },
-          { name: "Mr. Dulshan Kariyawasam", role: "Director, Secretary", org: "Elite Feet Hosiery PVT LTD, Moratuwa University Textile Association (MUTA)", photo: "SL2026/Dulshan-Kariyawasam.jpg", moderator: true },
+          { name: "Mr. Hasib Omar", role: "CEO and Founder", org: "The Moose Clothing Company (Moose)", photo: "/assets/intex-srilanka/img/IBF/2026/hasib_omar.jpg" },
+          { name: "Mr. Ahmed Irfan", role: "COO - Wearables and Growth Platforms", org: "MAS Holdings", photo: "/assets/intex-srilanka/img/IBF/2026/Irfan.jpg" },
+          { name: "Mr. Darpan Shukla", role: "Chief Supply Chain & Sourcing Officer", org: "Brandix Apparel Limited", photo: "/assets/intex-srilanka/img/IBF/2026/Darpan.jpg" },
+          { name: "Mrs. Ruwanthi Fernando", role: "Global Director SAP Fashion Vertical Business", org: "Nagarro", photo: "/assets/intex-srilanka/img/IBF/2026/Ruwanthi.jpg" },
+          { name: "Mr. Dulshan Kariyawasam", role: "Director, Secretary", org: "Elite Feet Hosiery PVT LTD, Moratuwa University Textile Association (MUTA)", photo: "/assets/intex-srilanka/img/IBF/2026/Dulshan.png", moderator: true },
         ],
       },
       {
@@ -101,16 +101,16 @@ const ibfEditions: IbfEdition[] = [
         venue: SL_HALL,
         note: "Followed by Working Lunch.",
         partner: "In Association with MUTA",
-        partnerLogo: "/assets/img/Muta-logo.png",
+        partnerLogo: "/assets/intex-srilanka/img/Muta-logo.png",
         speakers: [
-          { name: "Mr. Shafraz Mohammed", role: "Managing Director", org: "Orange Sewing Solutions (Pvt) Ltd.", photo: "SL2026/Shafraz-Mohammed.jpg" },
-          { name: "Mr. Edward Phan", role: "International Sales Manager", org: "James Heal, PPT Group UK", photo: "SL2026/Edward-Phan.jpg" },
-          { name: "Mr. Matthew Yates", role: "Global Tagless Sales Director", org: "InkCups Now LLC", photo: "SL2026/Matthew-Yates.jpg" },
-          { name: "Mr. Deeptha Wijegunawardhana", role: "Director – Process Innovation", org: "MAS Silueta PVT LTD", photo: "SL2026/Deeptha-Wijegunawardhana.jpg" },
-          { name: "Mr. Thisum Mendis", role: "Vice President, Manufacturing Excellence", org: "INQUBE Global", photo: "SL2026/Thisum-Mendis.jpg" },
-          { name: "Mr. Yasas Samarakoon", role: "Manufacturing Technical Head", org: "MAS Activewear", photo: "SL2026/Yasas-Samarakoon.jpg" },
-          { name: "Mr. Afham Ali", role: "Director, Planning", org: "Brandix Apparel Limited", photo: "SL2026/Afham-Ali.jpg" },
-          { name: "Mr. Kavindu Mediwake", role: "Manager – Material Innovation", org: "MAS Silueta", photo: "SL2026/Kavindu-Mediwake.jpg", moderator: true },
+          { name: "Mr. Shafraz Mohammed", role: "Managing Director", org: "Orange Sewing Solutions (Pvt) Ltd.", photo: "/assets/intex-srilanka/img/IBF/2026/ShafrazMohammed.jpg" },
+          { name: "Mr. Edward Phan", role: "International Sales Manager", org: "James Heal, PPT Group UK", photo: "/assets/intex-srilanka/img/IBF/2026/Edward.jpg" },
+          { name: "Mr. Matthew Yates", role: "Global Tagless Sales Director", org: "InkCups Now LLC", photo: "/assets/intex-srilanka/img/IBF/2026/MatthewYetes.jpg" },
+          { name: "Mr. Deeptha Wijegunawardhana", role: "Director – Process Innovation", org: "MAS Silueta PVT LTD", photo: "/assets/intex-srilanka/img/IBF/2026/Deeptha.jpg" },
+          { name: "Mr. Thisum Mendis", role: "Vice President, Manufacturing Excellence", org: "INQUBE Global", photo: "/assets/intex-srilanka/img/IBF/2026/Thisum.jpg" },
+          { name: "Mr. Yasas Samarakoon", role: "Manufacturing Technical Head", org: "MAS Activewear", photo: "/assets/intex-srilanka/img/IBF/2026/Yasas.jpg" },
+          { name: "Mr. Afham Ali", role: "Director, Planning", org: "Brandix Apparel Limited", photo: "/assets/intex-srilanka/img/IBF/2026/Afham.jpg" },
+          { name: "Mr. Kavindu Mediwake", role: "Manager – Material Innovation", org: "MAS Silueta", photo: "/assets/intex-srilanka/img/IBF/2026/Kavindu.png", moderator: true },
         ],
       },
     ],
@@ -124,7 +124,7 @@ const ibfEditions: IbfEdition[] = [
     sessions: [
       {
         label: "Industry Session",
-        headerImage: "/assets/img/TG-hEADER.png",
+        headerImage: "/assets/intex-bangladesh/img/TG-hEADER.png",
         badge: "By Invitation Only",
         title: "TextileGenesis Industry Session",
         date: "18th June 2026",
@@ -163,11 +163,11 @@ const ibfEditions: IbfEdition[] = [
         venue: DHAKA_HALL,
         note: HIGH_TEA,
         partner: "In Association with Fashion & Beauty Journal",
-        partnerLogo: "/assets/img/mediaPartner/FBj-logo.png",
+        partnerLogo: "/assets/intex-bangladesh/img/mediaPartner/FBj-logo.png",
         speakers: [
           { name: "Md Salauddin", role: "Director, Reaz Garments Ltd.", photo: "2026/Md-Salauddin.jpeg" },
           { name: "Hasin Arman", role: "Director, MB Knit", org: "First Vice President, Bangladesh Apparel Youth Leaders Association (BAYLA)", photo: "2026/Hasin-Arman.jpeg" },
-          { name: "Kyaw Sein Thay Dolly", role: "Managing Director, Cloths \"R\" Us Ltd.", photo: "2026/Kyaw-Sein-Thay-Dolly.jpeg" },
+          { name: "Kyaw Sein Thay Dolly", role: "Managing Director, Cloths \"R\" Us Ltd.", photo: "2026/Kyaw-Sein-Thay Dolly.jpeg" },
           { name: "Abdullah Al Mamun", role: "Business Area Manager, Marks & Spencer", photo: "2026/Abdullah-Al-Mamun.jpeg" },
           { name: "Indrapal Singh Rawat", role: "Vice President, Norpknit Industries Ltd.", photo: "2026/Indrapal-Singh-Rawat.jpeg" },
           { name: "Shahana Akter Kiron", role: "Regional Lead, TextileGenesis", photo: "2026/Shahana-Akter-Kiron-Regional-Lead-Textile-Genesis.jpeg" },
@@ -188,12 +188,12 @@ const ibfEditions: IbfEdition[] = [
         date: "6th August 2025",
         time: "2.00 PM to 4.00 PM",
         speakers: [
-          { name: "Dr. Sameera Maheepala", role: "Director – Sourcing & Supply Chain, MAS Capital (Kreeda) Pvt Ltd", org: "PhD, BSc Eng, MBA, MBS, ACMA, CIM", photo: "SL2025/Sameera-Maheepala.jpg" },
-          { name: "Dr. Karthik ND", role: "Regional Managing Director, Eurofins, South Asia", photo: "SL2025/Karthik-ND.jpg" },
-          { name: "Hemal Kannangara", role: "Deputy General Manager – Marketing, Brandix Apparel Pvt Ltd", photo: "SL2025/Hemal-Kannangara.jpg" },
-          { name: "Nalaka Senavirathna", role: "CEO – Eco Spindles (Pvt) Ltd", photo: "SL2025/Nalaka-Senavirathna.jpg" },
-          { name: "ManMohan Singh", role: "Chief Marketing Officer – Birla Cellulose / Grasim Industries - Aditya Birla Group", photo: "SL2025/ManMohan-Singh.jpg" },
-          { name: "Zoe Keay", role: "Regional Vice President - Oritain", photo: "SL2025/Zoe-Keay.jpg" },
+          { name: "Dr. Sameera Maheepala", role: "Director – Sourcing & Supply Chain, MAS Capital (Kreeda) Pvt Ltd", org: "PhD, BSc Eng, MBA, MBS, ACMA, CIM", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Dr-Sameera-Maheepala.jpg" },
+          { name: "Dr. Karthik ND", role: "Regional Managing Director, Eurofins, South Asia", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Dr-Karthik-ND-Eurofins-CPT-SA-min.jpg" },
+          { name: "Hemal Kannangara", role: "Deputy General Manager – Marketing, Brandix Apparel Pvt Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Hemal-Kannangara.jpg" },
+          { name: "Nalaka Senavirathna", role: "CEO – Eco Spindles (Pvt) Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/nalaka-senavirathna.jpg" },
+          { name: "ManMohan Singh", role: "Chief Marketing Officer – Birla Cellulose / Grasim Industries - Aditya Birla Group", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/ManMohan-singh.jpg" },
+          { name: "Zoe Keay", role: "Regional Vice President - Oritain", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Zoe-Keay.jpg" },
         ],
       },
       {
@@ -201,12 +201,12 @@ const ibfEditions: IbfEdition[] = [
         date: "7th August 2025",
         time: "2.00 PM to 4.00 PM",
         speakers: [
-          { name: "Thilanka Ranatunga Mudalige", role: "Chief People Officer, INQUBE Global", photo: "SL2025/Thilanka-Ranatunga.jpg" },
-          { name: "Iyantha Tennakoon", role: "Former Group Director, Walmart Sourcing", photo: "SL2025/Iyantha-Tennakoon.jpg" },
-          { name: "Oshada Senanayake", role: "Director, Brandix Apparel Pvt Ltd", photo: "SL2025/Oshada-Senanayake.jpg" },
-          { name: "Marc Lewkowitz", role: "President and CEO, SUPIMA", photo: "SL2025/Marc-Lewkowitz.jpg" },
-          { name: "Stephanie Thiers Ratcliffe", role: "Senior Director of Global Operations, Cotton Council International", photo: "SL2025/Stephanie-Thiers-Ratcliffe.jpg" },
-          { name: "Darpan Shukla", role: "Group Head of Supply Chain - Verticality, Brandix Apparel (Pvt) Ltd", photo: "SL2025/Darpan-Shukla.jpg" },
+          { name: "Thilanka Ranatunga Mudalige", role: "Chief People Officer, INQUBE Global", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Mr-Thilanka-Ranathunga.jpg" },
+          { name: "Iyantha Tennakoon", role: "Former Group Director, Walmart Sourcing", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Mr-Iyantha-Tennakoon.jpg" },
+          { name: "Oshada Senanayake", role: "Director, Brandix Apparel Pvt Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Oshada-Senanayake.jpg" },
+          { name: "Marc Lewkowitz", role: "President and CEO, SUPIMA", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Marc-Lewkowitz.png" },
+          { name: "Stephanie Thiers Ratcliffe", role: "Senior Director of Global Operations, Cotton Council International", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Stephanie-Thiers-Ratcliffe.jpg" },
+          { name: "Darpan Shukla", role: "Group Head of Supply Chain - Verticality, Brandix Apparel (Pvt) Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Darpan-Shukla.jfif" },
         ],
       },
     ],
@@ -344,7 +344,7 @@ const SpeakerAvatar: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
   if (speaker.photo && !failed) {
     return (
       <img
-        src={`${PHOTO_BASE}${speaker.photo}`}
+        src={speaker.photo.startsWith("/") ? speaker.photo : `${PHOTO_BASE}${speaker.photo}`}
         alt={speaker.name}
         loading="lazy"
         onError={() => setFailed(true)}
@@ -600,7 +600,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
     <div className="bg-slate-50 text-archive-charcoal min-h-screen">
       <section className="relative min-h-[620px] overflow-hidden bg-archive-charcoal">
         <img
-          src="/assets/img/Bnagladesh-ibf-page.png"
+          src="/assets/intex-bangladesh/img/Bnagladesh-ibf-page.png"
           alt="Interactive Business Forum Seminar Series"
           className="absolute inset-0 w-full h-full object-cover opacity-70"
         />
@@ -608,7 +608,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 py-24 min-h-[620px] flex items-center">
           <div className="max-w-4xl">
             <div className="w-60 bg-white p-4 mb-10 shadow-2xl">
-              <img src="/assets/img/ibf-logo2026.jpg" alt="IBF Logo" className="w-full h-auto" />
+              <img src="/assets/intex-bangladesh/img/ibf-logo2026.jpg" alt="IBF Logo" className="w-full h-auto" />
             </div>
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
               Interactive Business Forum 2027
@@ -683,7 +683,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
               {speakerTestimonials.map((testimonial) => (
                 <div key={testimonial.name} className="bg-white p-5 flex gap-4 items-start border border-slate-200">
                   <img
-                    src={`/assets/img/testinomial/${testimonial.img}`}
+                    src={`/assets/intex-bangladesh/img/testinomial/${testimonial.img}`}
                     alt={testimonial.name}
                     className="w-16 h-16 rounded-full object-cover object-center bg-archive-cream border shrink-0"
                   />
