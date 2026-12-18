@@ -134,7 +134,7 @@ const ExhibitorProfile: React.FC = () => {
                     <div className="space-y-8">
                       <div className="space-y-4">
                         <h3 className="text-4xl font-black text-white leading-[0.9] group-hover:tracking-wider transition-all duration-700">
-                          {ex.title.split(' ')[0]} <br /> {ex.title.split(' ')[1]}
+                          {ex.title.split(' ')[0]} <br /> {ex.title.split(' ').slice(1).join(' ')}
                         </h3>
 
                         <div className="space-y-3">
