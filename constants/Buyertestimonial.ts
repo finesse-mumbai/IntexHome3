@@ -4,6 +4,14 @@ const synargia = "/assets/img/buyertestinomial/BD/synargia.png";
 const zz = "/assets/img/buyertestinomial/BD/zz.png";
 const DownloadLogo = "https://sl.intexsouthasia.com/assets/img/Download-Logo.png";
 
+// Bangladesh 2026 Buyer Images (Local Verified)
+const jorgeBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/jorge%20.png";
+const abdusBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/abdus-satter.PNG";
+const masfiqBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/masfiq-hassan.PNG";
+const nafisBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/nafis-habib.PNG";
+const shahulBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/shahul-hameed.PNG";
+const adityaBD2026 = "/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/aditya-puri.PNG";
+
 // Sri Lanka Images (External fallbacks as used in Buyer Registry)
 const mayoral = "https://bd.intexsouthasia.com/assets/img/testimonials/buyer-testimonials/2025/mayoral.png";
 const norlanka = "https://sl.intexsouthasia.com/assets/img/testimonials/buyer-testimonials/2025/norlanka.png";
@@ -96,6 +104,50 @@ export const buyertestBD = {
       compnay: "Imran Khan",
       para: "Intex is very professional, with multiple product categories and a wide variety of products on display. I am particularly keen to explore kidswear, especially for winter wear. Thank you, and all the very best.",
       video: "https://www.youtube.com/embed/nwWELI2tK0c"
+    }
+  ],
+  2026: [
+    {
+      Img: jorgeBD2026,
+      compnay: "Jorge Grucki",
+      designation: "Buyer, Indaltex SA, Argentina",
+      para: "We are from Argentina, where we have our own brand and 20 stores. We are very happy to be here in Bangladesh. Since this is a new market for us, being here at Intex and meeting so many suppliers is extremely important. Having the opportunity to make new contacts, understand the market and explore different suppliers is very valuable for us.",
+      video: ""
+    },
+    {
+      Img: abdusBD2026,
+      compnay: "Abdus Satter",
+      designation: "Buyer, Pretty Group, Bangladesh",
+      para: "Intex is very important for us as it helps us discover new suppliers and sourcing opportunities. If we can source everything, we need from Bangladesh, we don’t have to travel abroad for fairs. A platform like Intex is essential for staying competitive in terms of pricing and sourcing.",
+      video: ""
+    },
+    {
+      Img: masfiqBD2026,
+      compnay: "Masfiq Hassan",
+      designation: "Buyer, Nine United Bangladesh Limited, Bangladesh",
+      para: "Intex is a great opportunity for everyone involved in sourcing. We are very interested in exploring new suppliers and sourcing opportunities. The platform gives us the chance to discover new products, explore textile solutions and identify potential suppliers for our business.",
+      video: ""
+    },
+    {
+      Img: nafisBD2026,
+      compnay: "Nafis Habib",
+      designation: "Buyer, Pds (North America)",
+      para: "Intex is very helpful for discovering sourcing facilities, meeting new suppliers and identifying new trends. We have made many valuable contacts and received samples for our upcoming seasons.",
+      video: ""
+    },
+    {
+      Img: shahulBD2026,
+      compnay: "Shahul Hameed Mohammed Shakir",
+      designation: "Buyer, Royal Apparel Lanka Pvt Ltd, Sri Lanka",
+      para: "I am very happy to visit Intex Bangladesh. It helped me discover different fabrics, fashions and new ways to improve my business in Sri Lanka. I found two or three companies from India and Bangladesh and look forward to developing business with them.",
+      video: ""
+    },
+    {
+      Img: adityaBD2026,
+      compnay: "Aditya Puri",
+      designation: "Buyer, Whizzo Textiles Pvt Ltd, India",
+      para: "Intex Bangladesh has been a great opportunity for us to discover new suppliers, potential customers and innovative textiles. We connected with companies from Bangladesh, China and India, helping us explore new products, fulfil our sourcing needs and discover opportunities to expand our business.",
+      video: ""
     }
   ]
 };

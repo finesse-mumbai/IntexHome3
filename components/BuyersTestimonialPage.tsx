@@ -97,6 +97,85 @@ const BUYERS_TESTIMONIALS: BuyerTestimonial[] = [
     showCountry: 'Sri Lanka',
     year: 2026
   },
+  // Bangladesh 2026 Records
+  {
+    id: 'BT_BD_26_01',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/jorge%20.png',
+    name: 'Jorge Grucki',
+    designation: 'Buyer',
+    company: 'Indaltex SA',
+    country: 'Argentina',
+    message: "We are from Argentina, where we have our own brand and 20 stores. We are very happy to be here in Bangladesh. Since this is a new market for us, being here at Intex and meeting so many suppliers is extremely important. Having the opportunity to make new contacts, understand the market and explore different suppliers is very valuable for us.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
+  {
+    id: 'BT_BD_26_02',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/abdus-satter.PNG',
+    name: 'Abdus Satter',
+    designation: 'Buyer',
+    company: 'Pretty Group',
+    country: 'Bangladesh',
+    message: "Intex is very important for us as it helps us discover new suppliers and sourcing opportunities. If we can source everything, we need from Bangladesh, we don’t have to travel abroad for fairs. A platform like Intex is essential for staying competitive in terms of pricing and sourcing.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
+  {
+    id: 'BT_BD_26_03',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/masfiq-hassan.PNG',
+    name: 'Masfiq Hassan',
+    designation: 'Buyer',
+    company: 'Nine United Bangladesh Limited',
+    country: 'Bangladesh',
+    message: "Intex is a great opportunity for everyone involved in sourcing. We are very interested in exploring new suppliers and sourcing opportunities. The platform gives us the chance to discover new products, explore textile solutions and identify potential suppliers for our business.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
+  {
+    id: 'BT_BD_26_04',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/nafis-habib.PNG',
+    name: 'Nafis Habib',
+    designation: 'Buyer',
+    company: 'Pds (North America)',
+    country: 'North America',
+    message: "Intex is very helpful for discovering sourcing facilities, meeting new suppliers and identifying new trends. We have made many valuable contacts and received samples for our upcoming seasons.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
+  {
+    id: 'BT_BD_26_05',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/shahul-hameed.PNG',
+    name: 'Shahul Hameed Mohammed Shakir',
+    designation: 'Buyer',
+    company: 'Royal Apparel Lanka Pvt Ltd',
+    country: 'Sri Lanka',
+    message: "I am very happy to visit Intex Bangladesh. It helped me discover different fabrics, fashions and new ways to improve my business in Sri Lanka. I found two or three companies from India and Bangladesh and look forward to developing business with them.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
+  {
+    id: 'BT_BD_26_06',
+    logo: '/assets/intex-bangladesh/buyer-testimonial-bangladesh-2026/aditya-puri.PNG',
+    name: 'Aditya Puri',
+    designation: 'Buyer',
+    company: 'Whizzo Textiles Pvt Ltd',
+    country: 'India',
+    message: "Intex Bangladesh has been a great opportunity for us to discover new suppliers, potential customers and innovative textiles. We connected with companies from Bangladesh, China and India, helping us explore new products, fulfil our sourcing needs and discover opportunities to expand our business.",
+    showName: 'Intex Bangladesh',
+    dates: '18-20 June',
+    showCountry: 'Bangladesh',
+    year: 2026
+  },
   // 2025 Records
   {
     id: 'BT_25_01',

@@ -5,6 +5,16 @@ const nvtex = "/assets/img/exhibitortestinomial/BD/nvtex.png";
 const ganga = "/assets/img/exhibitortestinomial/BD/ganga.png";
 const sulochna = "/assets/img/exhibitortestinomial/BD/sulochna.png";
 const nivada = "/assets/img/exhibitortestinomial/BD/nivada.png";
+const DownloadLogo = "https://sl.intexsouthasia.com/assets/img/Download-Logo.png";
+
+// Bangladesh 2026 Exhibitor Images (Local Verified)
+const gopinathBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/gopinath.PNG";
+const mittalBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/mittal.PNG";
+const premcoBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/premco.PNG";
+const fujianBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/fujiyan-yaoyuan-textile.PNG";
+const tianmenBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/tianmen-shenghe-nylon.PNG";
+const gimatexBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/gimatex.png";
+const frederickBD2026 = "/assets/intex-bangladesh/exhibitor-testimonial-bangladesh-2026/Frederick-U-Salcedo.PNG";
 
 // Sri Lanka Images
 const heyleys = "/assets/img/exhibitortestinomial/SL/heyleys.png";
@@ -124,6 +134,86 @@ export const exhibitorstestBD = {
       compnay: "Credence",
       designation: "India",
       para: "We are the manufacturer of recycled polyester fiber, this is the first time we have exhibited in Intex Bangladesh, Intex has help us to build up connection and explore different set of buyers, thank you Intex",
+      video: "",
+    },
+  ],
+
+  2026: [
+    {
+      Img: gopinathBD2026,
+      compnay: "Gopinath Chem Tech Ltd.",
+      designation: "Harshal Shah",
+      para: "Intex has been a valuable platform for us to explore the Bangladeshi textile market. We connected with Intex through Chemexcil and, based on positive feedback, decided to participate. The show helped us connect with potential local partners and explore opportunities to grow our business in Bangladesh.",
+      video: "",
+    },
+    {
+      Img: DownloadLogo,
+      compnay: "Kewalram Textiles Pvt. Ltd.",
+      designation: "Dhaera Shah",
+      para: "Intex has been a very good platform for us to connect with international buyers, especially in Bangladesh. We are hoping to meet our existing customers, connect with new buyers and explore new channels. It's always a great opportunity to connect.",
+      video: "",
+    },
+    {
+      Img: mittalBD2026,
+      compnay: "Mittal Silk Mills Pvt. Ltd. / Cords Sewing",
+      designation: "Tapesh Agarwal",
+      para: "It’s been a very nice experience at Intex. This is our first time here, and the turnout has been quite good. Bangladesh is a major textile market, and Intex is a great platform to connect with textile buyers.",
+      video: "",
+    },
+    {
+      Img: premcoBD2026,
+      compnay: "Premco Global",
+      designation: "Chirag Jhaveri",
+      para: "Our experience at Intex has been very good, with a very positive response from customers. Bangladesh is a very big market for us, and the exhibition is helping us create brand awareness, connect with potential customers, generate inquiries, and explore new business opportunities.",
+      video: "",
+    },
+    {
+      Img: fujianBD2026,
+      compnay: "Fujian Yaoyuan Textile Technology Co., Ltd.",
+      designation: "Leo",
+      para: "It has been a very nice experience at Intex. We are happy to meet new customers and connect with potential buyers. Everything has been good, and we are very pleased with our experience at the show.",
+      video: "",
+    },
+    {
+      Img: tianmenBD2026,
+      compnay: "Tianmen Shenghe Nylon Technology Co., Ltd.",
+      designation: "Helen Liu",
+      para: "Bangladesh has a really big and potential market for us. This is our second time participating in Intex. The quality of customers is really higher, and we have received a very good response.",
+      video: "",
+    },
+    {
+      Img: gimatexBD2026,
+      compnay: "Gimatex Industries Pvt. Ltd.",
+      designation: "Anurag Mohota",
+      para: "Intex is an excellent platform to connect with local and international buyers, offering great opportunities to showcase our products and connect with buyers seeking quality yarns, grey fabrics, and finished fabrics.",
+      video: "",
+    },
+    {
+      Img: frederickBD2026,
+      compnay: "L.V.W Group Co., Ltd.",
+      designation: "Frederick U. Salcedo",
+      para: "Intex is a good platform to promote our business and build strong relationships with our partners. Through Intex, we see great opportunities for partnerships with Bangladesh and international stakeholders.",
+      video: "",
+    },
+    {
+      Img: DownloadLogo,
+      compnay: "Shahzad Textile Mills Ltd.",
+      designation: "Abdul Majid",
+      para: "Intex Bangladesh is a great platform to showcase our socks capabilities and capacities, develop good connections with local and international buyers, and explore business opportunities worldwide.",
+      video: "",
+    },
+    {
+      Img: nvtex,
+      compnay: "NSV Sourcing",
+      designation: "MD Babul",
+      para: "Intex provides an excellent opportunity to expand our yarn and fabric business, connect with apparel buyers, and explore new export markets across Bangladesh, India, China.",
+      video: "",
+    },
+    {
+      Img: DownloadLogo,
+      compnay: "Purnima International",
+      designation: "Ashim Biswas",
+      para: "Intex Bangladesh has received a positive response for us, helping us connect with quality buyers and explore promising business opportunities.",
       video: "",
     },
   ],
