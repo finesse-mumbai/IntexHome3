@@ -293,42 +293,99 @@ const glimpseBd2026 = Array.from({ length: 12 }, (_, index) => `/assets/intex-ba
 const glimpse2025 = Array.from({ length: 12 }, (_, index) => `/assets/intex-bangladesh/img/glimpsesofibf/2025/${index + 1}.png`);
 const glimpse2024 = Array.from({ length: 14 }, (_, index) => `/assets/intex-bangladesh/img/glimpsesofibf/${index + 1}.jpg`);
 
-const speakerTestimonials = [
+const bdSpeakerTestimonials = [
   {
-    img: "AKM-Saifur-Rahman-Forhad.png",
+    img: "/assets/intex-bangladesh/img/testinomial/AKM-Saifur-Rahman-Forhad.png",
     name: "AKM Saifur Rahman Farhad",
     designation: "BGBA",
     quote:
       "Intex is doing very well, I should say, from the business concept of apparel. It's really good to see the showcasing of all the products and accessories under the same umbrella.",
   },
   {
-    img: "Abrar-Sayem-BAYLA.png",
+    img: "/assets/intex-bangladesh/img/testinomial/Abrar-Sayem-BAYLA.png",
     name: "Abrar Hossain",
     designation: "BAYLA",
     quote:
       "Thank you, Intex, for organizing this event. Definitely, the industry needs events like this, where people come together and can actually see what each of them is developing, what the suppliers are doing, and what the buyers actually want.",
   },
   {
-    img: "Masud-Kabir-Motex-Fashion.png",
+    img: "/assets/intex-bangladesh/img/testinomial/Masud-Kabir-Motex-Fashion.png",
     name: "Masud Kabir",
     designation: "Motex Fashion",
     quote:
       "Intex has organized such a fantastic fair with many materials, different ideas, innovations and new things. Good luck.",
   },
   {
-    img: "Ahsan-Mahmud-Nordic-Sourcing.png",
+    img: "/assets/intex-bangladesh/img/testinomial/Ahsan-Mahmud-Nordic-Sourcing.png",
     name: "Ahsan Mahmood",
     designation: "Nordic Sourcing",
     quote: "Intex is a good platform for all the brands and buyers altogether.",
   },
   {
-    img: "Mahabub-3rd-Eye.jpg",
+    img: "/assets/intex-bangladesh/img/testinomial/Mahabub-3rd-Eye.jpg",
     name: "Md. Mahbur Rahman",
     designation: "R&G 3rd Eye",
     quote:
       "This type of event is very helpful for us and for the audience as well. We get to learn a lot about the industry and understand how we can solve industry problems using AI.",
   },
 ];
+
+const slSpeakerTestimonials = [
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Dr-Leonie-Vaas.jpg",
+    name: "Dr. Leonie Vaas",
+    designation: "General Manager Sustainability, Hirdaramani Apparel",
+    quote:
+      "I would like to congratulate INTEX for bringing this important exhibition to Sri Lanka, one of the leading apparel manufacturing countries. The IBF and its knowledge-sharing sessions are also very valuable, providing an interesting platform for participants to exchange ideas, insights and experiences.",
+  },
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Dammika-Fernando.jpg",
+    name: "Dammika Fernando",
+    designation: "Chairman, Free Trade Zone Manufacturers Association",
+    quote:
+      "It’s a pleasure to be part of the business forum and panel discussions, which are very important for the development of the industry. I’m really happy to contribute and share my knowledge as a speaker.",
+  },
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Hasib-Omar.jpg",
+    name: "Mr. Hasib Omar",
+    designation: "CEO, Moose Clothing Company",
+    quote:
+      "It was very interactive being part of this IBF session, bringing together different perspectives and a lot of learning. It was also a great opportunity to interact and network with industry leaders and discuss key topics, such as how AI can transform businesses.",
+  },
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mrs-Ruwanthi-Fernando.jpg",
+    name: "Mrs. Ruwanthi Fernando",
+    designation: "Global Director, Nagarro",
+    quote:
+      "I’m really delighted to be here today. These sessions highlight how knowledge, data and AI can be leveraged to elevate and grow the industry in Sri Lanka. Congratulations to INTEX for a successful exhibition and for creating a platform where people can learn, collaborate and grow through technology.",
+  },
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Thisum-Mendis.jpg",
+    name: "Mr. Thisum Mendis",
+    designation: "Vice President, Manufacturing Excellence - INQUBE Global",
+    quote:
+      "Sharing knowledge and collaboration are very important for the growth of our industry. INTEX provides a great platform to explore new technologies and connect with suppliers and partners. I thank the organizers for bringing the industry together and creating opportunities to take it to the next level.",
+  },
+  {
+    img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Deeptha-Wijegunawardhana.jpg",
+    name: "Mr. Deeptha Wijegunawardhana",
+    designation: "Director – Process Innovation, MAS Silueta PVT LTD",
+    quote:
+      "I’d like to thank INTEX for giving us this opportunity. The Interactive Business Forum is extremely important for bringing the business, private, public and academic sectors together for knowledge sharing. Thank you very much, and all the best to INTEX and IBF.",
+  },
+];
+
+const slTestimonialVideos: Record<"2026" | "2025", { day: string; url: string }[]> = {
+  "2026": [
+    { day: "DAY 1", url: "https://www.youtube.com/embed/EErWxESgNEY" },
+    { day: "DAY 2", url: "https://www.youtube.com/embed/z219z6ZiP6o" },
+    { day: "DAY 3", url: "https://www.youtube.com/embed/HLFY1-q03ro" },
+  ],
+  "2025": [
+    { day: "DAY 1", url: "https://www.youtube.com/embed/gOJ-W3DiJ9k" },
+    { day: "DAY 2", url: "https://www.youtube.com/embed/LDcW5rBuYQg" },
+  ],
+};
 
 const getInitials = (name: string) =>
   name
@@ -658,50 +715,135 @@ const IBFSeminarSeriesPage: React.FC = () => {
       {/* YEAR-WISE TOPICS AND THEIR SPEAKERS */}
       <IbfYearWiseTopics />
 
-      <section className="bg-archive-cream py-20 px-6 md:px-12 border-y border-slate-200">
-        <div className="max-w-[1200px] mx-auto">
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
-            <div>
-              <span className="text-[14px] font-black tracking-[0.45em] text-archive-clay uppercase block mb-4">Speakers</span>
-              <h2 className="text-3xl md:text-5xl font-black tracking-tighter uppercase">Testimonial</h2>
-            </div>
-            <p className="text-slate-600 max-w-xl">
-              Voices from IBF speakers sharing why the forum matters for industry learning, sourcing, and collaboration.
-            </p>
+      <IbfSpeakersTestimonialSection />
+
+      <IbfGlimpsesSection />
+    </div>
+  );
+};
+
+const IbfSpeakersTestimonialSection: React.FC = () => {
+  const [selectedCountry, setSelectedCountry] = useState<"Sri Lanka" | "Bangladesh">("Sri Lanka");
+  const [slVideoYear, setSlVideoYear] = useState<"2026" | "2025">("2026");
+
+  return (
+    <section className="bg-archive-cream py-20 px-6 md:px-12 border-y border-slate-200">
+      <div className="max-w-[1200px] mx-auto">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 border-b border-slate-200 pb-8">
+          <div>
+            <span className="text-[14px] font-black tracking-[0.45em] text-archive-clay uppercase block mb-4">Speakers</span>
+            <h2 className="text-3xl md:text-5xl font-black tracking-tighter uppercase">Testimonial</h2>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-            <div className="bg-white p-3 shadow-xl">
-              <iframe
-                className="w-full aspect-video bg-archive-charcoal"
-                src="https://www.youtube.com/embed/98nQFzG-yzQ?si=mFQglxNaCAIzPBl8"
-                title="IBF Speaker Testimonial"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
+
+          <div className="flex flex-wrap items-center gap-3">
+            {(["Sri Lanka", "Bangladesh"] as const).map((country) => (
+              <button
+                key={country}
+                onClick={() => setSelectedCountry(country)}
+                className={`px-6 py-2.5 text-[13px] font-black tracking-[0.15em] uppercase border transition-colors ${
+                  selectedCountry === country
+                    ? "bg-archive-charcoal text-white border-archive-charcoal"
+                    : "bg-white text-slate-700 border-slate-300 hover:border-archive-charcoal"
+                }`}
+              >
+                {country}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {selectedCountry === "Sri Lanka" ? (
+          <div className="space-y-12">
+            {/* Sri Lanka Year-wise Testimonial Videos */}
+            <div>
+              <div className="flex items-center gap-3 mb-6">
+                <span className="text-[12px] font-black tracking-[0.25em] text-slate-500 uppercase">Video Year</span>
+                {(["2026", "2025"] as const).map((yr) => (
+                  <button
+                    key={yr}
+                    onClick={() => setSlVideoYear(yr)}
+                    className={`px-5 py-2 text-[12px] font-black tracking-[0.15em] uppercase border transition-colors ${
+                      slVideoYear === yr
+                        ? "bg-archive-clay text-white border-archive-clay"
+                        : "bg-white text-slate-700 border-slate-300 hover:border-archive-clay hover:text-archive-clay"
+                    }`}
+                  >
+                    {yr}
+                  </button>
+                ))}
+              </div>
+
+              <div className={`grid grid-cols-1 md:grid-cols-2 ${slVideoYear === "2026" ? "lg:grid-cols-3" : ""} gap-6`}>
+                {slTestimonialVideos[slVideoYear].map((video) => (
+                  <div key={`${slVideoYear}-${video.day}`} className="bg-white p-3 shadow-md border border-slate-200">
+                    <p className="text-[12px] font-black tracking-[0.25em] uppercase text-archive-clay mb-2 px-1">
+                      {video.day} · {slVideoYear}
+                    </p>
+                    <iframe
+                      className="w-full aspect-video bg-archive-charcoal"
+                      src={video.url}
+                      title={`Sri Lanka IBF Speaker Testimonial ${slVideoYear} ${video.day}`}
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                    />
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="grid grid-cols-1 gap-4">
-              {speakerTestimonials.map((testimonial) => (
-                <div key={testimonial.name} className="bg-white p-5 flex gap-4 items-start border border-slate-200">
+
+            {/* Sri Lanka Speaker Quotes */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {slSpeakerTestimonials.map((testimonial) => (
+                <div key={testimonial.name} className="bg-white p-6 flex gap-4 items-start border border-slate-200">
                   <img
-                    src={`/assets/intex-bangladesh/img/testinomial/${testimonial.img}`}
+                    src={testimonial.img}
                     alt={testimonial.name}
+                    loading="lazy"
                     className="w-16 h-16 rounded-full object-cover object-center bg-archive-cream border shrink-0"
                   />
                   <div>
                     <Quote size={18} className="text-archive-clay mb-2" />
                     <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
                     <p className="mt-3 font-black text-[14px] text-slate-900">{testimonial.name}</p>
-                    <p className="text-[14px] text-slate-500 font-bold">{testimonial.designation}</p>
+                    <p className="text-[13px] text-slate-500 font-bold">{testimonial.designation}</p>
                   </div>
                 </div>
               ))}
             </div>
           </div>
-        </div>
-      </section>
-
-      <IbfGlimpsesSection />
-    </div>
+        ) : (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div className="bg-white p-3 shadow-xl border border-slate-200">
+              <iframe
+                className="w-full aspect-video bg-archive-charcoal"
+                src="https://www.youtube.com/embed/VGMu9msgN5I"
+                title="Bangladesh IBF Speaker Testimonial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            <div className="grid grid-cols-1 gap-4">
+              {bdSpeakerTestimonials.map((testimonial) => (
+                <div key={testimonial.name} className="bg-white p-5 flex gap-4 items-start border border-slate-200">
+                  <img
+                    src={testimonial.img}
+                    alt={testimonial.name}
+                    loading="lazy"
+                    className="w-16 h-16 rounded-full object-cover object-center bg-archive-cream border shrink-0"
+                  />
+                  <div>
+                    <Quote size={18} className="text-archive-clay mb-2" />
+                    <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
+                    <p className="mt-3 font-black text-[14px] text-slate-900">{testimonial.name}</p>
+                    <p className="text-[13px] text-slate-500 font-bold">{testimonial.designation}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
   );
 };
 
