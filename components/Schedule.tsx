@@ -5,7 +5,6 @@ import { B2B_IMAGES } from '../constants/b2bImages';
 const UPCOMING_EVENTS = [
   {
     id: 'u1',
-    date: '22 Jun 2027',
     title: 'VIP Opening Ceremony',
     location: 'ICCB, Dhaka, Bangladesh',
     logo: '/assets/OC LOGO.png',
@@ -24,7 +23,6 @@ const UPCOMING_EVENTS = [
   },
   {
     id: 'u2',
-    date: '22 Jun 2027',
     title: 'Interactive Business Forum Seminar Series (IBF)',
     location: 'ICCB, Dhaka, Bangladesh',
     logo: '/assets/img/output-onlinepngtools.png',
@@ -41,7 +39,6 @@ const UPCOMING_EVENTS = [
   },
   {
     id: 'u3',
-    date: '24 Jun 2027',
     title: 'B2B Meetings & Networking Session',
     location: 'ICCB, Dhaka, Bangladesh',
     logo: '/assets/B2B LOGO.png',
@@ -125,11 +122,10 @@ const EventImageSlider: React.FC<{ images: string[]; title: string }> = ({ image
               setStartIndex(dotIdx);
             }}
             aria-label={`Go to slide ${dotIdx + 1}`}
-            className={`h-1.5 rounded-full transition-all duration-300 pointer-events-auto ${
-              startIndex === dotIdx
-                ? 'w-6 bg-archive-clay'
-                : 'w-1.5 bg-archive-charcoal/30 hover:bg-archive-charcoal/60'
-            }`}
+            className={`h-1.5 rounded-full transition-all duration-300 pointer-events-auto ${startIndex === dotIdx
+              ? 'w-6 bg-archive-clay'
+              : 'w-1.5 bg-archive-charcoal/30 hover:bg-archive-charcoal/60'
+              }`}
           />
         ))}
       </div>
@@ -163,11 +159,8 @@ const Schedule: React.FC = () => {
             >
               {/* LEFT SIDE OF BOX: Event Details & Action Buttons (40%) */}
               <div className="lg:col-span-4 p-7 sm:p-9 lg:p-10 flex flex-col justify-between space-y-6">
-                {/* Date & Location Line */}
+                {/* Location Line */}
                 <div className="flex flex-wrap items-center gap-3 text-xs">
-                  <span className="px-3.5 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay font-bold tracking-wider uppercase">
-                    {event.date}
-                  </span>
                   <span className="font-semibold text-archive-charcoal/70">{event.location}</span>
                 </div>
 
