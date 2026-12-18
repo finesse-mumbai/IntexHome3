@@ -9,46 +9,69 @@ interface PostShowReport {
   text: string;
   link: string;
   year: string;
+  country: 'Sri Lanka' | 'Bangladesh' | 'India' | 'Sri Lanka & Bangladesh';
+  countries: ('Sri Lanka' | 'Bangladesh' | 'India')[];
 }
 
 const REPORT_DATA: PostShowReport[] = [
-  { id: 'PSR_SL_25', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/POST-SHOW-REPORT-INTEX-SRILANKA-2025.jpg', text: 'Post Show Report 2025', link: "https://online.intexsouthasia.com/books/lkqm/", year: '2025' },
-  { id: 'PSR_24_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/PSR-1.png', text: 'Post Show Report 2024', link: "https://online.intexsouthasia.com/books/aeai/", year: '2024' },
-  { id: 'PSR_24_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/Intex-Sri-Lanka-2024-Post-Show-Report-1.png', text: 'Post Show Report 2024', link: "https://online.intexsouthasia.com/books/criu/", year: '2024' },
-  { id: 'PSR_24_03', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/Intex-Bangladesh-2024-Post-Show-Report-1_cover.png', text: 'Post Show Report 2024', link: "https://online.intexsouthasia.com/books/mihj/", year: '2024' },
-  { id: 'PSR_23_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/POST-SHOW-REPORT-INTEX-s1.jpg', text: 'Post Show Report 2023', link: "https://online.intexsouthasia.com/books/juqc/", year: '2023' },
-  { id: 'PSR_23_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2023-2.png', text: 'Post Show Report 2023', link: "https://online.intexsouthasia.com/books/dxkv/", year: '2023' },
-  { id: 'PSR_23_03', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/post-report-2023.png', text: 'Post Show Report 2023', link: "https://online.intexsouthasia.com/books/wxtm/", year: '2023' },
-  { id: 'PSR_22_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2022-1.png', text: 'Post Show Report 2022', link: "https://online.intexsouthasia.com/books/htkh/", year: '2022' },
-  { id: 'PSR_22_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2022.png', text: 'Post Show Report 2022', link: "https://online.intexsouthasia.com/books/uxcr/", year: '2022' },
-  { id: 'PSR_21_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2021-1.png', text: 'Post Show Report 2021', link: "https://online.intexsouthasia.com/books/pxzd/", year: '2021' },
-  { id: 'PSR_21_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2021-2.jpg', text: 'Post Show Report 2021', link: "https://online.intexsouthasia.com/books/mwes/", year: '2021' },
-  { id: 'PSR_19_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2019.png', text: 'Post Show Report 2019', link: "https://online.intexsouthasia.com/books/lkfh/", year: '2019' },
-  { id: 'PSR_18_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2018.png', text: 'Post Show Report 2018', link: "https://sl.intexsouthasia.com/assets/post-show-report/mobile/index.html#p=1", year: '2018' },
-  { id: 'PSR_17_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2017.png', text: 'Post Show Report 2017', link: "https://online.intexsouthasia.com/books/mubt/", year: '2017' },
-  { id: 'PSR_16_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2016.png', text: 'Post Show Report 2016', link: "https://online.anyflip.com/ovon/hmqi/mobile/index.html#p=1", year: '2016' },
-  { id: 'PSR_15_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2015.png', text: 'Post Show Report 2015', link: "https://online.intexsouthasia.com/books/wmxu/", year: '2015' }
+  { id: 'PSR_SL_26', img: '/assets/intex-srilanka/img/postshowreport/srilanka-post-show-report-2026.jpg', text: 'Intex Sri Lanka Post Show Report 2026', link: "https://online.intexsouthasia.com/books/ansz/", year: '2026', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_BD_26', img: '/assets/intex-bangladesh/img/postshowreport/Post-Show-Report-2026.jpg', text: 'Intex Bangladesh Post Show Report 2026', link: "https://online.intexsouthasia.com/books/bkwb/", year: '2026', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_SL_25', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/POST-SHOW-REPORT-INTEX-SRILANKA-2025.jpg', text: 'Intex Sri Lanka Post Show Report 2025', link: "https://online.intexsouthasia.com/books/gfpl/", year: '2025', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_BD_25', img: '/assets/intex-bangladesh/img/postshowreport/POST-SHOW-REPORT-INTEX-BANGLADESH-2025.jpg', text: 'Intex Bangladesh Post Show Report 2025', link: "https://online.anyflip.com/qpeq/ubzu/mobile/index.html", year: '2025', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_24_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/PSR-1.png', text: 'InMac Sri Lanka Post Show Report 2024', link: "https://online.intexsouthasia.com/books/aeai/", year: '2024', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_24_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/Intex-Sri-Lanka-2024-Post-Show-Report-1.png', text: 'Intex Sri Lanka Post Show Report 2024', link: "https://online.intexsouthasia.com/books/criu/", year: '2024', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_24_03', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/Intex-Bangladesh-2024-Post-Show-Report-1_cover.png', text: 'Intex Bangladesh Post Show Report 2024', link: "https://online.intexsouthasia.com/books/mihj/", year: '2024', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_23_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2023-2.png', text: 'Intex Sri Lanka Post Show Report 2023', link: "https://online.intexsouthasia.com/books/dxkv/", year: '2023', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_23_03', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/post-report-2023.png', text: 'Intex Bangladesh Post Show Report 2023', link: "https://online.intexsouthasia.com/books/wxtm/", year: '2023', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_23_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/POST-SHOW-REPORT-INTEX-s1.jpg', text: 'Intex India Post Show Report 2023', link: "https://online.intexsouthasia.com/books/juqc/", year: '2023', country: 'India', countries: ['India'] },
+  { id: 'PSR_22_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2022.png', text: 'Intex Bangladesh Post Show Report 2022', link: "https://online.intexsouthasia.com/books/uxcr/", year: '2022', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_22_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2022-1.png', text: 'Intex India Post Show Report 2022', link: "https://online.intexsouthasia.com/books/htkh/", year: '2022', country: 'India', countries: ['India'] },
+  { id: 'PSR_21_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2021-1.png', text: 'Intex Sri Lanka Virtual Post Show Report 2021', link: "https://online.intexsouthasia.com/books/pxzd/", year: '2021', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_21_02', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2021-2.jpg', text: 'Intex Bangladesh Virtual Post Show Report 2021', link: "https://online.intexsouthasia.com/books/mwes/", year: '2021', country: 'Bangladesh', countries: ['Bangladesh'] },
+  { id: 'PSR_19_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2019.png', text: 'Intex Sri Lanka & Bangladesh Post Show Report 2019', link: "https://online.intexsouthasia.com/books/lkfh/", year: '2019', country: 'Sri Lanka & Bangladesh', countries: ['Sri Lanka', 'Bangladesh'] },
+  { id: 'PSR_18_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2018.png', text: 'Intex Sri Lanka Post Show Report 2018', link: "https://sl.intexsouthasia.com/assets/post-show-report/mobile/index.html#p=1", year: '2018', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_17_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2017.png', text: 'Intex Sri Lanka Post Show Report 2017', link: "https://online.intexsouthasia.com/books/mubt/", year: '2017', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_16_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2016.png', text: 'Intex Sri Lanka Post Show Report 2016', link: "https://online.anyflip.com/ovon/hmqi/mobile/index.html#p=1", year: '2016', country: 'Sri Lanka', countries: ['Sri Lanka'] },
+  { id: 'PSR_15_01', img: 'https://sl.intexsouthasia.com/assets/img/postshowreport/ps-report-2015.png', text: 'Intex Sri Lanka Post Show Report 2015', link: "https://online.intexsouthasia.com/books/wmxu/", year: '2015', country: 'Sri Lanka', countries: ['Sri Lanka'] }
 ];
 
+const COUNTRIES = ['ALL', 'SRI LANKA', 'BANGLADESH', 'INDIA'] as const;
+
 const PostShowReportPage: React.FC = () => {
-  const [filterYear, setFilterYear] = useState('ALL');
+  const [filterCountry, setFilterCountry] = useState<string>('ALL');
+  const [filterYear, setFilterYear] = useState<string>('ALL');
 
   const years = useMemo(() => {
-    const uniqueYears = Array.from(new Set(REPORT_DATA.map(r => r.year))).sort((a, b) => b.localeCompare(a));
+    const source = filterCountry === 'ALL'
+      ? REPORT_DATA
+      : REPORT_DATA.filter(r => r.countries.some(c => c.toUpperCase() === filterCountry));
+    const uniqueYears = Array.from(new Set(source.map(r => r.year))).sort((a, b) => Number(b) - Number(a));
     return ['ALL', ...uniqueYears];
-  }, []);
+  }, [filterCountry]);
+
+  const handleCountryChange = (country: string) => {
+    setFilterCountry(country);
+    setFilterYear('ALL');
+  };
 
   const filteredReports = useMemo(() => {
-    return filterYear === 'ALL'
-      ? REPORT_DATA
-      : REPORT_DATA.filter(r => r.year === filterYear);
-  }, [filterYear]);
+    const countryRank = (c: string) => (c.startsWith('Sri Lanka') ? 0 : c === 'Bangladesh' ? 1 : 2);
+    return REPORT_DATA.filter(r => {
+      const countryMatch = filterCountry === 'ALL' || r.countries.some(c => c.toUpperCase() === filterCountry);
+      const yearMatch = filterYear === 'ALL' || r.year === filterYear;
+      return countryMatch && yearMatch;
+    }).sort((a, b) => {
+      const yearDiff = Number(b.year) - Number(a.year);
+      if (yearDiff !== 0) return yearDiff;
+      return countryRank(a.country) - countryRank(b.country);
+    });
+  }, [filterCountry, filterYear]);
 
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Page Header */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
-        <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
+        <div className="flex flex-col gap-10">
           <div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               POST SHOW <br className="hidden lg:inline" />
@@ -56,39 +79,58 @@ const PostShowReportPage: React.FC = () => {
             </h1>
           </div>
 
-          <div className="flex flex-wrap border border-archive-charcoal/10 bg-white p-1 shrink-0 max-w-full">
-            {years.map((yr) => (
-              <button
-                key={yr}
-                onClick={() => setFilterYear(yr)}
-                className={`px-4 md:px-6 py-3 text-[13px] md:text-[14px] font-black tracking-widest transition-all uppercase ${filterYear === yr ? 'bg-archive-charcoal text-white' : 'text-archive-charcoal/40 hover:text-archive-charcoal'}`}
-              >
-                {yr}
-              </button>
-            ))}
+          {/* Country & Year Filters */}
+          <div className="flex flex-col lg:flex-row gap-8 border-y border-archive-charcoal/10 py-8">
+            <div className="space-y-3">
+              <span className="text-[13px] font-black tracking-widest opacity-40 uppercase block">Country Edition</span>
+              <div className="flex flex-wrap border border-archive-charcoal/10 bg-white p-1">
+                {COUNTRIES.map((country) => (
+                  <button
+                    key={country}
+                    onClick={() => handleCountryChange(country)}
+                    className={`px-5 md:px-6 py-3 text-[13px] md:text-[14px] font-black tracking-widest transition-all uppercase ${filterCountry === country ? 'bg-archive-clay text-white' : 'text-archive-charcoal/40 hover:text-archive-charcoal'}`}
+                  >
+                    {country}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <span className="text-[13px] font-black tracking-widest opacity-40 uppercase block">Year</span>
+              <div className="flex flex-wrap border border-archive-charcoal/10 bg-white p-1">
+                {years.map((yr) => (
+                  <button
+                    key={yr}
+                    onClick={() => setFilterYear(yr)}
+                    className={`px-4 md:px-5 py-3 text-[13px] md:text-[14px] font-black tracking-widest transition-all uppercase ${filterYear === yr ? 'bg-archive-charcoal text-white' : 'text-archive-charcoal/40 hover:text-archive-charcoal'}`}
+                  >
+                    {yr}
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Reports Grid */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto">
-        <AnimatePresence mode="popLayout">
+        <AnimatePresence mode="wait">
           <motion.div
-            key={filterYear}
+            key={`${filterCountry}-${filterYear}`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.5 }}
+            transition={{ duration: 0.25 }}
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-6"
           >
             {filteredReports.map((report, idx) => (
               <motion.div
                 key={report.id}
-                layout
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: idx * 0.03 }}
+                initial={{ opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1], delay: idx * 0.04 }}
                 className="bg-white group relative aspect-[3/5] overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-700"
               >
                 {/* Visual Frame */}
@@ -104,9 +146,14 @@ const PostShowReportPage: React.FC = () => {
                     />
                     <div className="absolute inset-0 bg-archive-charcoal/10 group-hover:bg-transparent transition-colors"></div>
                   </div>
-                  {/* Year Badge */}
-                  <div className="absolute top-4 left-4 bg-archive-charcoal text-white px-3 py-1 text-[14px] font-mono font-black z-10 group-hover:bg-archive-clay transition-colors shadow-sm">
-                    {report.year}
+                  {/* Year & Country Badges */}
+                  <div className="absolute top-4 left-4 flex items-center gap-2 z-10">
+                    <div className="bg-archive-charcoal text-white px-3 py-1 text-[13px] font-mono font-black group-hover:bg-archive-clay transition-colors shadow-sm">
+                      {report.year}
+                    </div>
+                    <div className="bg-archive-clay text-white px-3 py-1 text-[11px] font-black tracking-widest uppercase shadow-sm">
+                      {report.country}
+                    </div>
                   </div>
                 </div>
 
