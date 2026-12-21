@@ -1,22 +1,22 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  Download, 
-  Calendar, 
-  Clock, 
-  MapPin, 
-  ArrowUpRight, 
-  Globe, 
-  Phone, 
-  Mail, 
-  Building2, 
-  CheckCircle2, 
-  Sparkles, 
-  Users, 
-  Layers, 
-  ShieldCheck, 
-  FileText, 
-  Tag, 
+import {
+  Download,
+  Calendar,
+  Clock,
+  MapPin,
+  ArrowUpRight,
+  Globe,
+  Phone,
+  Mail,
+  Building2,
+  CheckCircle2,
+  Sparkles,
+  Users,
+  Layers,
+  ShieldCheck,
+  FileText,
+  Tag,
   ExternalLink,
   ChevronRight
 } from 'lucide-react';
@@ -44,7 +44,7 @@ interface FactsheetItem {
   venue: string;
   venueFull: string;
   website: string;
-  pdfUrl: string;
+  pdfUrl?: string;
   regUrl: string;
   timings: TimingRow[];
   highlights: string[];
@@ -89,12 +89,12 @@ const FACTSHEET_DATA: FactsheetItem[] = [
       'VIP Platinum Lounge for B2B Meetings'
     ],
     countries: [
-      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia', 
-      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey', 
+      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia',
+      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey',
       'Italy', 'UK', 'Egypt', 'USA', 'and more...'
     ],
     categories: [
-      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics', 
+      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics',
       'Clothing Accessories', 'Design Studios', 'Trends & Fashion Forecasters', 'Allied Services', 'and more...'
     ],
     buyerProfiles: [
@@ -142,7 +142,7 @@ const FACTSHEET_DATA: FactsheetItem[] = [
     venue: 'BMICH, Colombo, Sri Lanka',
     venueFull: 'Bandaranaike Memorial International Conference Hall (BMICH), Colombo',
     website: 'sl.intexsouthasia.com',
-    pdfUrl: 'https://sl.intexsouthasia.com/assets/pdf/Brochure.pdf',
+    pdfUrl: '/assets/pdf/intex-2026-fact-sheet-srilanka.pdf',
     regUrl: '/buyer-registration?country=sl',
     timings: [
       { date: '04 August', day: 'Wednesday', hours: '10.00 a.m. - 7.00 p.m.' },
@@ -162,12 +162,12 @@ const FACTSHEET_DATA: FactsheetItem[] = [
       'VIP Platinum Lounge for B2B Meetings'
     ],
     countries: [
-      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia', 
-      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey', 
+      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia',
+      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey',
       'Italy', 'UK', 'Egypt', 'USA', 'and more...'
     ],
     categories: [
-      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics', 
+      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics',
       'Clothing Accessories', 'Design Studios', 'Trends & Fashion Forecasters', 'Allied Services', 'and more...'
     ],
     buyerProfiles: [
@@ -215,7 +215,7 @@ const FACTSHEET_DATA: FactsheetItem[] = [
     venue: 'JICC, Jakarta',
     venueFull: 'Jakarta International Convention Center (JICC), Jakarta',
     website: 'www.intexworldexpo.com',
-    pdfUrl: 'https://sl.intexsouthasia.com/assets/pdf/Brochure.pdf',
+    pdfUrl: '/assets/pdf/indonesia-factsheet.pdf',
     regUrl: '/buyer-registration?country=id',
     timings: [
       { date: '11 November', day: 'Thursday', hours: '10.00 a.m. - 7.00 p.m.' },
@@ -235,12 +235,12 @@ const FACTSHEET_DATA: FactsheetItem[] = [
       'VIP Platinum Lounge for B2B Meetings'
     ],
     countries: [
-      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia', 
-      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey', 
+      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia',
+      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey',
       'Italy', 'UK', 'Egypt', 'USA', 'and more...'
     ],
     categories: [
-      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics', 
+      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics',
       'Clothing Accessories', 'Design Studios', 'Trends & Fashion Forecasters', 'Allied Services', 'and more...'
     ],
     buyerProfiles: [
@@ -288,7 +288,6 @@ const FACTSHEET_DATA: FactsheetItem[] = [
     venue: 'Announcing Soon',
     venueFull: 'Venue Announcing Soon',
     website: 'in.intexsouthasia.com',
-    pdfUrl: 'https://in.intexsouthasia.com/assets/pdf/Brochure.pdf',
     regUrl: '/buyer-registration?country=in',
     timings: [],
     highlights: [
@@ -303,12 +302,12 @@ const FACTSHEET_DATA: FactsheetItem[] = [
       'VIP Platinum Lounge for B2B Meetings'
     ],
     countries: [
-      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia', 
-      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey', 
+      'India', 'Sri Lanka', 'Bangladesh', 'Thailand', 'Indonesia', 'Malaysia',
+      'Vietnam', 'China', 'Korea', 'Taiwan', 'Hong Kong', 'Turkey',
       'Italy', 'UK', 'Egypt', 'USA', 'and more...'
     ],
     categories: [
-      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics', 
+      'Fibres', 'Yarns', 'Apparel Fabrics', 'Denim Fabrics',
       'Clothing Accessories', 'Design Studios', 'Trends & Fashion Forecasters', 'Allied Services', 'and more...'
     ],
     buyerProfiles: [
@@ -349,8 +348,8 @@ const FACTSHEET_DATA: FactsheetItem[] = [
 const FactsheetPage: React.FC = () => {
   const [selectedTab, setSelectedTab] = useState<string>('ALL');
 
-  const filteredShows = selectedTab === 'ALL' 
-    ? FACTSHEET_DATA 
+  const filteredShows = selectedTab === 'ALL'
+    ? FACTSHEET_DATA
     : FACTSHEET_DATA.filter(item => item.countryCode === selectedTab);
 
   return (
@@ -369,51 +368,46 @@ const FactsheetPage: React.FC = () => {
           <div className="flex flex-wrap gap-2 bg-white/60 p-2 border border-archive-charcoal/10 rounded-sm">
             <button
               onClick={() => setSelectedTab('ALL')}
-              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
-                selectedTab === 'ALL'
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'ALL'
                   ? 'bg-archive-charcoal text-white shadow-md'
                   : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
-              }`}
+                }`}
             >
               All Shows
             </button>
             <button
               onClick={() => setSelectedTab('BD')}
-              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
-                selectedTab === 'BD'
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'BD'
                   ? 'bg-archive-clay text-white shadow-md'
                   : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
-              }`}
+                }`}
             >
               Bangladesh
             </button>
             <button
               onClick={() => setSelectedTab('SL')}
-              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
-                selectedTab === 'SL'
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'SL'
                   ? 'bg-archive-clay text-white shadow-md'
                   : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
-              }`}
+                }`}
             >
               Sri Lanka
             </button>
             <button
               onClick={() => setSelectedTab('ID')}
-              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
-                selectedTab === 'ID'
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'ID'
                   ? 'bg-archive-clay text-white shadow-md'
                   : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
-              }`}
+                }`}
             >
               Indonesia
             </button>
             <button
               onClick={() => setSelectedTab('IN')}
-              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${
-                selectedTab === 'IN'
+              className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'IN'
                   ? 'bg-archive-clay text-white shadow-md'
                   : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
-              }`}
+                }`}
             >
               India
             </button>
@@ -454,7 +448,7 @@ const FactsheetPage: React.FC = () => {
                         src={item.logo}
                         alt={item.name}
                         className="max-w-full h-auto max-h-28 object-contain"
-                      />
+                        loading="lazy" decoding="async" />
                     </div>
 
                     {/* Venue & Date Summary */}
@@ -493,50 +487,52 @@ const FactsheetPage: React.FC = () => {
                     >
                       EXHIBIT ENQUIRY <ArrowUpRight size={14} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                     </a>
-                    <a
-                      href={item.pdfUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full border border-archive-charcoal/30 text-archive-charcoal py-4 px-6 text-[12px] font-black tracking-[0.21em] hover:bg-archive-charcoal hover:text-white transition-all flex items-center justify-between group/btn uppercase"
-                    >
-                      DOWNLOAD PDF <Download size={14} className="group-hover/btn:translate-y-0.5 transition-transform" />
-                    </a>
+                    {item.pdfUrl && (
+                      <a
+                        href={item.pdfUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full border border-archive-charcoal/30 text-archive-charcoal py-4 px-6 text-[12px] font-black tracking-[0.21em] hover:bg-archive-charcoal hover:text-white transition-all flex items-center justify-between group/btn uppercase"
+                      >
+                        DOWNLOAD PDF <Download size={14} className="group-hover/btn:translate-y-0.5 transition-transform" />
+                      </a>
+                    )}
                   </div>
                 </div>
 
                 {/* Right Column: Complete PDF Content Details */}
                 <div className="lg:col-span-9 p-8 md:p-12 space-y-12 bg-white">
-                  
+
                   {/* 1. Exhibition Timings Breakdown Table */}
                   {item.timings.length > 0 && (
-                  <div className="space-y-4">
-                    <div className="flex items-center gap-3">
-                      <div className="w-8 h-px bg-archive-clay"></div>
-                      <span className="text-[12px] font-black tracking-[0.21em] text-archive-clay uppercase">
-                        Exhibition Timings & Schedule
-                      </span>
-                    </div>
-                    <div className="overflow-x-auto border border-archive-charcoal/10">
-                      <table className="w-full text-left border-collapse">
-                        <thead>
-                          <tr className="bg-archive-charcoal text-white text-[12px] font-black tracking-[0.14em] uppercase border-b border-archive-charcoal/10">
-                            <th className="py-3.5 px-6 border-r border-white/10">Fair Dates</th>
-                            <th className="py-3.5 px-6 border-r border-white/10">Fair Days</th>
-                            <th className="py-3.5 px-6">Opening Hours</th>
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-archive-charcoal/10 text-[13px] font-bold text-archive-charcoal/80">
-                          {item.timings.map((t, tIdx) => (
-                            <tr key={tIdx} className={tIdx % 2 === 0 ? 'bg-white' : 'bg-archive-cream/30'}>
-                              <td className="py-3.5 px-6 border-r border-archive-charcoal/10 font-black tracking-[0.035em] uppercase">{t.date}</td>
-                              <td className="py-3.5 px-6 border-r border-archive-charcoal/10 tracking-[0.035em] uppercase">{t.day}</td>
-                              <td className="py-3.5 px-6 tracking-[0.035em] uppercase text-archive-clay font-black">{t.hours}</td>
+                    <div className="space-y-4">
+                      <div className="flex items-center gap-3">
+                        <div className="w-8 h-px bg-archive-clay"></div>
+                        <span className="text-[12px] font-black tracking-[0.21em] text-archive-clay uppercase">
+                          Exhibition Timings & Schedule
+                        </span>
+                      </div>
+                      <div className="overflow-x-auto border border-archive-charcoal/10">
+                        <table className="w-full text-left border-collapse">
+                          <thead>
+                            <tr className="bg-archive-charcoal text-white text-[12px] font-black tracking-[0.14em] uppercase border-b border-archive-charcoal/10">
+                              <th className="py-3.5 px-6 border-r border-white/10">Fair Dates</th>
+                              <th className="py-3.5 px-6 border-r border-white/10">Fair Days</th>
+                              <th className="py-3.5 px-6">Opening Hours</th>
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
+                          </thead>
+                          <tbody className="divide-y divide-archive-charcoal/10 text-[13px] font-bold text-archive-charcoal/80">
+                            {item.timings.map((t, tIdx) => (
+                              <tr key={tIdx} className={tIdx % 2 === 0 ? 'bg-white' : 'bg-archive-cream/30'}>
+                                <td className="py-3.5 px-6 border-r border-archive-charcoal/10 font-black tracking-[0.035em] uppercase">{t.date}</td>
+                                <td className="py-3.5 px-6 border-r border-archive-charcoal/10 tracking-[0.035em] uppercase">{t.day}</td>
+                                <td className="py-3.5 px-6 tracking-[0.035em] uppercase text-archive-clay font-black">{t.hours}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
                     </div>
-                  </div>
                   )}
 
                   {/* 2. Show Highlights */}
@@ -567,8 +563,8 @@ const FactsheetPage: React.FC = () => {
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {item.countries.map((country, cIdx) => (
-                        <span 
-                          key={cIdx} 
+                        <span
+                          key={cIdx}
                           className="px-4 py-2.5 bg-archive-charcoal/5 text-archive-charcoal text-[12px] font-bold tracking-[0.035em] rounded-sm"
                         >
                           {country}
@@ -587,8 +583,8 @@ const FactsheetPage: React.FC = () => {
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {item.categories.map((cat, catIdx) => (
-                        <span 
-                          key={catIdx} 
+                        <span
+                          key={catIdx}
                           className="px-4 py-2.5 bg-archive-clay/10 text-archive-clay font-black text-[12px] tracking-[0.035em] rounded-sm"
                         >
                           ◆ {cat}

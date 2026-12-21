@@ -226,19 +226,19 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
 
   const handleExhibitorClick = () => {
     const eventParam =
-      eventId === 'ex-bd' ? 'bangladesh' :
-      eventId === 'ex-sl' ? 'srilanka' :
-      eventId === 'ex-in' ? 'india' :
-      eventId === 'ex-id' ? 'indonesia' : 'srilanka';
+      event.id === 'ex-bg' ? 'bangladesh' :
+      event.id === 'ex-sl' ? 'srilanka' :
+      event.id === 'ex-in' ? 'india' :
+      event.id === 'ex-id' ? 'indonesia' : 'srilanka';
     navigate(`/#enquiry-form?event=${eventParam}`);
     window.scrollTo(0, 0);
   };
 
   const handleBuyerClick = () => {
     const countryCode =
-      eventId === 'ex-bd' ? 'bd' :
-      eventId === 'ex-in' ? 'in' :
-      eventId === 'ex-id' ? 'id' : 'sl';
+      event.id === 'ex-bg' ? 'bd' :
+      event.id === 'ex-in' ? 'in' :
+      event.id === 'ex-id' ? 'id' : 'sl';
     navigate(`/#buyer-registration?country=${countryCode}`);
     window.scrollTo(0, 0);
   };
