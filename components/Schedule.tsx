@@ -225,7 +225,7 @@ const Schedule: React.FC = () => {
             </p>
           </div>
           <button
-            onClick={() => navigateTo('#enquiry-form?type=sponsor')}
+            onClick={() => navigateTo('#branding-opportunities')}
             className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-bold uppercase tracking-wider rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
           >
             Enquire Now

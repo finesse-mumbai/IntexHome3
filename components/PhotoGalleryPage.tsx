@@ -29,27 +29,39 @@ const makeAssets = (
 const range = (count: number, ext: string) => Array.from({ length: count }, (_, i) => `${i + 1}.${ext}`);
 
 const GALLERY_DATA: GalleryAsset[] = [
-  ...makeAssets('Bangladesh', '2025', '/assets/img/GalleryBD/2025', [
+  ...makeAssets('Bangladesh', '2026', '/assets/intex-bangladesh/img/Gallery/2026', [
+    '26.jpg', '27.jpg', '1.jpg', '2.jpg', '25.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg', '7.jpg',
+    '8.jpg', '9.jpg', '10.jpg', '11.jpg', '12.jpg', '30.jpg', '13.jpg', '14.jpg', '15.jpg', '16.jpg',
+    '17.jpg', '18.jpg', '19.jpg', '20.jpg', '21.jpg', '22.jpg', '23.jpg', '24.jpg', '29.jpg', '31.jpg',
+    '32.jpg', '33.jpg', '34.jpg', '35.jpg',
+  ]),
+  ...makeAssets('Bangladesh', '2025', '/assets/intex-bangladesh/img/Gallery/2025', [
     '1.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png', '9.png', '10.png', '10A.png',
     '11.png', '12.png', '13.png', '14.png', '15.png', '16.png', '17.png', '17A.png', '18.png', '19.png',
     '20.png', '21.png', '22.png', '23.png', '24.png', '25.png', '26.png', '27.png', '28.png', '29.png',
     '30.png', '31.png', '32.png', '33.png',
   ]),
-  ...makeAssets('Bangladesh', '2024', '/assets/img/GalleryBD/2024/large', range(16, 'jpg')),
-  ...makeAssets('Bangladesh', '2023', '/assets/img/GalleryBD/2023/large', range(16, 'jpg')),
-  ...makeAssets('Bangladesh', '2022', '/assets/img/GalleryBD/2022/large', [
+  ...makeAssets('Bangladesh', '2024', '/assets/intex-bangladesh/img/Gallery/2024/large', range(16, 'jpg')),
+  ...makeAssets('Bangladesh', '2023', '/assets/intex-bangladesh/img/Gallery/2023/large', range(16, 'jpg')),
+  ...makeAssets('Bangladesh', '2022', '/assets/intex-bangladesh/img/Gallery/2022/large', [
     '1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.png', '7.png', '8.png', '9.jpg', '10.png', '11.png', '12.png',
   ]),
-  ...makeAssets('Bangladesh', '2019', '/assets/img/GalleryBD/2019/large', range(12, 'jpg')),
+  ...makeAssets('Bangladesh', '2019', '/assets/intex-bangladesh/img/Gallery/2019/large', range(12, 'jpg')),
 
-  ...makeAssets('Sri Lanka', '2025', '/assets/img/GallerySL/2025', range(40, 'jpg')),
-  ...makeAssets('Sri Lanka', '2024', '/assets/img/GallerySL/2024', range(36, 'jpg')),
-  ...makeAssets('Sri Lanka', '2023', '/assets/img/GallerySL/2023', range(36, 'png')),
-  ...makeAssets('Sri Lanka', '2019', '/assets/img/GallerySL/2019/large', range(13, 'jpg')),
-  ...makeAssets('Sri Lanka', '2018', '/assets/img/GallerySL/2018/large', range(20, 'jpg')),
-  ...makeAssets('Sri Lanka', '2017', '/assets/img/GallerySL/2017', range(5, 'jpg')),
-  ...makeAssets('Sri Lanka', '2016', '/assets/img/GallerySL/2016', range(9, 'png')),
-  ...makeAssets('Sri Lanka', '2015', '/assets/img/GallerySL/2015', range(7, 'png')),
+  ...makeAssets('Sri Lanka', '2026', '/assets/intex-srilanka/img/Gallery/2026', [
+    '1.jpg', '37.jpeg', '2.jpg', '4.jpg', '5.jpg', '16.jpg', '31.jpg', '32.jpg', '19.jpg', '20.jpg',
+    '6.jpg', '26.jpg', '44.jpeg', '39.jpeg', '40.jpeg', '30.jpg', '29.jpg', '25.jpg', '8.jpg', '35.jpeg',
+    '33.jpg', '24.jpg', '27.jpg', '49.jpeg', '48.jpeg', '23.jpg', '21.jpg', '22.jpg', '7.jpg', '9.jpg',
+    '36.jpeg', '51.jpeg', '34.jpg', '50.jpeg', '10.jpg', '3.jpg', '53.jpeg',
+  ]),
+  ...makeAssets('Sri Lanka', '2025', '/assets/intex-srilanka/img/Gallery/2025', range(40, 'jpg')),
+  ...makeAssets('Sri Lanka', '2024', '/assets/intex-srilanka/img/Gallery/2024', range(36, 'jpg')),
+  ...makeAssets('Sri Lanka', '2023', '/assets/intex-srilanka/img/Gallery/2023', range(36, 'png')),
+  ...makeAssets('Sri Lanka', '2019', '/assets/intex-srilanka/img/Gallery/2019/large', range(13, 'jpg')),
+  ...makeAssets('Sri Lanka', '2018', '/assets/intex-srilanka/img/Gallery/2018/large', range(20, 'jpg')),
+  ...makeAssets('Sri Lanka', '2017', '/assets/intex-srilanka/img/Gallery/2017', range(5, 'jpg')),
+  ...makeAssets('Sri Lanka', '2016', '/assets/intex-srilanka/img/Gallery/2016', range(9, 'png')),
+  ...makeAssets('Sri Lanka', '2015', '/assets/intex-srilanka/img/Gallery/2015', range(7, 'png')),
 ];
 
 const EVENTS: Array<'ALL' | GalleryEvent> = ['ALL', 'Bangladesh', 'Sri Lanka'];
@@ -147,7 +159,7 @@ const PhotoGalleryPage: React.FC = () => {
 
           <div className="space-y-6 bg-white/10 px-5 py-6 shadow-sm backdrop-blur-md md:px-8">
             <p className="max-w-xl text-[14px] font-bold leading-relaxed tracking-[0.15em] text-white/70">
-              Chronological event archive across Intex Bangladesh and Intex Sri Lanka editions (BD 2025, SL 2025, BD 2024, SL 2024...), arranged for fast exploration and full-screen inspection.
+              Chronological event archive across Intex Bangladesh and Intex Sri Lanka editions (BD 2026, SL 2026, BD 2025, SL 2025...), arranged for fast exploration and full-screen inspection.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <FilterDropdown label="Event" values={EVENTS} active={filterEvent} onChange={(value) => setFilterEvent(value as 'ALL' | GalleryEvent)} />
