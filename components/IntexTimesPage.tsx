@@ -19,7 +19,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2026',
     event: 'Bangladesh',
     title: 'Intex Times 2026',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/intex-times-2026.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/intex-times-2026.pdf',
     type: 'Official Edition',
   },
   // SRI LANKA - 2026
@@ -28,7 +28,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2026',
     event: 'Sri Lanka',
     title: 'Preview — Intex InMac Times 2026',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/pdf/Intex-InMac-Times-2026.pdf',
+    pdfLink: '/assets/intex-srilanka/pdf/Intex-InMac-Times-2026.pdf',
     type: 'Event Preview',
   },
 
@@ -39,7 +39,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2025',
     event: 'Bangladesh',
     title: 'Intex Times - Day 3',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/Intex-Times-Day-3-2025.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/Intex-Times-Day-3-2025.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -47,7 +47,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2025',
     event: 'Bangladesh',
     title: 'Intex Times - Day 2',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/Intex-Times-Day-2-2025.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/Intex-Times-Day-2-2025.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -55,7 +55,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2025',
     event: 'Bangladesh',
     title: 'Intex Times - Day 1',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/Intex-Times-Day-1-2025.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/Intex-Times-Day-1-2025.pdf',
     type: 'Daily Bulletin',
   },
   // SRI LANKA - 2025
@@ -64,7 +64,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2025',
     event: 'Sri Lanka',
     title: 'Preview 1 — Intex Times 2025',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/pdf/Intex-Times-2025.pdf',
+    pdfLink: '/assets/intex-srilanka/pdf/Intex-Times-2025.pdf',
     type: 'Event Preview',
   },
   {
@@ -72,7 +72,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2025',
     event: 'Sri Lanka',
     title: 'Preview 2 — Intex InMac Times',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/pdf/Intex-InMac-Times.pdf',
+    pdfLink: '/assets/intex-srilanka/pdf/Intex-InMac-Times.pdf',
     type: 'Machinery Index',
   },
 
@@ -83,7 +83,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2024',
     event: 'Bangladesh',
     title: 'Intex Times - Day 2 & 3',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/Intex-Times-DAY-2-2024.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/Intex-Times-DAY-2-2024.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -91,7 +91,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2024',
     event: 'Bangladesh',
     title: 'Intex Times - Day 1',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/Intex-Times-DAY-1-2024.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/Intex-Times-DAY-1-2024.pdf',
     type: 'Daily Bulletin',
   },
   // SRI LANKA - 2024
@@ -100,7 +100,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2024',
     event: 'Sri Lanka',
     title: 'Intex Times - Day 2 & 3',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/Images/pdf/intex-srilanka-2024-day-2.pdf',
+    pdfLink: '/assets/intex-srilanka/Images/pdf/intex-srilanka-2024-day-2.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -108,7 +108,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2024',
     event: 'Sri Lanka',
     title: 'Intex Times - Day 1',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/Images/pdf/intex-srilanka-2024-day-1.pdf',
+    pdfLink: '/assets/intex-srilanka/Images/pdf/intex-srilanka-2024-day-1.pdf',
     type: 'Daily Bulletin',
   },
 
@@ -119,7 +119,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Bangladesh',
     title: 'Intex Times - Day 3',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/INTEX Times Bulletin 2023 - Day 3.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/INTEX Times Bulletin 2023 - Day 3.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -127,7 +127,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Bangladesh',
     title: 'Intex Times - Day 2',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/INTEX Times Bulletin 2023 - Day 2.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/INTEX Times Bulletin 2023 - Day 2.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -135,7 +135,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Bangladesh',
     title: 'Intex Times - Day 1',
-    pdfLink: 'https://bd.intexsouthasia.com/assets/pdf/INTEX Times Bulletin 2023 - Day 1.pdf',
+    pdfLink: '/assets/intex-bangladesh/pdf/INTEX Times Bulletin 2023 - Day 1.pdf',
     type: 'Daily Bulletin',
   },
   // SRI LANKA - 2023
@@ -144,7 +144,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Sri Lanka',
     title: 'Intex Times - Day 3',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/Images/pdf/INTEXTIMES 2023-DAY3.pdf',
+    pdfLink: '/assets/intex-srilanka/Images/pdf/INTEXTIMES 2023-DAY3.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -152,7 +152,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Sri Lanka',
     title: 'Intex Times - Day 2',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/Images/pdf/INTEXTIMES - DAY 2.pdf',
+    pdfLink: '/assets/intex-srilanka/Images/pdf/INTEXTIMES - DAY 2.pdf',
     type: 'Daily Bulletin',
   },
   {
@@ -160,7 +160,7 @@ const BULLETIN_DATA: Bulletin[] = [
     year: '2023',
     event: 'Sri Lanka',
     title: 'Intex Times - Day 1',
-    pdfLink: 'https://sl.intexsouthasia.com/assets/Images/pdf/INTEXTIMES - DAY 1.pdf',
+    pdfLink: '/assets/intex-srilanka/Images/pdf/INTEXTIMES - DAY 1.pdf',
     type: 'Daily Bulletin',
   },
 ];
