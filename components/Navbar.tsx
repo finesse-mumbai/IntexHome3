@@ -34,6 +34,7 @@ import {
   Image as ImageIcon,
   FileText,
   FileCheck,
+  BookOpen,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { APPLICATION_FORM_PDF } from '../constants/applicationForm';
@@ -97,6 +98,7 @@ const NAV_ITEMS = [
     link: "/",
     children: [
       { label: "Show Info Kit", link: "/info-kit", icon: FolderDown },
+      { label: "Show Brochure", link: "/show-brochure", icon: BookOpen },
       { label: "Factsheet", link: "/factsheet", icon: FileSpreadsheet },
       // { label: "Branding Opportunities", link: "/branding-opportunities", icon: Target },
       { label: "Media Coverage Report", link: "/media-coverage-report", icon: BarChart3 },

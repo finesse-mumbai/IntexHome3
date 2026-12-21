@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Globe, Download } from 'lucide-react';
 
@@ -84,9 +85,12 @@ const OrganiserPage: React.FC = () => {
               <button className="px-10 py-5 bg-archive-clay text-white font-black text-[14px] tracking-[0.4em] hover:bg-white hover:text-archive-charcoal transition-all flex items-center justify-center gap-4">
                 VISIT WEBSITE <Globe size={14} className="uppercase" />
               </button>
-              <button className="px-10 py-5 border border-white/20 text-white font-black text-[14px] tracking-[0.4em] hover:bg-archive-clay hover:border-archive-clay transition-all flex items-center justify-center gap-4">
-                DOWNLOAD BROCHURE <Download size={14} className="uppercase" />
-              </button>
+              <Link
+                to="/show-brochure"
+                className="px-10 py-5 border border-white/20 text-white font-black text-[14px] tracking-[0.4em] hover:bg-archive-clay hover:border-archive-clay transition-all flex items-center justify-center gap-4"
+              >
+                SHOW BROCHURE <Download size={14} className="uppercase" />
+              </Link>
             </div>
           </div>
         </div>

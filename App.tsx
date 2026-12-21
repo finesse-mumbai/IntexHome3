@@ -36,6 +36,7 @@ import MediaRegistrationPage from './components/MediaRegistrationPage';
 import EnquiryFormPage from './components/EnquiryFormPage';
 import IndustryPartnersPage from './components/IndustryPartnersPage';
 import InfoKitPage from './components/InfoKitPage';
+import ShowBrochurePage from './components/ShowBrochurePage';
 import FactsheetPage from './components/FactsheetPage';
 import BrandingOpportunitiesPage from './components/BrandingOpportunitiesPage';
 import MediaCoverageReportPage from './components/MediaCoverageReportPage';
@@ -191,6 +192,9 @@ const App: React.FC = () => {
     }
     if (currentPath === '#info-kit') {
       return <InfoKitPage />;
+    }
+    if (currentPath === '#show-brochure' || currentPath === '#brochure') {
+      return <ShowBrochurePage />;
     }
     if (currentPath === '#factsheet') {
       return <FactsheetPage />;
@@ -378,6 +382,8 @@ const App: React.FC = () => {
     '#media-partners',
     '#industry-partners',
     '#info-kit',
+    '#show-brochure',
+    '#brochure',
     '#factsheet',
     '#branding-opportunities',
     '#media-coverage-report',

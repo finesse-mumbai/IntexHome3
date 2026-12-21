@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
       navigate('/#factsheet');
       window.scrollTo(0, 0);
     } else if (link === 'Show Brochure') {
-      navigate('/#info-kit');
+      navigate('/show-brochure');
       window.scrollTo(0, 0);
     } else if (link === 'Privacy Policy') {
       navigate('/privacy-policy');

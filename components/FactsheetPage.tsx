@@ -215,7 +215,6 @@ const FACTSHEET_DATA: FactsheetItem[] = [
     venue: 'JICC, Jakarta',
     venueFull: 'Jakarta International Convention Center (JICC), Jakarta',
     website: 'www.intexworldexpo.com',
-    pdfUrl: '/assets/pdf/indonesia-factsheet.pdf',
     regUrl: '/buyer-registration?country=id',
     timings: [
       { date: '11 November', day: 'Thursday', hours: '10.00 a.m. - 7.00 p.m.' },
