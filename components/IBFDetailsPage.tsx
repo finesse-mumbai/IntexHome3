@@ -22,7 +22,7 @@ const IBFDetailsPage: React.FC = () => {
               src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&q=80&w=2400"
               className="w-full h-full object-cover opacity-60"
               alt="Fashion Background"
-            />
+             loading="lazy" decoding="async"/>
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-transparent to-archive-charcoal/40" />
         </div>
@@ -53,7 +53,7 @@ const IBFDetailsPage: React.FC = () => {
               </h1>
               <div className="absolute -top-12 -right-12 w-32 h-32 border border-white/10 rounded-full flex items-center justify-center">
                 <div className="w-20 h-20 bg-white p-2">
-                  <img src="https://bd.intexsouthasia.com/assets/img/output-onlinepngtools.png" alt="IBF Logo" className="w-full h-full object-contain" />
+                  <img src="https://bd.intexsouthasia.com/assets/img/output-onlinepngtools.png" alt="IBF Logo" className="w-full h-full object-contain"  loading="lazy" decoding="async"/>
                 </div>
               </div>
             </div>
@@ -249,7 +249,7 @@ const IBFDetailsPage: React.FC = () => {
                   <span className="text-[14px] font-black text-white/40 uppercase">IBF Seminar 2025</span>
                 </div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-10 group-hover:opacity-100 transition-opacity duration-700">
-                  <img src="https://bd.intexsouthasia.com/assets/img/output-onlinepngtools.png" className="w-12 filter invert grayscale" alt="IBF Logo" />
+                  <img src="https://bd.intexsouthasia.com/assets/img/output-onlinepngtools.png" className="w-12 filter invert grayscale" alt="IBF Logo"  loading="lazy" decoding="async"/>
                 </div>
               </div>
             ))}

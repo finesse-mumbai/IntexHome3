@@ -364,7 +364,7 @@ const SocialFeed: React.FC = () => {
                           <div className="flex justify-between items-start">
                             <div className="flex items-center gap-3">
                               <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0 border border-black/5 relative">
-                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1" />
+                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1"  loading="lazy" decoding="async"/>
                               </div>
                               <div>
                                 <div className="flex items-center gap-1.5">
@@ -381,7 +381,7 @@ const SocialFeed: React.FC = () => {
                           </p>
 
                           <div className="aspect-video bg-archive-cream/50 rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
-                            <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic" />
+                            <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic"  loading="lazy" decoding="async"/>
                             <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                               <span className="bg-white/95 px-3 py-1.5 rounded-full text-[14px] font-black uppercase tracking-widest text-archive-charcoal flex items-center gap-1 shadow-md">
                                 View Post <ExternalLink size={10} />
@@ -456,7 +456,7 @@ const SocialFeed: React.FC = () => {
                           <div className="flex justify-between items-start">
                             <div className="flex items-center gap-3">
                               <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0 border border-black/5 relative">
-                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1" />
+                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1"  loading="lazy" decoding="async"/>
                               </div>
                               <div>
                                 <div className="flex items-center gap-1.5">
@@ -473,7 +473,7 @@ const SocialFeed: React.FC = () => {
                           </p>
 
                           <div className="aspect-video bg-archive-cream/50 rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
-                            <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic" />
+                            <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic"  loading="lazy" decoding="async"/>
                             <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                               <span className="bg-white/95 px-3 py-1.5 rounded-full text-[14px] font-black uppercase tracking-widest text-archive-charcoal flex items-center gap-1 shadow-md">
                                 View Post <ExternalLink size={10} />
@@ -550,7 +550,7 @@ const SocialFeed: React.FC = () => {
                           <div className="flex items-center gap-3">
                             <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0 border border-black/5 relative">
                               <div className="w-full h-full bg-white flex items-center justify-center text-archive-clay overflow-hidden">
-                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1" />
+                                <img src={post.authorAvatar} alt="Profile" className="w-full h-full object-contain bg-white p-1"  loading="lazy" decoding="async"/>
                               </div>
                             </div>
                             <div>
@@ -564,7 +564,7 @@ const SocialFeed: React.FC = () => {
                         </div>
 
                         <div className="aspect-square rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
-                          <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Instagram creative" />
+                          <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Instagram creative"  loading="lazy" decoding="async"/>
                           <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                             <span className="bg-white/95 px-3 py-1.5 rounded-full text-[14px] font-black uppercase tracking-widest text-archive-charcoal flex items-center gap-1 shadow-md">
                               View on IG <ExternalLink size={10} />

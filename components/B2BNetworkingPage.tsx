@@ -71,7 +71,7 @@ const B2BNetworkingPage: React.FC = () => {
                 alt={`B2B Meetings & Networking Session ${index + 1}`}
                 loading="lazy"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-              />
+               decoding="async"/>
             </motion.div>
           ))}
         </div>
@@ -133,7 +133,7 @@ const B2BNetworkingPage: React.FC = () => {
                 src={B2B_IMAGES[activePhotoIndex]}
                 alt={`B2B Meetings & Networking Session photo ${activePhotoIndex + 1}`}
                 className="max-h-[85vh] w-auto max-w-full object-contain rounded-xl shadow-2xl"
-              />
+               loading="lazy" decoding="async"/>
             </div>
           </motion.div>
         )}

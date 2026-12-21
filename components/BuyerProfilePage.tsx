@@ -37,7 +37,7 @@ const BuyerProfilePage: React.FC = () => {
               className="bg-white rounded-none w-48 sm:w-52 p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-lg transition-all duration-300 group"
             >
               <div className="py-3 px-1 flex items-center justify-center">
-                <img
+                <img decoding="async"
                   src={profile.imageUrl}
                   alt={profile.title}
                   loading="lazy"

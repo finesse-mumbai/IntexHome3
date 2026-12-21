@@ -624,7 +624,7 @@ const ExhibitorsTestimonialPage: React.FC = () => {
                 <div className="space-y-8 flex-grow">
                   <div className="flex justify-between items-start">
                     <div className="w-28 h-28 border border-archive-charcoal/5 p-1.5 bg-archive-cream/30 flex items-center justify-center relative overflow-hidden group-hover:bg-white transition-colors duration-500">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={item.logo}
                         alt={item.company}
                         className="max-w-full max-h-full object-contain transition-all duration-700"

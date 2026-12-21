@@ -59,7 +59,7 @@ const SpecimenPanel = memo(({
           <div className="flex items-start gap-10 group/img-block">
             <div className="relative">
               <div className={`w-[120px] h-[120px] overflow-hidden flex-shrink-0 border-2 relative z-10 transition-transform duration-500 group-hover/img-block:scale-105 ${isDark ? 'bg-archive-charcoal border-white/20' : 'bg-archive-cream border-archive-charcoal/20'}`}>
-                <img
+                <img loading="lazy" decoding="async"
                   src={testimonial.imageUrl}
                   alt={testimonial.author}
                   className="w-full h-full object-cover transition-all duration-700"

@@ -18,7 +18,7 @@ const NewsBlog: React.FC = () => {
                {/* Card 1 - Image Heavy */}
                <div className="md:col-span-4 bg-archive-cream flex flex-col group p-6">
                   <div className="aspect-[4/5] border border-archive-charcoal overflow-hidden relative">
-                     <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-1000" />
+                     <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-1000"  loading="lazy" decoding="async"/>
                   </div>
                   <div className="pt-8 space-y-4">
                      <span className="text-[14px] font-black tracking-widest uppercase text-archive-clay">Admin _ Press Release</span>
@@ -41,14 +41,14 @@ const NewsBlog: React.FC = () => {
                      <button className="text-[14px] font-black tracking-[0.4em] uppercase border-b border-archive-clay pb-2 text-archive-clay hover:opacity-60 transition-opacity">Read More +</button>
                   </div>
                   <div className="h-64 border-t border-archive-charcoal overflow-hidden brightness-50">
-                     <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover" />
+                     <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
                   </div>
                </div>
 
                {/* Card 3 - Image Heavy */}
                <div className="md:col-span-4 bg-archive-cream flex flex-col group p-6 border-l border-archive-charcoal">
                   <div className="aspect-[4/5] border border-archive-charcoal overflow-hidden relative">
-                     <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-1000" />
+                     <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-1000"  loading="lazy" decoding="async"/>
                   </div>
                   <div className="pt-8 space-y-4">
                      <span className="text-[14px] font-black tracking-widest uppercase text-archive-clay">Admin _ Press Release</span>

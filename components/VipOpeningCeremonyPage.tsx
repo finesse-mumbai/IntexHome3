@@ -358,7 +358,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                               alt={`Intex ${photo.country} ${photo.year} VIP Opening Ceremony`}
                               loading="lazy"
                               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-                            />
+                             decoding="async"/>
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             <div className="absolute inset-x-0 bottom-0 p-4 flex items-end justify-between text-white opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
                               <span className="text-[11px] font-black uppercase tracking-widest">
@@ -459,7 +459,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                 src={activePhoto.url}
                 alt={`Intex ${activePhoto.country} ${activePhoto.year} VIP Opening Ceremony`}
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-xl shadow-2xl"
-              />
+               loading="lazy" decoding="async"/>
             </div>
           </motion.div>
         )}

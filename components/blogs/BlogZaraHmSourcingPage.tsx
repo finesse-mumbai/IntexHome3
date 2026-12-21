@@ -56,7 +56,7 @@ export default function BlogZaraHmSourcingPage() {
             src="/assets/img/Blogs/blog6.png"
             alt="Zara and H&M Sourcing"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
         </div>
       </div>
@@ -80,7 +80,7 @@ export default function BlogZaraHmSourcingPage() {
               src="/assets/img/Blogs/blog8.png"
               alt="Bangladesh Apparel Manufacturing Scale"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -96,7 +96,7 @@ export default function BlogZaraHmSourcingPage() {
               src="/assets/img/Blogs/blog7.png"
               alt="Global Sourcing Shift"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -112,7 +112,7 @@ export default function BlogZaraHmSourcingPage() {
               src="/assets/img/Blogs/blog9.png"
               alt="Skilled Workforce in Bangladesh"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">

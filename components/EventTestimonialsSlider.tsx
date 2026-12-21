@@ -262,7 +262,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 <div className="space-y-7 flex-grow">
                   <div className="flex justify-between items-start gap-4">
                     <div className="w-24 h-24 md:w-28 md:h-28 border border-archive-charcoal/5 p-1.5 bg-archive-cream/30 flex items-center justify-center relative overflow-hidden group-hover:bg-white transition-colors duration-500">
-                      <img
+                      <img decoding="async"
                         src={item.logo}
                         alt={item.name}
                         loading="lazy"

@@ -120,7 +120,7 @@ const ExhibitorProfile: React.FC = () => {
                     src={ex.imageUrl}
                     alt={ex.title}
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-all duration-1000 opacity-80 group-hover:opacity-100"
-                  />
+                   loading="lazy" decoding="async"/>
                   <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-archive-charcoal/60 to-transparent opacity-90" />
 
                   {/* Technical Overlay */}
@@ -224,7 +224,7 @@ const ExhibitorProfile: React.FC = () => {
                         src={ex.imageUrl}
                         alt={ex.title}
                         className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-75 group-hover:opacity-90"
-                      />
+                       loading="lazy" decoding="async"/>
                       <div className="absolute inset-0 bg-gradient-to-t from-[#141212] via-[#141212]/60 to-transparent" />
 
                       {/* Content Overlay */}

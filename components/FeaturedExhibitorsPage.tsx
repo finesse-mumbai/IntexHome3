@@ -181,7 +181,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                   {/* Logo Frame */}
                   <div className="h-[68%] p-4 flex items-center justify-center relative bg-white transition-colors duration-700">
                     <div className="w-full h-full flex items-center justify-center relative overflow-hidden">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={ex.logo}
                         alt={ex.name}
                         className="w-[280px] h-[200px] max-w-full max-h-full object-contain transition-all duration-700 group-hover/card:scale-110"

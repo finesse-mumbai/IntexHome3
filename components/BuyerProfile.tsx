@@ -67,7 +67,7 @@ const ExhibitorUnit: React.FC<{ cat: CategoryItem; index: number }> = ({ cat, in
           src={cat.imageUrl}
           alt={cat.title}
           className="w-full h-full object-cover  brightness-[0.5] contrast-125 group-hover:scale-105 group-hover:brightness-[0.3] transition-all duration-[2000ms]"
-        />
+         loading="lazy" decoding="async"/>
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80"></div>
       </div>
 

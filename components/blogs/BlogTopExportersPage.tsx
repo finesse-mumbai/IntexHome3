@@ -113,7 +113,7 @@ export default function BlogTopExportersPage() {
             src="https://images.unsplash.com/photo-1558444479-c8f010528c32?w=1200&q=80"
             alt="Bangladesh Garment Manufacturing"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
@@ -155,7 +155,7 @@ export default function BlogTopExportersPage() {
               src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200&q=80"
               alt="Sustainable Apparel Production"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <div className="mt-20 p-12 bg-slate-900 rounded-[3rem] text-white text-center relative overflow-hidden gsap-reveal">

@@ -53,7 +53,7 @@ const Gallery: React.FC = () => {
                     src={src}
                     alt=""
                     className="w-full h-full object-cover transition-all duration-700"
-                  />
+                   loading="lazy" decoding="async"/>
                   <div className={`absolute inset-0 opacity-20 mix-blend-overlay ${i % 3 === 0 ? 'bg-archive-clay' : i % 3 === 1 ? 'bg-blue-900' : 'bg-orange-900'}`} />
                 </div>
               ))}

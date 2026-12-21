@@ -39,24 +39,23 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
     startsAt: '2027-08-04T10:00:00+05:30',
   },
   {
-    id: 'ex-in',
-    title: 'INTEX India',
-    date: 'Dates & Venue Announcing Soon',
-    location: '',
-    venue: '',
-    route: '/#event/ex-in',
+    id: 'ex-id',
+    title: 'INTEX Indonesia',
+    date: '11-12-13 November, 2027',
+    location: 'Jakarta, Indonesia',
+    venue: 'JICC, Jakarta',
+    startsAt: '2027-11-11T10:00:00+07:00',
+    route: '/#event/ex-id',
   },
 ];
 
 const ASEAN_EVENT: HeroEventCard = {
-  id: 'ex-id',
-  title: 'INTEX Indonesia',
-  date: '11-12-13 November, 2027',
-  location: 'Jakarta, Indonesia',
-  venue: 'JICC, Jakarta',
-  startsAt: '2027-11-11T10:00:00+07:00',
-  route: '/#event/ex-id',
-  dark: true,
+  id: 'ex-in',
+  title: 'INTEX India',
+  date: 'Dates & Venue Announcing Soon',
+  location: '',
+  venue: '',
+  route: '/#event/ex-in',
 };
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];

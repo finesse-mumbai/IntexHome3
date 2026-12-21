@@ -71,7 +71,7 @@ const PartnerSpecimen: React.FC<{ partner: any }> = ({ partner }) => {
       className="mx-4 md:mx-6 w-48 md:w-56 h-28 border border-black/5 bg-white rounded-xl flex items-center justify-center p-6 group/specimen relative overflow-hidden transition-all duration-700"
     >
       <div className="absolute inset-x-0 bottom-0 h-1 bg-archive-clay scale-x-0 group-hover/specimen:scale-x-100 transition-transform duration-500 origin-left"></div>
-      <img
+      <img loading="lazy" decoding="async"
         src={`${BASE_URL}${partner.img}`}
         alt={partner.name}
         className="max-w-full max-h-full object-contain opacity-100 group-hover/specimen:scale-105 transition-all duration-700 relative z-10"

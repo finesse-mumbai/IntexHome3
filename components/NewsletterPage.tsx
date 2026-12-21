@@ -95,7 +95,7 @@ const NewsletterPage: React.FC = () => {
               >
                 {/* Image Layer */}
                 <div className="h-2/3 relative overflow-hidden bg-archive-cream/30">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={nl.img}
                     alt={nl.text}
                     className="w-full h-full object-cover brightness-90 group-hover:scale-110 group-hover:brightness-50 transition-all duration-[2000ms]"

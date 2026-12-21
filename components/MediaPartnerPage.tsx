@@ -198,7 +198,7 @@ const MediaPartnerPage: React.FC = () => {
                 {/* Image Frame */}
                 <div className="h-[58%] p-6 flex items-center justify-center relative bg-white group-hover:bg-white transition-colors duration-700">
                   <div className="w-full h-full flex items-center justify-center relative overflow-hidden">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={partner.img}
                       alt={partner.companyName}
                       className="max-w-[100%] max-h-[100%] object-contain scale-110 transition-all duration-700 group-hover:scale-125"

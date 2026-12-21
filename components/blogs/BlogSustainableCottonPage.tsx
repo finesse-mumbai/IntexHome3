@@ -58,7 +58,7 @@ export default function BlogSustainableCottonPage() {
             src="/assets/img/Blogs/blog01.png"
             alt="Sustainable Cotton Sourcing"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
         </div>
       </div>
 
@@ -73,7 +73,7 @@ export default function BlogSustainableCottonPage() {
         </p>
 
         <div className="my-12 rounded-3xl overflow-hidden gsap-reveal">
-          <img src="/assets/img/Blogs/blog02.png" alt="Traceability in Cotton" className="w-full h-auto shadow-lg" />
+          <img src="/assets/img/Blogs/blog02.png" alt="Traceability in Cotton" className="w-full h-auto shadow-lg"  loading="lazy" decoding="async"/>
           <p className="text-[14px] text-center text-slate-500 mt-4 italic">Traceability and certified systems are becoming mandatory requirements for global markets.</p>
         </div>
 
@@ -91,7 +91,7 @@ export default function BlogSustainableCottonPage() {
         </p>
 
         <div className="my-12 rounded-3xl overflow-hidden gsap-reveal">
-          <img src="/assets/img/Blogs/blog03.png" alt="Manufacturing Growth" className="w-full h-auto shadow-lg" />
+          <img src="/assets/img/Blogs/blog03.png" alt="Manufacturing Growth" className="w-full h-auto shadow-lg"  loading="lazy" decoding="async"/>
         </div>
 
         <p className="gsap-reveal">
@@ -99,7 +99,7 @@ export default function BlogSustainableCottonPage() {
         </p>
 
         <div className="my-12 rounded-3xl overflow-hidden gsap-reveal">
-          <img src="/assets/img/Blogs/blog04.png" alt="Cotton Sourcing" className="w-full h-auto shadow-lg" />
+          <img src="/assets/img/Blogs/blog04.png" alt="Cotton Sourcing" className="w-full h-auto shadow-lg"  loading="lazy" decoding="async"/>
         </div>
 
         <p className="gsap-reveal">
@@ -127,7 +127,7 @@ export default function BlogSustainableCottonPage() {
         </p>
 
         <div className="my-12 rounded-3xl overflow-hidden gsap-reveal">
-          <img src="/assets/img/Blogs/blog05.png" alt="Intex Bangladesh Trade Fair" className="w-full h-auto shadow-lg" />
+          <img src="/assets/img/Blogs/blog05.png" alt="Intex Bangladesh Trade Fair" className="w-full h-auto shadow-lg"  loading="lazy" decoding="async"/>
           <p className="text-[14px] text-center text-slate-500 mt-4 italic">Platforms like Intex Bangladesh facilitate critical connections in the textile value chain.</p>
         </div>
 

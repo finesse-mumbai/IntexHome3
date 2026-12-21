@@ -359,10 +359,10 @@ export const BuyerRegistrationPage: React.FC = () => {
       visiting_country: resolvedCountryCode,
       ...(prev.country === 'Sri Lanka' || prev.country === 'Indonesia' || prev.country === 'Bangladesh' || prev.country === 'India'
         ? {
-            country: defaultCountryMeta.country,
-            tel_countrycode: defaultCountryMeta.code,
-            mobile_countrycode: defaultCountryMeta.code
-          }
+          country: defaultCountryMeta.country,
+          tel_countrycode: defaultCountryMeta.code,
+          mobile_countrycode: defaultCountryMeta.code
+        }
         : {})
     }));
   }, [resolvedCountryCode, defaultCountryMeta]);
@@ -578,8 +578,8 @@ export const BuyerRegistrationPage: React.FC = () => {
 
       const visitingEditionCountry =
         formData.visiting_country === '4' ? 'Indonesia' :
-        formData.visiting_country === '1' ? 'Bangladesh' :
-        formData.visiting_country === '3' ? 'India' : 'Sri Lanka';
+          formData.visiting_country === '1' ? 'Bangladesh' :
+            formData.visiting_country === '3' ? 'India' : 'Sri Lanka';
 
       if (res.ok && data && data.status?.toLowerCase() === 'success') {
         setStatusModal({
@@ -706,7 +706,7 @@ export const BuyerRegistrationPage: React.FC = () => {
       {/* Main Registration Layout */}
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
+
           {/* Left Column: Information & Guidelines Sidebar */}
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-white rounded-3xl p-8 border border-archive-charcoal/10 shadow-xl space-y-6">
@@ -769,23 +769,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   Registration Queries / Helpline
                 </span>
 
-                <a
-                  href="https://api.whatsapp.com/send?phone=94777459610&text=Hello%2C+I+am+interested+to+receive+more+information+about+Intex+South+Asia+-+Sri+Lanka.+Thank+you..%21%21"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3 rounded-xl bg-gray-50 hover:bg-emerald-50 border border-gray-200 hover:border-emerald-300 transition-all group"
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
-                      <MessageCircle size={15} />
-                    </div>
-                    <div>
-                      <span className="text-xs font-black text-archive-charcoal block group-hover:text-emerald-700">Sandhuni</span>
-                      <span className="text-[11px] text-archive-charcoal/60">+94 777459610</span>
-                    </div>
-                  </div>
-                  <span className="text-[11px] font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
-                </a>
+
 
                 <a
                   href="https://api.whatsapp.com/send?phone=918779520639&text=Hello%2C+I+am+interested+to+receive+more+information+about+Intex+South+Asia+-+Sri+Lanka.+Thank+you..%21%21"
@@ -806,7 +790,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                 </a>
 
                 <a
-                  href="https://api.whatsapp.com/send?phone=919820028359&text=Hello%2C+I+am+interested+to+receive+more+information+about+Intex+Indonesia+2027+Buyer+Registration.+Thank+you..%21%21"
+                  href="https://api.whatsapp.com/send?phone=917506028359&text=Hello%2C+I+am+interested+to+receive+more+information+about+Intex+Indonesia+2027+Buyer+Registration.+Thank+you..%21%21"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-between p-3 rounded-xl bg-gray-50 hover:bg-emerald-50 border border-gray-200 hover:border-emerald-300 transition-all group"
@@ -816,8 +800,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       <MessageCircle size={15} />
                     </div>
                     <div>
-                      <span className="text-xs font-black text-archive-charcoal block group-hover:text-emerald-700">Intex Indonesia Desk</span>
-                      <span className="text-[11px] text-archive-charcoal/60">+91 9820028359</span>
+                      <span className="text-xs font-black text-archive-charcoal block group-hover:text-emerald-700">Zahir Merchant</span>
+                      <span className="text-[11px] text-archive-charcoal/60">+91 7506028359</span>
                     </div>
                   </div>
                   <span className="text-[11px] font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
@@ -850,7 +834,7 @@ export const BuyerRegistrationPage: React.FC = () => {
           {/* Right Column: Interactive Multi-Section Form */}
           <div className="lg:col-span-8">
             <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-6 md:p-10 border border-archive-charcoal/10 shadow-xl space-y-8">
-              
+
               {/* SECTION 1: Visiting Country & Buyer Code */}
               <div className="space-y-5">
                 <div className="border-b border-archive-charcoal/10 pb-3 flex items-center justify-between">
@@ -863,11 +847,10 @@ export const BuyerRegistrationPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${
-                      formData.visiting_country === '2'
-                        ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
-                        : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
-                    }`}
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '2'
+                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
+                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                      }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-black text-sm text-archive-charcoal uppercase">Sri Lanka</span>
@@ -885,11 +868,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                   </label>
 
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${
-                      formData.visiting_country === '1'
-                        ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
-                        : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
-                    }`}
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '1'
+                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
+                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                      }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-black text-sm text-archive-charcoal uppercase">Bangladesh</span>
@@ -907,11 +889,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                   </label>
 
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${
-                      formData.visiting_country === '3'
-                        ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
-                        : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
-                    }`}
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '3'
+                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
+                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                      }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="font-black text-sm text-archive-charcoal uppercase">India</span>
@@ -929,11 +910,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                   </label>
 
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between relative overflow-hidden ${
-                      formData.visiting_country === '4'
-                        ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
-                        : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
-                    }`}
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between relative overflow-hidden ${formData.visiting_country === '4'
+                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
+                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                      }`}
                   >
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-1.5">
@@ -991,9 +971,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.name}
                       onChange={handleTextChange}
                       placeholder="e.g. John Doe"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.name ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.name ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.name && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.name}</span>}
                   </div>
@@ -1008,9 +987,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.organisation}
                       onChange={handleTextChange}
                       placeholder="e.g. Acme Garments Ltd"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.organisation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.organisation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.organisation && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.organisation}</span>}
                   </div>
@@ -1025,9 +1003,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.primary_email}
                       onChange={handleTextChange}
                       placeholder="e.g. john@acmegarments.com"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.primary_email ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.primary_email ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.primary_email && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.primary_email}</span>}
                   </div>
@@ -1056,9 +1033,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.designation}
                       onChange={handleTextChange}
                       placeholder="e.g. Sourcing Director, Merchandiser"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.designation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.designation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.designation && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.designation}</span>}
                   </div>
@@ -1073,9 +1049,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.department}
                       onChange={handleTextChange}
                       placeholder="e.g. Sourcing, Merchandising, Buying"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.department ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.department ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.department && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.department}</span>}
                   </div>
@@ -1090,9 +1065,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.brand_handle}
                       onChange={handleTextChange}
                       placeholder="Mention the brand(s) or private labels you manage"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.brand_handle ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.brand_handle ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.brand_handle && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.brand_handle}</span>}
                   </div>
@@ -1107,9 +1081,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.address}
                       onChange={handleTextChange}
                       placeholder="Street address, building, premises"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.address ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.address ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.address && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.address}</span>}
                   </div>
@@ -1122,9 +1095,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       name="country"
                       value={formData.country}
                       onChange={(e) => handleCountryChange(e.target.value)}
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.country ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.country ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     >
                       <option value="">Select Country</option>
                       {COUNTRIES_DATA.map(c => (
@@ -1146,9 +1118,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.state}
                       onChange={handleTextChange}
                       placeholder="State or Province"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.state ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.state ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.state && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.state}</span>}
                   </div>
@@ -1163,9 +1134,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.city}
                       onChange={handleTextChange}
                       placeholder="City"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.city ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.city ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.city && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.city}</span>}
                   </div>
@@ -1180,9 +1150,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                       value={formData.pincode}
                       onChange={handleTextChange}
                       placeholder="Postal code"
-                      className={`w-full h-11 px-4 rounded-xl border ${
-                        errors.pincode ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                      } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                      className={`w-full h-11 px-4 rounded-xl border ${errors.pincode ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
                     {errors.pincode && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.pincode}</span>}
                   </div>
@@ -1202,9 +1171,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                         value={formData.telephone}
                         onChange={handleTextChange}
                         placeholder="Landline number"
-                        className={`w-full h-11 px-4 rounded-xl border ${
-                          errors.telephone ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                        className={`w-full h-11 px-4 rounded-xl border ${errors.telephone ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                          } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                       />
                     </div>
                     {errors.telephone && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.telephone}</span>}
@@ -1225,9 +1193,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                         value={formData.mobile}
                         onChange={handleTextChange}
                         placeholder="Mobile / WhatsApp number"
-                        className={`w-full h-11 px-4 rounded-xl border ${
-                          errors.mobile ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
-                        } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
+                        className={`w-full h-11 px-4 rounded-xl border ${errors.mobile ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
+                          } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                       />
                     </div>
                     {errors.mobile && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.mobile}</span>}
@@ -1310,11 +1277,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                       return (
                         <label
                           key={item}
-                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${
-                            isChecked
-                              ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
-                              : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
-                          }`}
+                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${isChecked
+                            ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
+                            : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
+                            }`}
                         >
                           <input
                             type="checkbox"
@@ -1357,11 +1323,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                       return (
                         <label
                           key={cat}
-                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${
-                            isChecked
-                              ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
-                              : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
-                          }`}
+                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${isChecked
+                            ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
+                            : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
+                            }`}
                         >
                           <input
                             type="checkbox"
@@ -1586,11 +1551,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                       return (
                         <label
                           key={ch}
-                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${
-                            isChecked
-                              ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
-                              : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
-                          }`}
+                          className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${isChecked
+                            ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
+                            : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
+                            }`}
                         >
                           <input
                             type="checkbox"
@@ -1617,11 +1581,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                       return (
                         <label
                           key={tm}
-                          className={`flex items-center gap-2 p-2.5 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${
-                            isChecked
-                              ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
-                              : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
-                          }`}
+                          className={`flex items-center gap-2 p-2.5 rounded-xl border cursor-pointer text-xs font-semibold transition-all ${isChecked
+                            ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
+                            : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
+                            }`}
                         >
                           <input
                             type="checkbox"
@@ -1654,11 +1617,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                     {PURPOSES_OF_VISIT.map(p => (
                       <label
                         key={p}
-                        className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs transition-all ${
-                          formData.purpose === p
-                            ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
-                            : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
-                        }`}
+                        className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer text-xs transition-all ${formData.purpose === p
+                          ? 'border-archive-clay bg-archive-clay/10 text-archive-charcoal font-bold'
+                          : 'border-gray-200 hover:border-gray-300 bg-gray-50/60 text-archive-charcoal/80'
+                          }`}
                       >
                         <input
                           type="radio"
@@ -1843,11 +1805,10 @@ export const BuyerRegistrationPage: React.FC = () => {
               className="bg-white rounded-3xl p-8 max-w-md w-full shadow-2xl border border-archive-charcoal/10 space-y-5 text-center"
             >
               <div
-                className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto ${
-                  statusModal.type === 'error'
-                    ? 'bg-red-100 text-red-600'
-                    : 'bg-emerald-100 text-emerald-600'
-                }`}
+                className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto ${statusModal.type === 'error'
+                  ? 'bg-red-100 text-red-600'
+                  : 'bg-emerald-100 text-emerald-600'
+                  }`}
               >
                 {statusModal.type === 'error' ? <AlertCircle size={32} /> : <CheckCircle2 size={32} />}
               </div>

@@ -56,7 +56,7 @@ export default function BlogGlobalBuyersShiftPage() {
             src="/assets/img/Blogs/blog12.png"
             alt="Textile Sourcing in South Asia"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
@@ -102,7 +102,7 @@ export default function BlogGlobalBuyersShiftPage() {
               src="/assets/img/Blogs/blog10.png"
               alt="Sustainable Textile Manufacturing"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -114,7 +114,7 @@ export default function BlogGlobalBuyersShiftPage() {
               src="/assets/img/Blogs/blog11.png"
               alt="Technical Textiles Innovation"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">

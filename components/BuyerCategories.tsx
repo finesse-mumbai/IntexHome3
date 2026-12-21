@@ -139,7 +139,7 @@ const ArchiveCard: React.FC<{ profile: any; index: number }> = ({ profile, index
               src={profile.imageUrl}
               alt={profile.title}
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1500ms]"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           {/* Viewfinder brackets - dotted */}

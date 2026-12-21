@@ -153,7 +153,7 @@ const VideoShowcase: React.FC = () => {
                             {/* Video Card Container */}
                             <div className="aspect-video bg-archive-charcoal rounded-[24px] overflow-hidden relative shadow-[0_30px_60px_-15px_rgba(0,0,0,0.15)] transition-all duration-700 group-hover:shadow-[0_40px_80px_-20px_rgba(238,117,57,0.25)]">
                                 {/* YouTube Thumbnail */}
-                                <img
+                                <img loading="lazy" decoding="async"
                                     src={`https://img.youtube.com/vi/${video.youtubeId}/maxresdefault.jpg`}
                                     alt={video.title}
                                     onError={(e) => {

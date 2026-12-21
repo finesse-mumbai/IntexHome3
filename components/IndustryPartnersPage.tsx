@@ -138,7 +138,7 @@ const PartnerCard: React.FC<{ partner: Partner; idx: number }> = ({ partner, idx
       className="group flex h-[300px] flex-col justify-between border border-archive-charcoal/10 bg-white p-7 shadow-sm transition-all duration-500 hover:bg-archive-charcoal"
     >
       <div className="flex h-36 items-center justify-center border border-archive-charcoal/10 p-5 transition-colors group-hover:border-white/20">
-        <img
+        <img loading="lazy" decoding="async"
           src={partner.img}
           alt={partner.name}
           className="max-h-full max-w-full object-contain"

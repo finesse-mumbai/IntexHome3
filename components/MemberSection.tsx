@@ -12,7 +12,7 @@ const MemberSection: React.FC = () => {
             <img
               src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=1200"
               className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-1000"
-            />
+             loading="lazy" decoding="async"/>
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="w-20 h-20 bg-archive-cream border border-archive-charcoal flex items-center justify-center group-hover:bg-archive-clay group-hover:text-archive-cream group-hover:border-archive-clay transition-all">
                 <Play size={32} />

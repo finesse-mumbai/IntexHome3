@@ -144,7 +144,7 @@ const PostShowReportPage: React.FC = () => {
                   title={`Download / Open ${report.text}`}
                 >
                   <div className="w-full h-full border border-archive-charcoal/5 flex items-center justify-center relative overflow-hidden bg-white shadow-sm group-hover:shadow-md transition-all duration-700">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={report.img}
                       alt={report.text}
                       className="w-full h-full object-cover transition-all duration-700 group-hover:filter-none group-hover:scale-110"

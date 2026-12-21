@@ -73,7 +73,7 @@ const Footer: React.FC = () => {
                     src="https://bd.intexsouthasia.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fworldexlogo.f357cfde.png&w=256&q=75"
                     alt="Worldex Logo"
                     className="h-auto w-full object-contain"
-                  />
+                   loading="lazy" decoding="async"/>
                 </div>
               </div>
 

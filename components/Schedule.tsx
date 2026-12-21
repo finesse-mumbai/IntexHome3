@@ -87,7 +87,7 @@ const EventImageSlider: React.FC<{ images: string[]; title: string }> = ({ image
                 alt={`${title} photo ${idx + 1}`}
                 loading={idx < 2 ? 'eager' : 'lazy'}
                 className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-500"
-              />
+               decoding="async"/>
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover/item:opacity-100 transition-opacity" />
             </div>
           ))}
@@ -172,7 +172,7 @@ const Schedule: React.FC = () => {
                         src={event.logo}
                         alt="Logo"
                         className="max-h-full max-w-full object-contain"
-                      />
+                       loading="lazy" decoding="async"/>
                     </div>
                   )}
                   <h3

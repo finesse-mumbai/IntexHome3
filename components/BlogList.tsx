@@ -84,7 +84,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
           src={blog.image}
           alt={blog.heading}
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 rounded-2xl"
-        />
+         loading="lazy" decoding="async"/>
         <div className="absolute inset-0 bg-gradient-to-l from-transparent to-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
       </div>
     </article>

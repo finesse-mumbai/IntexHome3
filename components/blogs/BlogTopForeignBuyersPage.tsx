@@ -77,7 +77,7 @@ export default function BlogTopForeignBuyersPage() {
             src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200"
             alt="Bangladesh Garment Sourcing"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
@@ -107,10 +107,10 @@ export default function BlogTopForeignBuyersPage() {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-10 gsap-reveal">
             <div className="rounded-2xl overflow-hidden h-64">
-              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=800" alt="H&M Retail" className="w-full h-full object-cover" />
+              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=800" alt="H&M Retail" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
             </div>
             <div className="rounded-2xl overflow-hidden h-64">
-              <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e12?q=80&w=800" alt="H&M Apparel" className="w-full h-full object-cover" />
+              <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e12?q=80&w=800" alt="H&M Apparel" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
             </div>
           </div>
         </section>
@@ -122,7 +122,7 @@ export default function BlogTopForeignBuyersPage() {
             Inditex, the Spanish retail giant behind brands like Zara, Bershka, and Massimo Dutti, ranks as the second-largest buyer with sourcing valued at $2.18 billion. The company works with more than 250 factories in Bangladesh, producing a wide range of garments from basics to high-fashion outerwear. These products are distributed across 13 countries, with Spain being the primary destination.
           </p>
           <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1000" alt="Zara Fashion" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1000" alt="Zara Fashion" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -133,7 +133,7 @@ export default function BlogTopForeignBuyersPage() {
             Primark secures the third position, sourcing approximately $1.12 billion worth of garments. Known for its affordable fashion model, Primark depends heavily on Bangladesh’s ability to produce large volumes at low costs. With 451 retail stores globally, the brand continues to leverage Bangladesh as a key sourcing destination for maintaining its competitive pricing strategy.
           </p>
           <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?q=80&w=1000" alt="Primark Budget Fashion" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?q=80&w=1000" alt="Primark Budget Fashion" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -152,7 +152,7 @@ export default function BlogTopForeignBuyersPage() {
             Marks & Spencer (M&S) sources approximately $780 million worth of garments, equivalent to around 210 million pieces annually. The majority of these products are sold in the United Kingdom, highlighting a strong trade connection. With an average price of $3.74 per piece and sourcing from over 50 factories, M&S continues to expand its presence in Bangladesh.
           </p>
           <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1000" alt="M&S Quality Apparel" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1000" alt="M&S Quality Apparel" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -163,7 +163,7 @@ export default function BlogTopForeignBuyersPage() {
             C&A, the Dutch multinational retailer, has significantly increased its sourcing share from Bangladesh, now exceeding 50% of its total garment supply. The company purchases around $720 million worth of garments, totaling nearly 200 million pieces annually.
           </p>
           <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1540959733332-e94e270b2d42?q=80&w=1000" alt="C&A Sourcing" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1540959733332-e94e270b2d42?q=80&w=1000" alt="C&A Sourcing" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -182,7 +182,7 @@ export default function BlogTopForeignBuyersPage() {
             LPP, a Polish fashion retailer, sources garments worth approximately $654.4 million from Bangladesh through a network of around 250 factories. Its brands, including Reserved, Cropp, and Sinsay, are present in 40 countries.
           </p>
           <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000" alt="LPP Reserved" className="w-full h-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000" alt="LPP Reserved" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
           </div>
         </section>
 

@@ -97,7 +97,7 @@ const InfoKitPage: React.FC = () => {
                             src={asset.downloadUrl}
                             alt={asset.title}
                             className="w-full h-full object-contain p-8 mix-blend-multiply"
-                          />
+                           loading="lazy" decoding="async"/>
                         ) : (
                           <iframe
                             src={`${asset.downloadUrl}#view=FitH&toolbar=0&navpanes=0`}

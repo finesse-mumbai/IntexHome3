@@ -132,7 +132,7 @@ const Home2Page: React.FC = () => {
           <div className="mt-8 grid gap-px bg-white/10 lg:grid-cols-3">
             {SHOWS.map((show) => (
               <a key={show.city} href="#show-profile" className="group relative min-h-[520px] overflow-hidden bg-[#111111]">
-                <img src={show.image} alt={`${show.country} event`} className="absolute inset-0 h-full w-full object-cover brightness-[0.58] transition-transform duration-700 group-hover:scale-105" />
+                <img src={show.image} alt={`${show.country} event`} className="absolute inset-0 h-full w-full object-cover brightness-[0.58] transition-transform duration-700 group-hover:scale-105"  loading="lazy" decoding="async"/>
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.1),rgba(0,0,0,0.88))]"></div>
                 <div className="relative z-10 flex h-full min-h-[520px] flex-col justify-between p-8">
                   <div className="flex items-center justify-between text-[14px] font-black uppercase tracking-[0.25em] text-white/65">
@@ -190,7 +190,7 @@ const Home2Page: React.FC = () => {
           <div className="mt-8 grid gap-px bg-white/10 md:grid-cols-2 lg:grid-cols-4">
             {categories.map((category) => (
               <div key={category.id} className="group relative min-h-[320px] overflow-hidden bg-[#111111]">
-                <img src={category.imageUrl} alt={category.title} className="absolute inset-0 h-full w-full object-cover brightness-[0.44] transition-transform duration-700 group-hover:scale-105" />
+                <img src={category.imageUrl} alt={category.title} className="absolute inset-0 h-full w-full object-cover brightness-[0.44] transition-transform duration-700 group-hover:scale-105"  loading="lazy" decoding="async"/>
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.18),rgba(0,0,0,0.9))]"></div>
                 <div className="relative z-10 flex min-h-[320px] flex-col justify-end p-6">
                   <h3 className="text-2xl font-black uppercase leading-none tracking-tight">{category.title}</h3>
@@ -238,7 +238,7 @@ const Home2Page: React.FC = () => {
               '/assets/img/GallerySL/2023/12.png',
             ].map((image, index) => (
               <a key={image} href="#photo-gallery" className={`group relative overflow-hidden bg-white/10 ${index === 0 ? 'md:col-span-2 md:row-span-2' : ''}`}>
-                <img src={image} alt="Intex gallery moment" className="h-full min-h-[260px] w-full object-cover brightness-[0.72] transition-transform duration-700 group-hover:scale-105" />
+                <img src={image} alt="Intex gallery moment" className="h-full min-h-[260px] w-full object-cover brightness-[0.72] transition-transform duration-700 group-hover:scale-105"  loading="lazy" decoding="async"/>
               </a>
             ))}
           </div>

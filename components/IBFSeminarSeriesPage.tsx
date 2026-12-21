@@ -400,7 +400,7 @@ const SpeakerAvatar: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
   const [failed, setFailed] = useState(false);
   if (speaker.photo && !failed) {
     return (
-      <img
+      <img decoding="async"
         src={speaker.photo.startsWith("/") ? speaker.photo : `${PHOTO_BASE}${speaker.photo}`}
         alt={speaker.name}
         loading="lazy"
@@ -539,7 +539,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
                   src={session.partnerLogo}
                   alt={`${session.partner.replace("In Association with ", "")} logo`}
                   className="h-12 max-w-[160px] object-contain bg-white p-2 border border-slate-200"
-                />
+                 loading="lazy" decoding="async"/>
               )}
             </div>
           )}
@@ -660,12 +660,12 @@ const IBFSeminarSeriesPage: React.FC = () => {
           src="/assets/intex-bangladesh/img/Bnagladesh-ibf-page.png"
           alt="Interactive Business Forum Seminar Series"
           className="absolute inset-0 w-full h-full object-cover opacity-70"
-        />
+         loading="lazy" decoding="async"/>
         <div className="absolute inset-0 bg-gradient-to-r from-archive-charcoal via-archive-charcoal/75 to-archive-charcoal/30" />
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 py-24 min-h-[620px] flex items-center">
           <div className="max-w-4xl">
             <div className="w-60 bg-white p-4 mb-10 shadow-2xl">
-              <img src="/assets/intex-bangladesh/img/ibf-logo2026.jpg" alt="IBF Logo" className="w-full h-auto" />
+              <img src="/assets/intex-bangladesh/img/ibf-logo2026.jpg" alt="IBF Logo" className="w-full h-auto"  loading="lazy" decoding="async"/>
             </div>
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
               Interactive Business Forum 2027
@@ -800,7 +800,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
                     alt={testimonial.name}
                     loading="lazy"
                     className="w-16 h-16 rounded-full object-cover object-center bg-archive-cream border shrink-0"
-                  />
+                   decoding="async"/>
                   <div>
                     <Quote size={18} className="text-archive-clay mb-2" />
                     <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
@@ -830,7 +830,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
                     alt={testimonial.name}
                     loading="lazy"
                     className="w-16 h-16 rounded-full object-cover object-center bg-archive-cream border shrink-0"
-                  />
+                   decoding="async"/>
                   <div>
                     <Quote size={18} className="text-archive-clay mb-2" />
                     <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
@@ -982,7 +982,7 @@ const GalleryBlock: React.FC<GalleryBlockProps> = ({ title, images }) => (
             alt={`${title} ${index + 1}`}
             loading="lazy"
             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-          />
+           decoding="async"/>
         </a>
       ))}
     </div>

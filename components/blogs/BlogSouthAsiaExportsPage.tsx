@@ -92,7 +92,7 @@ export default function BlogSouthAsiaExportsPage() {
             src="https://plus.unsplash.com/premium_photo-1661963212517-830bbb7d76fc?auto=format&fit=crop&q=80&w=1200"
             alt="South Asia Textile Industry Hub"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>

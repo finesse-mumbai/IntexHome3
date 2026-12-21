@@ -19,7 +19,7 @@ const OrganiserPage: React.FC = () => {
                 src="https://bd.intexsouthasia.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fworldexlogo.f357cfde.png&w=256&q=75"
                 alt="Worldex India Logo"
                 className="max-w-full h-auto"
-              />
+               loading="lazy" decoding="async"/>
             </div>
             <div className="space-y-6 text-center md:text-left">
               <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.9] text-archive-charcoal max-w-2xl uppercase">

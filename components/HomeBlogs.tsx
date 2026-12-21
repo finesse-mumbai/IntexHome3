@@ -34,7 +34,7 @@ export default function HomeBlogs() {
                   src={blog.image}
                   alt={blog.heading}
                   className="w-full h-full object-cover transition-transform rounded-xl duration-700 group-hover:scale-110"
-                />
+                 loading="lazy" decoding="async"/>
               </div>
 
               {/* Content Section - 50% Width */}

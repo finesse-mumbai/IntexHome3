@@ -180,7 +180,7 @@ const MediaCoveragePage: React.FC = () => {
                       />
                     )
                   ) : (
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.url}
                       alt={item.title}
                       className="w-full h-full object-cover brightness-90 group-hover:scale-110 group-hover:brightness-50 transition-all duration-[2000ms]"
@@ -262,7 +262,7 @@ const MediaCoveragePage: React.FC = () => {
                   />
                 )
               ) : (
-                <img src={selectedMedia.url} className="w-full h-full object-contain" alt={selectedMedia.title} />
+                <img src={selectedMedia.url} className="w-full h-full object-contain" alt={selectedMedia.title}  loading="lazy" decoding="async"/>
               )}
 
               <div className="absolute -bottom-24 left-0 w-full flex justify-between items-end">

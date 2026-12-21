@@ -257,7 +257,7 @@ const PhotoGalleryPage: React.FC = () => {
                   src={selectedAsset.url}
                   alt={selectedAsset.title}
                   className="max-h-[75vh] w-full object-contain"
-                />
+                 loading="lazy" decoding="async"/>
 
                 {allVisibleAssets.length > 1 && (
                   <>
@@ -351,7 +351,7 @@ const GalleryBackground: React.FC = () => (
         animate={{ y: '-50%' }}
         transition={{ duration: 60, ease: 'linear', repeat: Infinity }}
       >
-        {[...GALLERY_DATA, ...GALLERY_DATA].slice(0, 160).map((asset, index) => (
+        {[...GALLERY_DATA.slice(0, 14), ...GALLERY_DATA.slice(0, 14)].map((asset, index) => (
           <div key={`${asset.id}-background-${index}`} className="relative aspect-[4/3] overflow-hidden">
             <img
               src={asset.url}
@@ -359,7 +359,7 @@ const GalleryBackground: React.FC = () => (
               aria-hidden="true"
               loading="lazy"
               className="h-full w-full object-cover brightness-50"
-            />
+             decoding="async"/>
           </div>
         ))}
       </motion.div>
@@ -460,7 +460,7 @@ const EditionGallery: React.FC<{
             onClick={() => onSelect(asset)}
             className="group relative block w-full overflow-hidden bg-white/10 text-left shadow-sm backdrop-blur-md transition-all duration-500 hover:-translate-y-1 hover:bg-white/15 hover:shadow-2xl"
           >
-            <img
+            <img decoding="async"
               src={asset.url}
               alt={asset.title}
               loading="lazy"

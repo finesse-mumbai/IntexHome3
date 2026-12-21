@@ -57,7 +57,7 @@ export default function BlogCottonToMmfPage() {
             src="/assets/img/Blogs/blog13.png"
             alt="Bangladesh Garment Industry Shift"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
@@ -86,7 +86,7 @@ export default function BlogCottonToMmfPage() {
               src="/assets/img/Blogs/blog14.png"
               alt="High-Performance Apparel Production"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -103,7 +103,7 @@ export default function BlogCottonToMmfPage() {
               src="/assets/img/Blogs/blog15.png"
               alt="Industrial Textile Supply Chain"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -120,7 +120,7 @@ export default function BlogCottonToMmfPage() {
               src="/assets/img/Blogs/blog16.png"
               alt="Innovation in Synthetic Fibres"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -137,7 +137,7 @@ export default function BlogCottonToMmfPage() {
               src="/assets/img/Blogs/blog18.png"
               alt="Advanced Garment Manufacturing Technology"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">

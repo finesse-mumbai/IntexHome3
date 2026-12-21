@@ -62,7 +62,7 @@ const ShowProfilePage: React.FC = () => {
                     src="/assets/intex collage.jpg.jpeg"
                     className="w-full h-full object-cover brightness-50 group-hover:scale-110 transition-transform duration-[2000ms]"
                     alt="Textile Archive"
-                  />
+                   loading="lazy" decoding="async"/>
                   <div className="absolute inset-0 flex items-center justify-center">
                     <div className="w-24 h-24 border border-white flex items-center justify-center backdrop-blur-sm group-hover:bg-archive-clay group-hover:text-white group-hover:border-archive-clay transition-all">
                       <Database size={32} />
@@ -71,7 +71,7 @@ const ShowProfilePage: React.FC = () => {
                 </div>
               </div>
               <div className="absolute -bottom-10 -left-10 w-48 h-48 border border-archive-charcoal bg-archive-cream overflow-hidden z-10 hidden xl:flex p-2">
-                <img src="/assets/squareImage.jpg.jpeg" className="w-full h-full object-cover mix-blend-multiply" />
+                <img src="/assets/squareImage.jpg.jpeg" className="w-full h-full object-cover mix-blend-multiply"  loading="lazy" decoding="async"/>
               </div>
             </div>
           </div>

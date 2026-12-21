@@ -56,7 +56,7 @@ export default function BlogIntexGatewayPage() {
             src="/assets/img/Blogs/blog02.png"
             alt="Intex South Asia Trade Fair"
             className="w-full h-full object-cover"
-          />
+           loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
@@ -101,7 +101,7 @@ export default function BlogIntexGatewayPage() {
               src="/assets/img/Blogs/blog03.png"
               alt="B2B Meetings at Intex"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <p className="gsap-reveal">
@@ -131,7 +131,7 @@ export default function BlogIntexGatewayPage() {
               src="/assets/img/Blogs/blog04.png"
               alt="Industry Networking"
               className="w-full h-full object-cover"
-            />
+             loading="lazy" decoding="async"/>
           </div>
 
           <h2 className="gsap-reveal mt-12">Industry Backing and Credibility</h2>
