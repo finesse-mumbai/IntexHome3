@@ -1,6 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Camera, Calendar, ChevronDown, MapPin, Maximize2, Search, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Camera, Calendar, MapPin, Maximize2, X, ChevronLeft, ChevronRight } from 'lucide-react';
 
 type GalleryEvent = 'Bangladesh' | 'Sri Lanka';
 
@@ -64,73 +64,67 @@ const GALLERY_DATA: GalleryAsset[] = [
   ...makeAssets('Sri Lanka', '2015', '/assets/intex-srilanka/img/Gallery/2015', range(7, 'png')),
 ];
 
-const EVENTS: Array<'ALL' | GalleryEvent> = ['ALL', 'Bangladesh', 'Sri Lanka'];
+interface CountryConfig {
+  event: GalleryEvent;
+  title: string;
+  venue: string;
+  years: string[];
+}
+
+const COUNTRY_CONFIGS: CountryConfig[] = [
+  {
+    event: 'Bangladesh',
+    title: 'Intex Bangladesh',
+    venue: 'ICCB, Dhaka',
+    years: ['2026', '2025', '2024', '2023', '2022', '2019'],
+  },
+  {
+    event: 'Sri Lanka',
+    title: 'Intex Sri Lanka',
+    venue: 'BMICH, Colombo',
+    years: ['2026', '2025', '2024', '2023', '2019', '2018', '2017', '2016', '2015'],
+  },
+];
 
 const PhotoGalleryPage: React.FC = () => {
-  const [filterEvent, setFilterEvent] = useState<'ALL' | GalleryEvent>('ALL');
-  const [filterYear, setFilterYear] = useState('ALL');
+  const [selectedEvent, setSelectedEvent] = useState<GalleryEvent>('Bangladesh');
+  const [selectedYear, setSelectedYear] = useState<string>('2026');
   const [selectedAsset, setSelectedAsset] = useState<GalleryAsset | null>(null);
 
-  const years = useMemo(() => {
-    const uniqueYears = Array.from(new Set(GALLERY_DATA.map((asset) => asset.year)));
-    return ['ALL', ...uniqueYears.sort((a, b) => b.localeCompare(a))];
-  }, []);
-
-  // Chronological Year-wise Event Ordering: BD [Year], SL [Year], etc.
-  const editions = useMemo(() => {
-    const result: {
-      event: GalleryEvent;
-      year: string;
-      code: string;
-      location: string;
-      assets: GalleryAsset[];
-    }[] = [];
-
-    const uniqueYears = Array.from(new Set(GALLERY_DATA.map((asset) => asset.year))).sort((a, b) => b.localeCompare(a));
-
-    for (const year of uniqueYears) {
-      if (filterYear !== 'ALL' && filterYear !== year) continue;
-
-      for (const event of (['Bangladesh', 'Sri Lanka'] as GalleryEvent[])) {
-        if (filterEvent !== 'ALL' && filterEvent !== event) continue;
-
-        const assets = GALLERY_DATA.filter((asset) => asset.event === event && asset.year === year);
-        if (assets.length > 0) {
-          result.push({
-            event,
-            year,
-            code: event === 'Bangladesh' ? `BD ${year}` : `SL ${year}`,
-            location: event === 'Bangladesh' ? 'ICCB, Dhaka' : 'BMICH, Colombo',
-            assets,
-          });
-        }
-      }
-    }
-
-    return result;
-  }, [filterEvent, filterYear]);
-
-  const allVisibleAssets = useMemo(() => {
-    return editions.flatMap((ed) => ed.assets);
-  }, [editions]);
+  const activeEdition = useMemo(() => {
+    const assets = GALLERY_DATA.filter(
+      (asset) => asset.event === selectedEvent && asset.year === selectedYear
+    );
+    return {
+      event: selectedEvent,
+      year: selectedYear,
+      location: selectedEvent === 'Bangladesh' ? 'ICCB, Dhaka' : 'BMICH, Colombo',
+      assets,
+    };
+  }, [selectedEvent, selectedYear]);
 
   const currentAssetIndex = useMemo(() => {
     if (!selectedAsset) return -1;
-    return allVisibleAssets.findIndex((a) => a.id === selectedAsset.id);
-  }, [selectedAsset, allVisibleAssets]);
+    return activeEdition.assets.findIndex((a) => a.id === selectedAsset.id);
+  }, [selectedAsset, activeEdition.assets]);
+
+  const handleSelectEdition = (event: GalleryEvent, year: string) => {
+    setSelectedEvent(event);
+    setSelectedYear(year);
+  };
 
   const handlePrevImage = (e?: React.MouseEvent) => {
     e?.stopPropagation();
-    if (allVisibleAssets.length === 0) return;
-    const prevIdx = currentAssetIndex > 0 ? currentAssetIndex - 1 : allVisibleAssets.length - 1;
-    setSelectedAsset(allVisibleAssets[prevIdx]);
+    if (activeEdition.assets.length === 0) return;
+    const prevIdx = currentAssetIndex > 0 ? currentAssetIndex - 1 : activeEdition.assets.length - 1;
+    setSelectedAsset(activeEdition.assets[prevIdx]);
   };
 
   const handleNextImage = (e?: React.MouseEvent) => {
     e?.stopPropagation();
-    if (allVisibleAssets.length === 0) return;
-    const nextIdx = currentAssetIndex < allVisibleAssets.length - 1 ? currentAssetIndex + 1 : 0;
-    setSelectedAsset(allVisibleAssets[nextIdx]);
+    if (activeEdition.assets.length === 0) return;
+    const nextIdx = currentAssetIndex < activeEdition.assets.length - 1 ? currentAssetIndex + 1 : 0;
+    setSelectedAsset(activeEdition.assets[nextIdx]);
   };
 
   useEffect(() => {
@@ -142,57 +136,84 @@ const PhotoGalleryPage: React.FC = () => {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [selectedAsset, currentAssetIndex, allVisibleAssets]);
+  }, [selectedAsset, currentAssetIndex, activeEdition.assets]);
 
   return (
     <div className="relative min-h-screen overflow-hidden bg-archive-charcoal pt-32 pb-24">
       <GalleryBackground />
 
       <section className="relative z-10 mx-auto mb-12 max-w-[1440px] px-6 md:px-12">
-        <div className="flex flex-col gap-12">
-          <div className="space-y-6">
+        <div className="flex flex-col gap-10">
+          <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black uppercase tracking-tighter leading-[0.85] text-white">
               PHOTO{' '}
               <span className="text-archive-clay">GALLERY.</span>
             </h1>
+            <p className="max-w-2xl text-sm md:text-base font-medium leading-relaxed text-white/70">
+              Select a country and edition year below to explore event highlights in full resolution.
+            </p>
           </div>
 
-          <div className="space-y-6 bg-white/10 px-5 py-6 shadow-sm backdrop-blur-md md:px-8">
-            <p className="max-w-xl text-[14px] font-bold leading-relaxed tracking-[0.15em] text-white/70">
-              Chronological event archive across Intex Bangladesh and Intex Sri Lanka editions (BD 2026, SL 2026, BD 2025, SL 2025...), arranged for fast exploration and full-screen inspection.
-            </p>
-            <div className="grid gap-4 md:grid-cols-2">
-              <FilterDropdown label="Event" values={EVENTS} active={filterEvent} onChange={(value) => setFilterEvent(value as 'ALL' | GalleryEvent)} />
-              <FilterDropdown label="Year" values={years} active={filterYear} onChange={setFilterYear} highlight />
-            </div>
+          {/* Side-by-Side Country Boxes with 1-Click Direct Year Pills */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {COUNTRY_CONFIGS.map((country) => {
+              const isCountryActive = selectedEvent === country.event;
+              return (
+                <div
+                  key={country.event}
+                  className={`rounded-3xl p-6 md:p-8 backdrop-blur-md border transition-all duration-300 ${
+                    isCountryActive
+                      ? 'bg-white/15 border-archive-clay/70 ring-1 ring-archive-clay/40'
+                      : 'bg-white/10 border-white/10 hover:bg-white/[0.13]'
+                  }`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-white/10">
+                    <div className="space-y-1">
+                      <div className="flex items-center gap-2.5">
+                        <span
+                          className={`w-2 h-2 rounded-full ${
+                            isCountryActive ? 'bg-archive-clay' : 'bg-white/30'
+                          }`}
+                        />
+                        <h2 className="text-xl md:text-2xl font-black uppercase tracking-tight text-white">
+                          {country.title}
+                        </h2>
+                      </div>
+                      <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-white/60 pl-4">
+                        <MapPin size={13} className="text-archive-clay" />
+                        {country.venue}
+                      </p>
+                    </div>
+                  </div>
 
-            {/* Quick Jump Edition Pills */}
-            {editions.length > 1 && (
-              <div className="pt-4 space-y-2.5">
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-white/50">
-                    Jump to Edition:
-                  </span>
-                  <span className="text-[11px] font-mono text-archive-clay font-bold">
-                    {editions.length} Editions Available
-                  </span>
+                  <div className="space-y-3">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-[0.2em] text-white/50">
+                      <Calendar size={12} className="text-archive-clay" />
+                      Select Edition Year
+                    </span>
+                    <div className="flex flex-wrap gap-2.5">
+                      {country.years.map((year) => {
+                        const isActive = selectedEvent === country.event && selectedYear === year;
+                        return (
+                          <button
+                            key={`${country.event}-${year}`}
+                            type="button"
+                            onClick={() => handleSelectEdition(country.event, year)}
+                            className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wider border transition-all duration-200 ${
+                              isActive
+                                ? 'bg-archive-clay border-archive-clay text-white shadow-lg scale-[1.03]'
+                                : 'bg-white/10 border-white/10 text-white/80 hover:bg-white/20 hover:text-white'
+                            }`}
+                          >
+                            {year}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
                 </div>
-                <div className="flex flex-wrap gap-2">
-                  {editions.map((ed) => (
-                    <button
-                      key={ed.code}
-                      onClick={() => {
-                        const el = document.getElementById(`edition-${ed.event === 'Bangladesh' ? 'bd' : 'sl'}-${ed.year}`);
-                        if (el) el.scrollIntoView({ behavior: 'smooth' });
-                      }}
-                      className="px-3.5 py-1.5 bg-white/15 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-all duration-200"
-                    >
-                      {ed.code}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -200,29 +221,18 @@ const PhotoGalleryPage: React.FC = () => {
       <section className="relative z-10 mx-auto max-w-[1440px] px-6 md:px-12">
         <AnimatePresence mode="wait">
           <motion.div
-            key={`${filterEvent}-${filterYear}`}
+            key={`${activeEdition.event}-${activeEdition.year}`}
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
+            exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.35 }}
-            className="space-y-24"
           >
-            {editions.map((edition) => (
-              <EditionGallery
-                key={`${edition.event}-${edition.year}`}
-                edition={edition}
-                onSelect={setSelectedAsset}
-              />
-            ))}
+            <EditionGallery
+              edition={activeEdition}
+              onSelect={setSelectedAsset}
+            />
           </motion.div>
         </AnimatePresence>
-
-        {editions.length === 0 && (
-          <div className="flex flex-col items-center justify-center bg-white/10 py-40 text-center backdrop-blur-md">
-            <Search size={40} className="mb-6 text-archive-clay/60" />
-            <span className="text-[14px] font-black uppercase tracking-[0.5em] text-white/50">No gallery images found for selected filters.</span>
-          </div>
-        )}
       </section>
 
       {/* Lightbox / Fullscreen Modal */}
@@ -248,29 +258,31 @@ const PhotoGalleryPage: React.FC = () => {
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.96 }}
               transition={{ duration: 0.3 }}
-              className="grid w-full max-w-6xl gap-6 lg:grid-cols-[1fr_300px] overflow-hidden shadow-2xl"
+              className="grid w-full max-w-6xl gap-6 lg:grid-cols-[1fr_300px] rounded-3xl overflow-hidden shadow-2xl"
               onClick={(event) => event.stopPropagation()}
             >
               {/* Image Preview with Next/Prev Arrows */}
-              <div className="relative flex max-h-[75vh] items-center justify-center bg-black/60 backdrop-blur-md overflow-hidden">
+              <div className="relative flex max-h-[75vh] items-center justify-center bg-black/60 backdrop-blur-md overflow-hidden rounded-2xl">
                 <img
                   src={selectedAsset.url}
                   alt={selectedAsset.title}
                   className="max-h-[75vh] w-full object-contain"
-                 loading="lazy" decoding="async"/>
+                  loading="lazy"
+                  decoding="async"
+                />
 
-                {allVisibleAssets.length > 1 && (
+                {activeEdition.assets.length > 1 && (
                   <>
                     <button
                       onClick={handlePrevImage}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md transition-all shadow-lg"
+                      className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md transition-all shadow-lg"
                       aria-label="Previous Image"
                     >
                       <ChevronLeft size={22} />
                     </button>
                     <button
                       onClick={handleNextImage}
-                      className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md transition-all shadow-lg"
+                      className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md transition-all shadow-lg"
                       aria-label="Next Image"
                     >
                       <ChevronRight size={22} />
@@ -280,18 +292,11 @@ const PhotoGalleryPage: React.FC = () => {
               </div>
 
               {/* Sidebar Info */}
-              <div className="flex flex-col justify-between bg-white/10 p-6 sm:p-8 text-white backdrop-blur-md">
+              <div className="flex flex-col justify-between bg-white/10 p-6 sm:p-8 text-white backdrop-blur-md rounded-2xl">
                 <div className="space-y-5">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[12px] font-black uppercase tracking-[0.3em] text-archive-clay">
-                      {selectedAsset.event} {selectedAsset.year}
-                    </span>
-                    {currentAssetIndex >= 0 && (
-                      <span className="text-xs font-mono text-white/50">
-                        {currentAssetIndex + 1} / {allVisibleAssets.length}
-                      </span>
-                    )}
-                  </div>
+                  <span className="inline-block text-[12px] font-black uppercase tracking-[0.25em] text-archive-clay">
+                    Intex {selectedAsset.event} · {selectedAsset.year}
+                  </span>
                   <h2 className="text-2xl font-black uppercase leading-tight">
                     Intex {selectedAsset.event}
                   </h2>
@@ -303,7 +308,7 @@ const PhotoGalleryPage: React.FC = () => {
                       <MapPin size={14} className="text-archive-clay" /> {selectedAsset.event === 'Bangladesh' ? 'ICCB, Dhaka' : 'BMICH, Colombo'}
                     </p>
                     <p className="flex items-center gap-2">
-                      <Camera size={14} className="text-archive-clay" /> {selectedAsset.title}
+                      <Camera size={14} className="text-archive-clay" /> Official Event Gallery
                     </p>
                   </div>
                 </div>
@@ -312,20 +317,20 @@ const PhotoGalleryPage: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <button
                       onClick={handlePrevImage}
-                      className="px-3 py-2 bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
+                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
                     >
                       Prev
                     </button>
                     <button
                       onClick={handleNextImage}
-                      className="px-3 py-2 bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
+                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
                     >
                       Next
                     </button>
                   </div>
                   <button
                     onClick={() => setSelectedAsset(null)}
-                    className="bg-archive-charcoal px-5 py-2.5 text-[13px] font-black uppercase tracking-widest text-white transition-colors hover:bg-archive-clay"
+                    className="rounded-xl bg-archive-charcoal px-5 py-2.5 text-[13px] font-black uppercase tracking-widest text-white transition-colors hover:bg-archive-clay"
                   >
                     Close
                   </button>
@@ -359,39 +364,14 @@ const GalleryBackground: React.FC = () => (
               aria-hidden="true"
               loading="lazy"
               className="h-full w-full object-cover brightness-50"
-             decoding="async"/>
+              decoding="async"
+            />
           </div>
         ))}
       </motion.div>
     </div>
-    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,0,0,0.48)_0%,rgba(0,0,0,0.18)_42%,#050505_100%)]"></div>
-    <div className="absolute inset-0 bg-black/45"></div>
-  </div>
-);
-
-const FilterDropdown: React.FC<{
-  label: string;
-  values: string[];
-  active: string;
-  onChange: (value: string) => void;
-  highlight?: boolean;
-}> = ({ label, values, active, onChange, highlight = false }) => (
-  <div className="space-y-3">
-    <span className="text-[14px] font-black uppercase tracking-widest text-white/50">{label}</span>
-    <div className={`relative backdrop-blur-md ${highlight ? 'bg-archive-clay/80' : 'bg-white/15'}`}>
-      <select
-        value={active}
-        onChange={(event) => onChange(event.target.value)}
-        className="w-full appearance-none bg-transparent px-5 py-4 pr-12 text-[14px] font-black uppercase tracking-widest text-white outline-none"
-      >
-        {values.map((value) => (
-          <option key={value} value={value} className="bg-archive-charcoal text-white">
-            {value}
-          </option>
-        ))}
-      </select>
-      <ChevronDown size={16} className="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 text-white/70" />
-    </div>
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,0,0,0.48)_0%,rgba(0,0,0,0.18)_42%,#050505_100%)]" />
+    <div className="absolute inset-0 bg-black/45" />
   </div>
 );
 
@@ -399,7 +379,6 @@ const EditionGallery: React.FC<{
   edition: {
     event: GalleryEvent;
     year: string;
-    code: string;
     location: string;
     assets: GalleryAsset[];
   };
@@ -407,49 +386,45 @@ const EditionGallery: React.FC<{
 }> = ({ edition, onSelect }) => {
   const [expanded, setExpanded] = useState(false);
   const INITIAL_COUNT = 24;
+
+  useEffect(() => {
+    setExpanded(false);
+  }, [edition.event, edition.year]);
+
   const visibleAssets = expanded ? edition.assets : edition.assets.slice(0, INITIAL_COUNT);
-  const elementId = `edition-${edition.event === 'Bangladesh' ? 'bd' : 'sl'}-${edition.year}`;
 
   return (
-    <div id={elementId} className="scroll-mt-36 space-y-8">
+    <div className="space-y-8">
       {/* Event Edition Header */}
-      <div className="relative overflow-hidden bg-white/10 px-6 py-8 text-white backdrop-blur-md md:px-10 shadow-sm">
+      <div className="relative overflow-hidden rounded-3xl bg-white/10 px-6 py-7 text-white backdrop-blur-md md:px-10 border border-white/10">
         <div className="absolute inset-y-0 right-0 w-1/2 bg-[linear-gradient(90deg,transparent,rgba(238,117,57,0.18))] pointer-events-none" />
         <div className="relative flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-          <div className="space-y-3">
-            <div className="flex items-center gap-3 text-archive-clay">
-              <span className="px-3 py-1 bg-archive-clay text-white text-[12px] font-black tracking-widest uppercase">
-                {edition.code}
-              </span>
-              <span className="text-[13px] font-black uppercase tracking-[0.35em] text-white/70">
-                Intex South Asia · {edition.year}
-              </span>
-            </div>
+          <div className="space-y-2.5">
+            <span className="inline-block text-[12px] font-black uppercase tracking-[0.3em] text-archive-clay">
+              Intex South Asia · {edition.year}
+            </span>
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
               Intex {edition.event} <span className="text-archive-clay">{edition.year}</span>
             </h2>
-            <p className="flex items-center gap-2 text-xs md:text-sm font-medium text-white/60">
+            <p className="flex items-center gap-2 text-xs md:text-sm font-medium text-white/65">
               <MapPin size={14} className="text-archive-clay" /> {edition.location}
             </p>
           </div>
-          <div className="flex items-center gap-4">
-            <span className="text-[14px] font-black uppercase tracking-[0.3em] text-white/50">
-              {edition.assets.length} Photos
-            </span>
-            {edition.assets.length > INITIAL_COUNT && (
-              <button
-                onClick={() => setExpanded(!expanded)}
-                className="px-4 py-2 bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all"
-              >
-                {expanded ? 'Show Less' : `View All (${edition.assets.length})`}
-              </button>
-            )}
-          </div>
+
+          {edition.assets.length > INITIAL_COUNT && (
+            <button
+              type="button"
+              onClick={() => setExpanded(!expanded)}
+              className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all self-start md:self-auto"
+            >
+              {expanded ? 'Show Less' : 'View Full Gallery'}
+            </button>
+          )}
         </div>
       </div>
 
       {/* Grid of photos */}
-      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {visibleAssets.map((asset, index) => (
           <motion.button
             key={asset.id}
@@ -458,9 +433,10 @@ const EditionGallery: React.FC<{
             viewport={{ once: true }}
             transition={{ duration: 0.35, delay: (index % 8) * 0.02 }}
             onClick={() => onSelect(asset)}
-            className="group relative block w-full overflow-hidden bg-white/10 text-left shadow-sm backdrop-blur-md transition-all duration-500 hover:-translate-y-1 hover:bg-white/15 hover:shadow-2xl"
+            className="group relative block w-full rounded-2xl overflow-hidden bg-white/10 text-left backdrop-blur-md transition-all duration-500 hover:-translate-y-1 hover:bg-white/15 border border-white/10"
           >
-            <img decoding="async"
+            <img
+              decoding="async"
               src={asset.url}
               alt={asset.title}
               loading="lazy"
@@ -474,11 +450,11 @@ const EditionGallery: React.FC<{
               <div className="flex items-end justify-between gap-4">
                 <div className="space-y-1">
                   <span className="text-[11px] font-black uppercase tracking-widest text-archive-clay">
-                    {edition.code}
+                    {edition.event} · {edition.year}
                   </span>
                   <p className="text-xs font-black uppercase tracking-tight text-white/90">Click to expand</p>
                 </div>
-                <span className="flex h-8 w-8 items-center justify-center bg-white/20 backdrop-blur">
+                <span className="flex h-8 w-8 rounded-xl items-center justify-center bg-white/20 backdrop-blur">
                   <Maximize2 size={13} />
                 </span>
               </div>
@@ -490,10 +466,11 @@ const EditionGallery: React.FC<{
       {edition.assets.length > INITIAL_COUNT && !expanded && (
         <div className="text-center pt-2">
           <button
+            type="button"
             onClick={() => setExpanded(true)}
-            className="px-6 py-3 bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all shadow-sm"
+            className="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all"
           >
-            Load all {edition.assets.length} photos from {edition.event} {edition.year}
+            View More Photos — {edition.event} {edition.year}
           </button>
         </div>
       )}
