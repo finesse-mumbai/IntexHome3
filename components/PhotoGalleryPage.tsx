@@ -442,7 +442,11 @@ const EditionGallery: React.FC<{
               loading="lazy"
               className="block aspect-[4/3] w-full object-cover transition-all duration-700 group-hover:scale-105 group-hover:brightness-[0.68] group-hover:saturate-110"
               onError={(event) => {
-                (event.target as HTMLImageElement).src = `https://ui-avatars.com/api/?name=${encodeURIComponent(asset.title)}&background=DBD3D0&color=2F2C2C&bold=true`;
+                const img = event.currentTarget;
+                if (!img.dataset.retried) {
+                  img.dataset.retried = '1';
+                  img.src = `${asset.url}?retry=1`;
+                }
               }}
             />
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(47,44,44,0)_35%,rgba(47,44,44,0.85)_100%)] opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
