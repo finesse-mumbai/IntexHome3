@@ -118,7 +118,7 @@ const MediaCoveragePage: React.FC = () => {
                   <button
                     key={loc}
                     onClick={() => setFilterLocation(loc)}
-                    className={`px-8 py-3 text-[14px] font-black tracking-widest border transition-all ${filterLocation === loc ? 'bg-archive-charcoal text-white border-archive-charcoal' : 'border-archive-charcoal/10 text-archive-charcoal/40 hover:text-archive-charcoal'}`}
+                    className={`px-8 py-3 text-[14px] font-black tracking-widest border rounded-xl transition-all ${filterLocation === loc ? 'bg-archive-charcoal text-white border-archive-charcoal' : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-white'}`}
                   >
                     {loc}
                   </button>
@@ -133,7 +133,7 @@ const MediaCoveragePage: React.FC = () => {
                   <button
                     key={yr}
                     onClick={() => setFilterYear(yr)}
-                    className={`px-8 py-3 text-[14px] font-black tracking-widest border transition-all ${filterYear === yr ? 'bg-archive-clay border-archive-clay text-white' : 'border-archive-charcoal/10 text-archive-charcoal/40 hover:text-archive-charcoal'}`}
+                    className={`px-8 py-3 text-[14px] font-black tracking-widest border rounded-xl transition-all ${filterYear === yr ? 'bg-archive-clay border-archive-clay text-white' : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-white'}`}
                   >
                     {yr}
                   </button>
@@ -156,58 +156,60 @@ const MediaCoveragePage: React.FC = () => {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: idx * 0.03 }}
-                className="bg-white group relative overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-700 cursor-pointer border border-archive-charcoal/5"
+                className="bg-white group relative sm:aspect-square rounded-3xl overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-500 cursor-pointer border border-archive-charcoal/10"
                 onClick={() => setSelectedMedia(item)}
               >
                 {/* Visual Content Frame */}
-                <div className="w-full aspect-video relative overflow-hidden bg-archive-cream/30 shrink-0">
-                  {item.type === 'VIDEO' ? (
-                    isDirectVideo(item.url) ? (
-                      <video
-                        src={item.url}
-                        controls
-                        preload="metadata"
-                        className="w-full h-full object-cover bg-black"
-                        onClick={(e) => e.stopPropagation()}
-                      />
+                <div className="flex-1 min-h-[210px] sm:min-h-0 p-3.5 pb-1.5 bg-archive-cream/40">
+                  <div className="w-full h-full rounded-2xl relative overflow-hidden bg-black/5 border border-archive-charcoal/10">
+                    {item.type === 'VIDEO' ? (
+                      isDirectVideo(item.url) ? (
+                        <video
+                          src={item.url}
+                          controls
+                          preload="metadata"
+                          className="w-full h-full object-cover bg-black"
+                          onClick={(e) => e.stopPropagation()}
+                        />
+                      ) : (
+                        <iframe
+                          src={item.url}
+                          title={item.title}
+                          className="w-full h-full border-0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        />
+                      )
                     ) : (
-                      <iframe
+                      <img loading="lazy" decoding="async"
                         src={item.url}
-                        title={item.title}
-                        className="w-full h-full border-0 object-cover"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
+                        alt={item.title}
+                        className="w-full h-full object-cover brightness-95 group-hover:scale-105 group-hover:brightness-75 transition-all duration-700"
+                        onError={(e) => {
+                          (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800';
+                        }}
                       />
-                    )
-                  ) : (
-                    <img loading="lazy" decoding="async"
-                      src={item.url}
-                      alt={item.title}
-                      className="w-full h-full object-cover brightness-90 group-hover:scale-110 group-hover:brightness-50 transition-all duration-[2000ms]"
-                      onError={(e) => {
-                        (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800';
-                      }}
-                    />
-                  )}
+                    )}
+                  </div>
                 </div>
 
                 {/* Info Frame */}
-                <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-4 group-hover:text-white transition-colors duration-700">
+                <div className="shrink-0 p-4 pt-2.5 flex flex-col justify-between gap-2.5 group-hover:text-white transition-colors duration-500">
                   <div>
-                    <h3 className="text-base sm:text-lg font-black tracking-tight leading-snug group-hover:text-archive-clay transition-colors duration-500 line-clamp-2">
+                    <h3 className="text-sm sm:text-base font-black tracking-tight leading-snug group-hover:text-archive-clay transition-colors duration-500 line-clamp-1">
                       {item.title}
                     </h3>
                   </div>
 
-                  <div className="pt-3 border-t border-archive-charcoal/10 group-hover:border-white/10 flex items-center justify-between gap-3">
+                  <div className="pt-2.5 border-t border-archive-charcoal/10 group-hover:border-white/10 flex items-center justify-between gap-3">
                     <div className="flex items-center justify-between w-full gap-2 min-w-0">
                       <div className="flex items-center gap-1.5 min-w-0">
                         <Globe size={12} className="text-archive-clay shrink-0" />
-                        <span className="text-xs sm:text-[13px] font-black uppercase truncate">{item.country}</span>
+                        <span className="text-xs font-black uppercase truncate">{item.country}</span>
                       </div>
                       <div className="flex items-center gap-1.5 shrink-0">
                         <Calendar size={12} className="text-archive-clay shrink-0" />
-                        <span className="text-xs sm:text-[13px] font-black">{item.year}</span>
+                        <span className="text-xs font-black">{item.year}</span>
                       </div>
                     </div>
                     <Maximize2 size={12} className="shrink-0 opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -288,7 +290,7 @@ const MediaCoveragePage: React.FC = () => {
 
       {/* Full-width Rectangular Media Registration Box */}
       <section className="py-20 px-6 md:px-12 max-w-[1440px] mx-auto">
-        <div className="bg-archive-charcoal p-12 md:p-16 text-white relative overflow-hidden shadow-2xl border border-archive-charcoal/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div className="bg-archive-charcoal rounded-3xl p-12 md:p-16 text-white relative overflow-hidden shadow-2xl border border-archive-charcoal/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
           <div className="absolute -bottom-10 -right-10 opacity-5 pointer-events-none">
             <Video size={240} />
           </div>
@@ -312,7 +314,7 @@ const MediaCoveragePage: React.FC = () => {
                 navigate('/media-registration');
                 window.scrollTo(0, 0);
               }}
-              className="px-10 py-5 bg-archive-clay text-white font-black text-[14px] tracking-[0.3em] hover:bg-white hover:text-archive-charcoal transition-all uppercase shadow-xl"
+              className="px-10 py-5 rounded-xl bg-archive-clay text-white font-black text-[14px] tracking-[0.3em] hover:bg-white hover:text-archive-charcoal transition-all uppercase shadow-xl"
             >
               CLICK HERE FOR MEDIA REGISTRATION
             </button>
