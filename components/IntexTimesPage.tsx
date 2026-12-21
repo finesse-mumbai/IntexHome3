@@ -189,22 +189,6 @@ const IntexTimesPage: React.FC = () => {
     })).filter((group) => group.items.length > 0);
   }, [filteredBulletins]);
 
-  const getCountryCount = (ev: 'ALL' | 'BANGLADESH' | 'SRI LANKA') => {
-    return BULLETIN_DATA.filter((item) => {
-      const eventMatch = ev === 'ALL' || item.event.toUpperCase() === ev;
-      const yearMatch = activeYear === 'ALL' || item.year === activeYear;
-      return eventMatch && yearMatch;
-    }).length;
-  };
-
-  const getYearCount = (yr: 'ALL' | '2026' | '2025' | '2024' | '2023') => {
-    return BULLETIN_DATA.filter((item) => {
-      const eventMatch = activeEvent === 'ALL' || item.event.toUpperCase() === activeEvent;
-      const yearMatch = yr === 'ALL' || item.year === yr;
-      return eventMatch && yearMatch;
-    }).length;
-  };
-
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Page Header */}
@@ -232,22 +216,13 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={ev}
                     onClick={() => setActiveEvent(ev)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border transition-all flex items-center gap-2.5 uppercase ${
+                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${
                       activeEvent === ev
                         ? 'bg-archive-charcoal text-white border-archive-charcoal'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
                     }`}
                   >
-                    <span>{ev}</span>
-                    <span
-                      className={`text-[11px] px-2 py-0.5 rounded-full ${
-                        activeEvent === ev
-                          ? 'bg-white/15 text-white'
-                          : 'bg-archive-charcoal/10 text-archive-charcoal/70'
-                      }`}
-                    >
-                      {getCountryCount(ev)}
-                    </span>
+                    {ev}
                   </button>
                 ))}
               </div>
@@ -263,22 +238,13 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={yr}
                     onClick={() => setActiveYear(yr)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border transition-all flex items-center gap-2 uppercase ${
+                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${
                       activeYear === yr
                         ? 'bg-archive-clay border-archive-clay text-white'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
                     }`}
                   >
-                    <span>{yr}</span>
-                    <span
-                      className={`text-[11px] px-2 py-0.5 rounded-full ${
-                        activeYear === yr
-                          ? 'bg-white/20 text-white'
-                          : 'bg-archive-charcoal/10 text-archive-charcoal/70'
-                      }`}
-                    >
-                      {getYearCount(yr)}
-                    </span>
+                    {yr}
                   </button>
                 ))}
               </div>
@@ -301,16 +267,11 @@ const IntexTimesPage: React.FC = () => {
               className="space-y-8"
             >
               {/* Year Section Header */}
-              <div className="flex items-center justify-between gap-4 border-b border-archive-charcoal/15 pb-4">
-                <div className="flex items-center gap-4">
-                  <span className="w-10 h-[3px] bg-archive-clay" />
-                  <h2 className="text-2xl md:text-4xl font-black tracking-tight text-archive-charcoal uppercase">
-                    Intex Times <span className="text-archive-clay">{group.year}</span>
-                  </h2>
-                </div>
-                <span className="text-xs font-black tracking-[0.2em] uppercase text-archive-charcoal/50">
-                  {group.items.length} {group.items.length === 1 ? 'Edition' : 'Editions'}
-                </span>
+              <div className="flex items-center gap-4 border-b border-archive-charcoal/15 pb-4">
+                <span className="w-10 h-[3px] bg-archive-clay" />
+                <h2 className="text-2xl md:text-4xl font-black tracking-tight text-archive-charcoal uppercase">
+                  Intex Times <span className="text-archive-clay">{group.year}</span>
+                </h2>
               </div>
 
               {/* Cards Grid */}
@@ -327,11 +288,11 @@ const IntexTimesPage: React.FC = () => {
                       ease: [0.16, 1, 0.3, 1],
                       delay: idx * 0.05,
                     }}
-                    className="bg-white group relative overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-700 border border-archive-charcoal/10"
+                    className="bg-white group relative sm:aspect-square rounded-3xl overflow-hidden flex flex-col hover:bg-archive-charcoal transition-all duration-500 border border-archive-charcoal/10 shadow-sm hover:shadow-xl"
                   >
                     {/* Visual Preview Frame (PDF Preview) */}
-                    <div className="h-[460px] relative overflow-hidden bg-archive-cream/30 p-5 group-hover:p-4 transition-all duration-700">
-                      <div className="w-full h-full border border-archive-charcoal/10 flex items-center justify-center relative overflow-hidden bg-white shadow-sm group-hover:shadow-md transition-all duration-700">
+                    <div className="flex-1 min-h-[240px] sm:min-h-0 relative overflow-hidden bg-archive-cream/40 p-4 pb-2 transition-all duration-500">
+                      <div className="w-full h-full rounded-2xl border border-archive-charcoal/10 flex items-center justify-center relative overflow-hidden bg-white shadow-sm transition-all duration-500">
                         <iframe
                           src={`${bulletin.pdfLink}#view=FitH&toolbar=0&navpanes=0`}
                           className="w-full h-full border-0"
@@ -341,30 +302,30 @@ const IntexTimesPage: React.FC = () => {
                       </div>
                     </div>
 
-                    <div className="flex-1 p-7 flex flex-col justify-between gap-6 group-hover:text-white transition-colors duration-700">
-                      <div className="space-y-2.5">
+                    <div className="shrink-0 p-5 pt-3.5 flex flex-col justify-between gap-3.5 group-hover:text-white transition-colors duration-500">
+                      <div className="space-y-1.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <span className="text-[12px] font-black tracking-[0.18em] text-archive-clay uppercase">
+                          <span className="text-[11px] font-black tracking-[0.18em] text-archive-clay uppercase">
                             {bulletin.event} · {bulletin.year}
                           </span>
-                          <span className="text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
+                          <span className="text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
                             {bulletin.type}
                           </span>
                         </div>
-                        <h3 className="text-xl font-bold text-archive-charcoal tracking-tight leading-snug group-hover:text-white transition-colors duration-500">
+                        <h3 className="text-lg font-bold text-archive-charcoal tracking-tight leading-snug line-clamp-1 group-hover:text-white transition-colors duration-500">
                           {bulletin.title}
                         </h3>
                       </div>
 
-                      <div className="relative z-10 pt-5 border-t border-archive-charcoal/10 group-hover:border-white/10 flex items-center justify-between gap-3">
+                      <div className="relative z-10 pt-3 border-t border-archive-charcoal/10 group-hover:border-white/10 flex items-center justify-between gap-2.5">
                         <a
                           href={bulletin.pdfLink}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 py-3.5 px-5 bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2.5 text-[12px] font-black tracking-[0.22em] uppercase"
+                          className="flex-1 py-3 px-4 rounded-xl bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2 text-[11px] font-black tracking-[0.2em] uppercase"
                         >
                           <span>VIEW PDF</span>
-                          <ExternalLink size={14} />
+                          <ExternalLink size={13} />
                         </a>
                         <a
                           href={bulletin.pdfLink}
@@ -372,9 +333,9 @@ const IntexTimesPage: React.FC = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`Download ${bulletin.title}`}
-                          className="p-3.5 border border-archive-charcoal/15 group-hover:border-white/20 text-archive-charcoal group-hover:text-white hover:bg-white hover:text-archive-charcoal transition-all"
+                          className="p-3 rounded-xl border border-archive-charcoal/15 group-hover:border-white/20 text-archive-charcoal group-hover:text-white hover:bg-white hover:text-archive-charcoal transition-all"
                         >
-                          <Download size={15} />
+                          <Download size={14} />
                         </a>
                       </div>
                     </div>
