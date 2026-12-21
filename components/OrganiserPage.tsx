@@ -82,9 +82,14 @@ const OrganiserPage: React.FC = () => {
             </div>
 
             <div className="pt-8 flex flex-col sm:flex-row gap-6">
-              <button className="px-10 py-5 bg-archive-clay text-white font-black text-[14px] tracking-[0.4em] hover:bg-white hover:text-archive-charcoal transition-all flex items-center justify-center gap-4">
+              <a
+                href="https://www.worldexindia.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-10 py-5 bg-archive-clay text-white font-black text-[14px] tracking-[0.4em] hover:bg-white hover:text-archive-charcoal transition-all flex items-center justify-center gap-4"
+              >
                 VISIT WEBSITE <Globe size={14} className="uppercase" />
-              </button>
+              </a>
               <Link
                 to="/show-brochure"
                 className="px-10 py-5 border border-white/20 text-white font-black text-[14px] tracking-[0.4em] hover:bg-archive-clay hover:border-archive-clay transition-all flex items-center justify-center gap-4"
