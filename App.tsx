@@ -6,6 +6,7 @@ import Schedule from './components/Schedule';
 import ExhibitorProfile from './components/ExhibitorProfile';
 import BuyerProfile from './components/BuyerProfile';
 import Testimonials from './components/Testimonials';
+import WhatPeopleAreSaying from './components/WhatPeopleAreSaying';
 import Resources from './components/Resources';
 import Partners from './components/Partners';
 import SocialFeed from './components/SocialFeed';
@@ -339,6 +340,8 @@ const App: React.FC = () => {
         */}
 
         <Testimonials />
+
+        <WhatPeopleAreSaying />
 
         <VideoTestimonials />
 
