@@ -91,7 +91,7 @@ export default function BlogSouthAsiaExportsPage() {
 
         <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden mb-12">
           <img
-            src="https://plus.unsplash.com/premium_photo-1661963212517-830bbb7d76fc?auto=format&fit=crop&q=80&w=1200"
+            src="/assets/img/Blogs/blog05.png"
             alt="South Asia Textile Industry Hub"
             className="w-full h-auto block"
            loading="lazy" decoding="async"/>
