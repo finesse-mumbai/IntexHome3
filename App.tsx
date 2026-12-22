@@ -49,11 +49,21 @@ import TestimonialPlaybackPage from './components/TestimonialPlaybackPage';
 import IBFDetailsPage from './components/IBFDetailsPage';
 import IBFSeminarSeriesPage from './components/IBFSeminarSeriesPage';
 import BlogsPage from './components/BlogsPage';
+import BlogBeyond5BillionPage from './components/blogs/BlogBeyond5BillionPage';
 import BlogCottonToMmfPage from './components/blogs/BlogCottonToMmfPage';
 import BlogGlobalBuyersShiftPage from './components/blogs/BlogGlobalBuyersShiftPage';
+import BlogGlobalCottonDemandSurgePage from './components/blogs/BlogGlobalCottonDemandSurgePage';
+import BlogGlobalSupplyChainSriLankaPage from './components/blogs/BlogGlobalSupplyChainSriLankaPage';
+import BlogIBFPage from './components/blogs/BlogIBFPage';
 import BlogIntexGatewayPage from './components/blogs/BlogIntexGatewayPage';
+import BlogIntexInmacDualPowerhousesPage from './components/blogs/BlogIntexInmacDualPowerhousesPage';
+import BlogIntexInmacSourcingManufacturingPage from './components/blogs/BlogIntexInmacSourcingManufacturingPage';
+import BlogLinkdinNewsletterPage from './components/blogs/BlogLinkdinNewsletterPage';
+import BlogOpeningDayPage from './components/blogs/BlogOpeningDayPage';
 import BlogSouthAsiaExportsPage from './components/blogs/BlogSouthAsiaExportsPage';
 import BlogSustainableCottonPage from './components/blogs/BlogSustainableCottonPage';
+import BlogTextileGenesisPage from './components/blogs/BlogTextileGenesisPage';
+import BlogTop10GarmentManufacturersSriLankaPage from './components/blogs/BlogTop10GarmentManufacturersSriLankaPage';
 import BlogTopExportersPage from './components/blogs/BlogTopExportersPage';
 import BlogTopForeignBuyersPage from './components/blogs/BlogTopForeignBuyersPage';
 import BlogZaraHmSourcingPage from './components/blogs/BlogZaraHmSourcingPage';
@@ -239,20 +249,50 @@ const App: React.FC = () => {
     if (currentPath === '#blogs') {
       return <BlogsPage />;
     }
+    if (currentPath === '#blogs/beyond-the-5-billion-milestone') {
+      return <BlogBeyond5BillionPage />;
+    }
     if (currentPath === '#blogs/cotton-to-mmf') {
       return <BlogCottonToMmfPage />;
     }
     if (currentPath === '#blogs/global-buyers-shift') {
       return <BlogGlobalBuyersShiftPage />;
     }
+    if (currentPath === '#blogs/Global-Cotton-Demand-Surge' || currentPath === '#blogs/global-cotton-demand-surge') {
+      return <BlogGlobalCottonDemandSurgePage />;
+    }
+    if (currentPath === '#blogs/global-textile-supply-chain-meets-sri-lanka') {
+      return <BlogGlobalSupplyChainSriLankaPage />;
+    }
+    if (currentPath === '#blogs/IBF' || currentPath === '#blogs/ibf') {
+      return <BlogIBFPage />;
+    }
     if (currentPath === '#blogs/intex-gateway') {
       return <BlogIntexGatewayPage />;
+    }
+    if (currentPath === '#blogs/intex-inmac-dual-powerhouses') {
+      return <BlogIntexInmacDualPowerhousesPage />;
+    }
+    if (currentPath === '#blogs/intex-inmac-sourcing-meets-manufacturing') {
+      return <BlogIntexInmacSourcingManufacturingPage />;
+    }
+    if (currentPath === '#blogs/linkdin-newletter' || currentPath === '#blogs/linkedin-newsletter') {
+      return <BlogLinkdinNewsletterPage />;
+    }
+    if (currentPath === '#blogs/openingDay' || currentPath === '#blogs/opening-day') {
+      return <BlogOpeningDayPage />;
     }
     if (currentPath === '#blogs/south-asia-exports') {
       return <BlogSouthAsiaExportsPage />;
     }
     if (currentPath === '#blogs/sustainable-cotton') {
       return <BlogSustainableCottonPage />;
+    }
+    if (currentPath === '#blogs/Textile-Genesis' || currentPath === '#blogs/textile-genesis') {
+      return <BlogTextileGenesisPage />;
+    }
+    if (currentPath === '#blogs/top-10-garment-manufacturers-sri-lanka') {
+      return <BlogTop10GarmentManufacturersSriLankaPage />;
     }
     if (currentPath === '#blogs/top-exporters') {
       return <BlogTopExportersPage />;
@@ -404,11 +444,26 @@ const App: React.FC = () => {
     '#b2b-networking',
     '#b2b-meetings',
     '#blogs',
+    '#blogs/beyond-the-5-billion-milestone',
     '#blogs/cotton-to-mmf',
     '#blogs/global-buyers-shift',
+    '#blogs/Global-Cotton-Demand-Surge',
+    '#blogs/global-cotton-demand-surge',
+    '#blogs/global-textile-supply-chain-meets-sri-lanka',
+    '#blogs/IBF',
+    '#blogs/ibf',
     '#blogs/intex-gateway',
+    '#blogs/intex-inmac-dual-powerhouses',
+    '#blogs/intex-inmac-sourcing-meets-manufacturing',
+    '#blogs/linkdin-newletter',
+    '#blogs/linkedin-newsletter',
+    '#blogs/openingDay',
+    '#blogs/opening-day',
     '#blogs/south-asia-exports',
     '#blogs/sustainable-cotton',
+    '#blogs/Textile-Genesis',
+    '#blogs/textile-genesis',
+    '#blogs/top-10-garment-manufacturers-sri-lanka',
     '#blogs/top-exporters',
     '#blogs/top-foreign-buyers',
     '#blogs/zara-hm-sourcing'

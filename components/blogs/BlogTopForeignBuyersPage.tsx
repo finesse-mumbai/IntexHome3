@@ -13,7 +13,6 @@ export default function BlogTopForeignBuyersPage() {
       gsap.registerPlugin(ScrollTrigger);
 
       gsap.from(".blog-hero-content", { y: 100, opacity: 0, duration: 1.2, ease: "power4.out" });
-      gsap.from(".blog-hero-image", { scale: 1.1, opacity: 0, duration: 1.5, ease: "power2.out", delay: 0.3 });
 
       const reveals = gsap.utils.toArray(".gsap-reveal");
       // @ts-ignore
@@ -27,7 +26,7 @@ export default function BlogTopForeignBuyersPage() {
   };
 
   useEffect(() => {
-    setTimeout(initGSAP, 100);
+    window.scrollTo(0, 0);
   }, []);
 
   const buyers = [
@@ -44,18 +43,20 @@ export default function BlogTopForeignBuyersPage() {
   ];
 
   return (
-    <main ref={containerRef} className="min-h-screen bg-white pt-32 pb-20 overflow-x-hidden">
-      {/* Hero Section */}
-      <div className="max-w-4xl mx-auto px-4">
+    <main ref={containerRef} className="min-h-screen bg-archive-cream text-archive-charcoal pt-32 pb-24 overflow-x-hidden">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <a
           href="#blogs"
-          className="text-[#F27B35] font-semibold flex items-center gap-2 mb-8 hover:underline blog-hero-content"
+          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
         >
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+          <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
             <path fillRule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clipRule="evenodd" />
           </svg>
           Back to Blogs
         </a>
+        <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
+          {/* Hero Section */}
+          <div>
 
         <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           The Top 10 Foreign Companies Purchasing <span className="text-[#F27B35]">Bangladeshi Garments</span>
@@ -72,18 +73,18 @@ export default function BlogTopForeignBuyersPage() {
           <span>12 min read</span>
         </div>
 
-        <div className="w-full h-[450px] relative rounded-3xl overflow-hidden mb-12 blog-hero-image shadow-2xl">
+        <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden mb-12">
           <img
             src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200"
             alt="Bangladesh Garment Sourcing"
-            className="w-full h-full object-cover"
+            className="w-full h-auto block"
            loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
 
       {/* Content Section */}
-      <div className="max-w-3xl mx-auto px-4 prose prose-lg prose-slate">
+          <div className="intex-blog-body prose prose-lg prose-slate max-w-none">
         <h2 className="text-3xl font-bold text-slate-900 mt-12 mb-6 gsap-reveal">Bangladesh’s Garment Industry: A Global Sourcing Giant</h2>
         <p className="gsap-reveal">
           Bangladesh has firmly established itself as one of the world’s leading apparel manufacturing hubs, exporting ready-made garments (RMG) worth $45 billion in FY 2025. The country continues to attract thousands of global buyers due to its competitive pricing, large-scale production capabilities, skilled workforce, and improving compliance standards.
@@ -105,12 +106,9 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             H&M stands as the single largest buyer, sourcing garments worth approximately $2.59 billion annually from Bangladesh. The company collaborates with over 200 factories, ensuring a massive supply chain that supports its global retail network. With more than 1,000 stores across 44 countries and online availability in over 60 markets, H&M distributes Bangladeshi-made garments worldwide. Daily shipments exceed 2,000 consignments, reflecting unmatched sourcing scale.
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-10 gsap-reveal">
-            <div className="rounded-2xl overflow-hidden h-64">
-              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=800" alt="H&M Retail" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
-            </div>
-            <div className="rounded-2xl overflow-hidden h-64">
-              <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e12?q=80&w=800" alt="H&M Apparel" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto my-10">
+            <div className="rounded-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1000" alt="H&M Retail" className="w-full h-auto block" loading="lazy" decoding="async" />
             </div>
           </div>
         </section>
@@ -121,8 +119,8 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             Inditex, the Spanish retail giant behind brands like Zara, Bershka, and Massimo Dutti, ranks as the second-largest buyer with sourcing valued at $2.18 billion. The company works with more than 250 factories in Bangladesh, producing a wide range of garments from basics to high-fashion outerwear. These products are distributed across 13 countries, with Spain being the primary destination.
           </p>
-          <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1000" alt="Zara Fashion" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden my-10">
+            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1000" alt="Zara Fashion" className="w-full h-auto block"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -132,8 +130,8 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             Primark secures the third position, sourcing approximately $1.12 billion worth of garments. Known for its affordable fashion model, Primark depends heavily on Bangladesh’s ability to produce large volumes at low costs. With 451 retail stores globally, the brand continues to leverage Bangladesh as a key sourcing destination for maintaining its competitive pricing strategy.
           </p>
-          <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?q=80&w=1000" alt="Primark Budget Fashion" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden my-10">
+            <img src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?q=80&w=1000" alt="Primark Budget Fashion" className="w-full h-auto block"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -151,8 +149,8 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             Marks & Spencer (M&S) sources approximately $780 million worth of garments, equivalent to around 210 million pieces annually. The majority of these products are sold in the United Kingdom, highlighting a strong trade connection. With an average price of $3.74 per piece and sourcing from over 50 factories, M&S continues to expand its presence in Bangladesh.
           </p>
-          <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1000" alt="M&S Quality Apparel" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden my-10">
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1000" alt="M&S Quality Apparel" className="w-full h-auto block"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -162,8 +160,8 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             C&A, the Dutch multinational retailer, has significantly increased its sourcing share from Bangladesh, now exceeding 50% of its total garment supply. The company purchases around $720 million worth of garments, totaling nearly 200 million pieces annually.
           </p>
-          <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1540959733332-e94e270b2d42?q=80&w=1000" alt="C&A Sourcing" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden my-10">
+            <img src="https://images.unsplash.com/photo-1540959733332-e94e270b2d42?q=80&w=1000" alt="C&A Sourcing" className="w-full h-auto block"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -181,8 +179,8 @@ export default function BlogTopForeignBuyersPage() {
           <p className="gsap-reveal">
             LPP, a Polish fashion retailer, sources garments worth approximately $654.4 million from Bangladesh through a network of around 250 factories. Its brands, including Reserved, Cropp, and Sinsay, are present in 40 countries.
           </p>
-          <div className="rounded-3xl overflow-hidden h-80 my-10 gsap-reveal">
-            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000" alt="LPP Reserved" className="w-full h-full object-cover"  loading="lazy" decoding="async"/>
+          <div className="w-full max-w-4xl mx-auto rounded-3xl overflow-hidden my-10">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000" alt="LPP Reserved" className="w-full h-auto block"  loading="lazy" decoding="async"/>
           </div>
         </section>
 
@@ -241,6 +239,8 @@ export default function BlogTopForeignBuyersPage() {
             Booth Booking Enquiry
           </a>
         </div>
+      </div>
+        </article>
       </div>
     </main>
   );

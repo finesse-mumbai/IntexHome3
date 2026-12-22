@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 
 interface Blog {
   id: number;
@@ -12,9 +13,10 @@ interface Blog {
 interface BlogCardProps {
   blog: Blog;
   index: number;
+  categoryLabel?: string;
 }
 
-const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
+const BlogCard: React.FC<BlogCardProps> = ({ blog, index, categoryLabel }) => {
   const cardRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -26,7 +28,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
           observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
 
     if (cardRef.current) {
@@ -43,49 +45,46 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
   return (
     <article
       ref={cardRef}
-      className={`relative group p-2 bg-white rounded-2xl overflow-hidden transition-all duration-300 border border-slate-100 flex flex-col md:flex-row reveal ${isVisible ? 'active' : ''}`}
-      style={{ transitionDelay: `${index * 100}ms` }}
+      className={`relative group p-3 bg-white rounded-3xl overflow-hidden transition-all duration-500 border border-archive-charcoal/10 hover:bg-archive-charcoal flex flex-col md:flex-row reveal ${
+        isVisible ? "active" : ""
+      }`}
+      style={{ transitionDelay: `${(index % 4) * 70}ms` }}
     >
-      {/* Background Number */}
-      <div className="absolute top-[-10px] left-[-5px] text-8xl md:text-9xl font-black text-[#F27B35]/10 select-none pointer-events-none z-0 transform -rotate-12 -skew-x-12 pl-3">
-        {String(index + 1).padStart(2, '0')}
-      </div>
-
       {/* Left Side: Content */}
-      <div className="relative flex-1 p-6 md:p-10 flex flex-col justify-center z-10">
-        <h2 className="text-xl md:text-2xl font-semibold text-slate-800 mb-4 leading-tight group-hover:text-[#F27B35] transition-colors">
+      <div className="relative flex-1 p-5 md:p-9 flex flex-col justify-center z-10">
+        {categoryLabel && (
+          <div className="mb-3">
+            <span className="inline-block px-3 py-1 rounded-full bg-archive-clay/10 group-hover:bg-archive-clay/20 text-archive-clay text-[11px] font-black uppercase tracking-[0.18em]">
+              Intex {categoryLabel}
+            </span>
+          </div>
+        )}
+        <h2 className="text-xl md:text-2xl font-black text-archive-charcoal group-hover:text-white mb-4 leading-snug tracking-tight transition-colors duration-300">
           {blog.heading}
         </h2>
-        <p className="text-slate-600 mb-6 line-clamp-2 text-[14px] md:text-base">
+        <p className="text-archive-charcoal/70 group-hover:text-white/75 mb-6 line-clamp-2 text-[14px] md:text-base leading-relaxed transition-colors duration-300">
           {blog.excerpt}
         </p>
         <div>
           <Link
             to={blog.link}
-            className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#F27B35] text-white font-semibold rounded-full hover:bg-[#d96d2b] transition-all transform hover:scale-105 active:scale-95 shadow-md"
+            className="inline-flex items-center gap-2.5 px-6 py-3 bg-archive-charcoal group-hover:bg-archive-clay text-white text-xs font-black uppercase tracking-[0.2em] rounded-xl transition-all"
           >
-            Read Full
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-4 w-4"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-            </svg>
+            <span>Read Full</span>
+            <ArrowRight size={14} />
           </Link>
         </div>
       </div>
 
       {/* Right Side: Image */}
-      <div className="w-full md:w-[400px] h-[250px] md:h-auto relative overflow-hidden rounded-2xl">
+      <div className="w-full md:w-[380px] relative overflow-hidden rounded-2xl shrink-0 bg-archive-cream/40 flex items-center justify-center">
         <img
           src={blog.image}
           alt={blog.heading}
-          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 rounded-2xl"
-         loading="lazy" decoding="async"/>
-        <div className="absolute inset-0 bg-gradient-to-l from-transparent to-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          className="w-full h-auto block"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
     </article>
   );
@@ -93,13 +92,19 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
 
 interface BlogListProps {
   blogs: Blog[];
+  activeCategory?: string;
 }
 
-export default function BlogList({ blogs }: BlogListProps) {
+export default function BlogList({ blogs, activeCategory }: BlogListProps) {
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       {blogs.map((blog, index) => (
-        <BlogCard key={blog.id} blog={blog} index={index} />
+        <BlogCard
+          key={`${activeCategory || "all"}-${blog.id}`}
+          blog={blog}
+          index={index}
+          categoryLabel={activeCategory}
+        />
       ))}
     </div>
   );

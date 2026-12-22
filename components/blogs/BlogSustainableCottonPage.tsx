@@ -14,7 +14,6 @@ export default function BlogSustainableCottonPage() {
       gsap.registerPlugin(ScrollTrigger);
 
       gsap.from(".blog-hero-content", { y: 100, opacity: 0, duration: 1.2, ease: "power4.out" });
-      gsap.from(".blog-hero-image", { scale: 1.1, opacity: 0, duration: 1.5, ease: "power2.out", delay: 0.3 });
 
       const reveals = gsap.utils.toArray(".gsap-reveal");
       // @ts-ignore
@@ -28,19 +27,24 @@ export default function BlogSustainableCottonPage() {
   };
 
   useEffect(() => {
-    setTimeout(initGSAP, 100);
+    window.scrollTo(0, 0);
   }, []);
 
   return (
-    <main ref={containerRef} className="min-h-screen bg-white pt-32 pb-20 overflow-x-hidden">
-      {/* Hero Section */}
-      <div className="max-w-4xl mx-auto px-4 mb-12">
-        <a href="#blogs" className="text-[#F27B35] font-semibold flex items-center gap-2 mb-8 hover:underline blog-hero-content">
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+    <main ref={containerRef} className="min-h-screen bg-archive-cream text-archive-charcoal pt-32 pb-24 overflow-x-hidden">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        <a
+          href="#blogs"
+          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
             <path fillRule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clipRule="evenodd" />
           </svg>
           Back to Blogs
         </a>
+        <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
+          {/* Hero Section */}
+          <div className="mb-12">
 
         <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           Global Cotton Demand Evolution: <span className="text-[#F27B35]">Why Certified Sustainable Cotton is Reshaping Sourcing Strategies</span>
@@ -53,17 +57,17 @@ export default function BlogSustainableCottonPage() {
           <span>10 min read</span>
         </div>
 
-        <div className="w-full h-[400px] md:h-[500px] relative rounded-3xl overflow-hidden mb-12 blog-hero-image">
+        <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden mb-12">
           <img
             src="/assets/img/Blogs/blog01.png"
             alt="Sustainable Cotton Sourcing"
-            className="w-full h-full object-cover"
+            className="w-full h-auto block"
            loading="lazy" decoding="async"/>
         </div>
       </div>
 
       {/* Content Section */}
-      <div className="max-w-3xl mx-auto px-4 prose prose-lg prose-slate">
+          <div className="intex-blog-body prose prose-lg prose-slate max-w-none">
         <p className="text-xl text-slate-700 leading-relaxed font-medium mb-8 gsap-reveal">
           The global textile and apparel industry is undergoing a nuanced transformation where man-made fibers (MMF) continue to expand their share; however, parallelly, a strong and strategic demand for certified, organic, and sustainable cotton is accelerating across premium and responsible fashion segments.
         </p>
@@ -151,6 +155,8 @@ export default function BlogSustainableCottonPage() {
             Register as a Visitor
           </Link>
         </div>
+      </div>
+        </article>
       </div>
     </main>
   );

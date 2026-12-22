@@ -13,7 +13,6 @@ export default function BlogCottonToMmfPage() {
       gsap.registerPlugin(ScrollTrigger);
 
       gsap.from(".blog-hero-content", { y: 100, opacity: 0, duration: 1.2, ease: "power4.out" });
-      gsap.from(".blog-hero-image", { scale: 1.1, opacity: 0, duration: 1.5, ease: "power2.out", delay: 0.3 });
 
       const reveals = gsap.utils.toArray(".gsap-reveal");
       // @ts-ignore
@@ -27,19 +26,23 @@ export default function BlogCottonToMmfPage() {
   };
 
   useEffect(() => {
-    // Slight delay to ensure GSAP is loaded if from CDN
-    setTimeout(initGSAP, 100);
+    window.scrollTo(0, 0);
   }, []);
 
   return (
-    <main ref={containerRef} className="min-h-screen bg-white pt-32 pb-20 overflow-x-hidden">
-      <div className="max-w-4xl mx-auto px-4 mb-12">
-        <a href="#blogs" className="text-[#F27B35] font-semibold flex items-center gap-2 mb-8 hover:underline blog-hero-content">
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+    <main ref={containerRef} className="min-h-screen bg-archive-cream text-archive-charcoal pt-32 pb-24 overflow-x-hidden">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        <a
+          href="#blogs"
+          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
             <path fillRule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clipRule="evenodd" />
           </svg>
           Back to Blogs
         </a>
+        <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
+          <div className="mb-12">
 
         <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-8 blog-hero-content">
           From Cotton to MMF: How Bangladesh’s Garment Exports Are Entering a <span className="text-[#F27B35]">New Growth Era</span>
@@ -52,18 +55,18 @@ export default function BlogCottonToMmfPage() {
           <span>11 min read</span>
         </div>
 
-        <div className="w-full h-[500px] relative rounded-3xl overflow-hidden mb-12 blog-hero-image">
+        <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden mb-12">
           <img
             src="/assets/img/Blogs/blog13.png"
             alt="Bangladesh Garment Industry Shift"
-            className="w-full h-full object-cover"
+            className="w-full h-auto block"
            loading="lazy" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </div>
       </div>
 
-      <div className="max-w-3xl mx-auto px-4">
-        <div className="prose prose-lg prose-slate max-w-none">
+          <div>
+            <div className="intex-blog-body prose prose-lg prose-slate max-w-none">
           <p className="text-xl text-slate-700 leading-relaxed font-medium mb-8 gsap-reveal">
             The Bangladesh garment industry in 2026 is entering a transformative phase marked by a decisive shift toward man-made fibre (MMF)-based garment production, signaling a structural evolution that is reshaping the country’s global export identity.
           </p>
@@ -81,11 +84,11 @@ export default function BlogCottonToMmfPage() {
             The growth in MMF-based garment exports, which have reached approximately $3.68 billion, underscores a critical shift toward higher-margin product categories such as activewear, athleisure, outerwear, and technical garments. These segments offer superior durability, flexibility, and performance features that align with evolving consumer expectations across key markets including the EU and the US.
           </p>
 
-          <div className="w-full h-[400px] relative rounded-3xl overflow-hidden my-12 gsap-reveal">
+          <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden my-12">
             <img
               src="/assets/img/Blogs/blog14.png"
               alt="High-Performance Apparel Production"
-              className="w-full h-full object-cover"
+              className="w-full h-auto block"
              loading="lazy" decoding="async"/>
           </div>
 
@@ -98,11 +101,11 @@ export default function BlogCottonToMmfPage() {
             The rapid expansion of MMF-based garment production has been accompanied by a rise in the import of man-made fibres, synthetic yarns, and fabrics, highlighting structural gaps within the domestic supply chain. Bangladesh currently relies heavily on imported MMF inputs, primarily from China and India.
           </p>
 
-          <div className="w-full h-[400px] relative rounded-3xl overflow-hidden my-12 gsap-reveal">
+          <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden my-12">
             <img
               src="/assets/img/Blogs/blog15.png"
               alt="Industrial Textile Supply Chain"
-              className="w-full h-full object-cover"
+              className="w-full h-auto block"
              loading="lazy" decoding="async"/>
           </div>
 
@@ -115,11 +118,11 @@ export default function BlogCottonToMmfPage() {
             The global shift toward MMF is driven by performance, sustainability, and market dynamics. MMF garments provide moisture management, wrinkle resistance, and durability, making them ideal for sportswear and technical textiles. Volatility in cotton pricing has further accelerated this transition.
           </p>
 
-          <div className="w-full h-[400px] relative rounded-3xl overflow-hidden my-12 gsap-reveal">
+          <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden my-12">
             <img
               src="/assets/img/Blogs/blog16.png"
               alt="Innovation in Synthetic Fibres"
-              className="w-full h-full object-cover"
+              className="w-full h-auto block"
              loading="lazy" decoding="async"/>
           </div>
 
@@ -132,11 +135,11 @@ export default function BlogCottonToMmfPage() {
             The evolution of MMF-based manufacturing is closely linked with advancements in machinery. Adoption of automated sewing systems, advanced dyeing machines, and precision cutting technologies is transforming production lines into highly optimized operations. The integration of AI and IoT technologies enables real-time monitoring and data-driven decision-making.
           </p>
 
-          <div className="w-full h-[400px] relative rounded-3xl overflow-hidden my-12 gsap-reveal">
+          <div className="w-full max-w-4xl mx-auto relative rounded-3xl overflow-hidden my-12">
             <img
               src="/assets/img/Blogs/blog18.png"
               alt="Advanced Garment Manufacturing Technology"
-              className="w-full h-full object-cover"
+              className="w-full h-auto block"
              loading="lazy" decoding="async"/>
           </div>
 
@@ -161,6 +164,8 @@ export default function BlogCottonToMmfPage() {
             </a>
           </div>
         </div>
+      </div>
+        </article>
       </div>
     </main>
   );
