@@ -1,4 +1,4 @@
-import React, { type ReactNode } from 'react';
+import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { APPLICATION_FORM_PDF } from '../constants/applicationForm';
 import { OFFICIAL_LINKS } from '../constants/socialFeedData';
@@ -14,6 +14,31 @@ const XIcon = ({ size = 20 }: { size?: number }) => (
 const Footer: React.FC = () => {
   const navigate = useNavigate();
   const brandName = 'INTEX SERIES OF EXHIBITION';
+  const bannerRef = useRef<HTMLElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
+
+  useEffect(() => {
+    const el = bannerRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setShouldLoadVideo(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (entry.isIntersecting) {
+          setShouldLoadVideo(true);
+          videoRef.current?.play().catch(() => {});
+        } else {
+          videoRef.current?.pause();
+        }
+      },
+      { rootMargin: '300px 0px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const handleLinkClick = (link: string) => {
     if (link === 'Booth Application Form' || link === 'Application Form') {
@@ -38,16 +63,23 @@ const Footer: React.FC = () => {
 
   return (
     <>
-      <section className="relative flex h-[15vh] w-full items-center justify-center overflow-hidden bg-archive-clay md:h-[20vh]">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="absolute inset-0 h-full w-full object-cover contrast-125"
-        >
-          <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
-        </video>
+      <section
+        ref={bannerRef}
+        className="relative flex h-[15vh] w-full items-center justify-center overflow-hidden bg-archive-clay md:h-[20vh]"
+      >
+        {shouldLoadVideo && (
+          <video
+            ref={videoRef}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="none"
+            className="absolute inset-0 h-full w-full object-cover contrast-125"
+          >
+            <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
+          </video>
+        )}
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black mix-blend-multiply px-4">
           <motion.h1
             initial={{ letterSpacing: '0.8em', opacity: 0 }}

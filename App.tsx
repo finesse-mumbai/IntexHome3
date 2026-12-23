@@ -1,78 +1,77 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Stats from './components/Stats';
 import Schedule from './components/Schedule';
 import ExhibitorProfile from './components/ExhibitorProfile';
-import BuyerProfile from './components/BuyerProfile';
 import Testimonials from './components/Testimonials';
 import WhatPeopleAreSaying from './components/WhatPeopleAreSaying';
 import Resources from './components/Resources';
 import Partners from './components/Partners';
 import SocialFeed from './components/SocialFeed';
-import BuyerCategories from './components/BuyerCategories';
-import WhyIntexSection from './components/WhyIntexSection';
 import VideoShowcase from './components/VideoShowcase';
 import VideoTestimonials from './components/VideoTestimonials';
 import HomeBlogs from './components/HomeBlogs';
-import Home2Page from './components/Home2Page';
 import Footer from './components/Footer';
-import FaqPage from './components/FaqPage';
-import ShowProfilePage from './components/ShowProfilePage';
-import OrganiserPage from './components/OrganiserPage';
-import WhyIntexPage from './components/WhyIntexPage';
-import PromotionActivitiesPage from './components/PromotionActivitiesPage';
-import ExhibitorProfilePage from './components/ExhibitorProfilePage';
-import FeaturedExhibitorsPage from './components/FeaturedExhibitorsPage';
-import ExhibitorsTestimonialPage from './components/ExhibitorsTestimonialPage';
-import HotelsTravelPage from './components/HotelsTravelPage';
-import BuyerProfilePage from './components/BuyerProfilePage';
-import BuyersTestimonialPage from './components/BuyersTestimonialPage';
-import ExhibitorListPage from './components/ExhibitorListPage';
-import NewsletterPage from './components/NewsletterPage';
-import PressReleasePage from './components/PressReleasePage';
-import MediaCoveragePage from './components/MediaCoveragePage';
-import MediaPartnerPage from './components/MediaPartnerPage';
-import MediaRegistrationPage from './components/MediaRegistrationPage';
-import EnquiryFormPage from './components/EnquiryFormPage';
-import IndustryPartnersPage from './components/IndustryPartnersPage';
-import InfoKitPage from './components/InfoKitPage';
-import ShowBrochurePage from './components/ShowBrochurePage';
-import FactsheetPage from './components/FactsheetPage';
-import BrandingOpportunitiesPage from './components/BrandingOpportunitiesPage';
-import MediaCoverageReportPage from './components/MediaCoverageReportPage';
-import PostShowReportPage from './components/PostShowReportPage';
-import PostShowVideoPage from './components/PostShowVideoPage';
-import PhotoGalleryPage from './components/PhotoGalleryPage';
-import IntexTimesPage from './components/IntexTimesPage';
-import TestimonialPlaybackPage from './components/TestimonialPlaybackPage';
-import IBFDetailsPage from './components/IBFDetailsPage';
-import IBFSeminarSeriesPage from './components/IBFSeminarSeriesPage';
-import BlogsPage from './components/BlogsPage';
-import BlogBeyond5BillionPage from './components/blogs/BlogBeyond5BillionPage';
-import BlogCottonToMmfPage from './components/blogs/BlogCottonToMmfPage';
-import BlogGlobalBuyersShiftPage from './components/blogs/BlogGlobalBuyersShiftPage';
-import BlogGlobalCottonDemandSurgePage from './components/blogs/BlogGlobalCottonDemandSurgePage';
-import BlogGlobalSupplyChainSriLankaPage from './components/blogs/BlogGlobalSupplyChainSriLankaPage';
-import BlogIBFPage from './components/blogs/BlogIBFPage';
-import BlogIntexGatewayPage from './components/blogs/BlogIntexGatewayPage';
-import BlogIntexInmacDualPowerhousesPage from './components/blogs/BlogIntexInmacDualPowerhousesPage';
-import BlogIntexInmacSourcingManufacturingPage from './components/blogs/BlogIntexInmacSourcingManufacturingPage';
-import BlogLinkdinNewsletterPage from './components/blogs/BlogLinkdinNewsletterPage';
-import BlogOpeningDayPage from './components/blogs/BlogOpeningDayPage';
-import BlogSouthAsiaExportsPage from './components/blogs/BlogSouthAsiaExportsPage';
-import BlogSustainableCottonPage from './components/blogs/BlogSustainableCottonPage';
-import BlogTextileGenesisPage from './components/blogs/BlogTextileGenesisPage';
-import BlogTop10GarmentManufacturersSriLankaPage from './components/blogs/BlogTop10GarmentManufacturersSriLankaPage';
-import BlogTopExportersPage from './components/blogs/BlogTopExportersPage';
-import BlogTopForeignBuyersPage from './components/blogs/BlogTopForeignBuyersPage';
-import BlogZaraHmSourcingPage from './components/blogs/BlogZaraHmSourcingPage';
-import EventDetailsPage from './components/EventDetailsPage';
-import IntexAseanPage from './components/IntexAseanPage';
-import VipOpeningCeremonyPage from './components/VipOpeningCeremonyPage';
-import B2BNetworkingPage from './components/B2BNetworkingPage';
-import BuyerRegistrationPage from './components/BuyerRegistrationPage';
 import { APPLICATION_FORM_PDF } from './constants/applicationForm';
+
+// Code-split inner pages so initial Home load stays fast and lightweight
+const Home2Page = lazy(() => import('./components/Home2Page'));
+const FaqPage = lazy(() => import('./components/FaqPage'));
+const ShowProfilePage = lazy(() => import('./components/ShowProfilePage'));
+const OrganiserPage = lazy(() => import('./components/OrganiserPage'));
+const WhyIntexPage = lazy(() => import('./components/WhyIntexPage'));
+const PromotionActivitiesPage = lazy(() => import('./components/PromotionActivitiesPage'));
+const ExhibitorProfilePage = lazy(() => import('./components/ExhibitorProfilePage'));
+const FeaturedExhibitorsPage = lazy(() => import('./components/FeaturedExhibitorsPage'));
+const ExhibitorsTestimonialPage = lazy(() => import('./components/ExhibitorsTestimonialPage'));
+const HotelsTravelPage = lazy(() => import('./components/HotelsTravelPage'));
+const BuyerProfilePage = lazy(() => import('./components/BuyerProfilePage'));
+const BuyersTestimonialPage = lazy(() => import('./components/BuyersTestimonialPage'));
+const ExhibitorListPage = lazy(() => import('./components/ExhibitorListPage'));
+const NewsletterPage = lazy(() => import('./components/NewsletterPage'));
+const PressReleasePage = lazy(() => import('./components/PressReleasePage'));
+const MediaCoveragePage = lazy(() => import('./components/MediaCoveragePage'));
+const MediaPartnerPage = lazy(() => import('./components/MediaPartnerPage'));
+const MediaRegistrationPage = lazy(() => import('./components/MediaRegistrationPage'));
+const EnquiryFormPage = lazy(() => import('./components/EnquiryFormPage'));
+const IndustryPartnersPage = lazy(() => import('./components/IndustryPartnersPage'));
+const InfoKitPage = lazy(() => import('./components/InfoKitPage'));
+const ShowBrochurePage = lazy(() => import('./components/ShowBrochurePage'));
+const FactsheetPage = lazy(() => import('./components/FactsheetPage'));
+const BrandingOpportunitiesPage = lazy(() => import('./components/BrandingOpportunitiesPage'));
+const MediaCoverageReportPage = lazy(() => import('./components/MediaCoverageReportPage'));
+const PostShowReportPage = lazy(() => import('./components/PostShowReportPage'));
+const PostShowVideoPage = lazy(() => import('./components/PostShowVideoPage'));
+const PhotoGalleryPage = lazy(() => import('./components/PhotoGalleryPage'));
+const IntexTimesPage = lazy(() => import('./components/IntexTimesPage'));
+const TestimonialPlaybackPage = lazy(() => import('./components/TestimonialPlaybackPage'));
+const IBFDetailsPage = lazy(() => import('./components/IBFDetailsPage'));
+const IBFSeminarSeriesPage = lazy(() => import('./components/IBFSeminarSeriesPage'));
+const BlogsPage = lazy(() => import('./components/BlogsPage'));
+const BlogBeyond5BillionPage = lazy(() => import('./components/blogs/BlogBeyond5BillionPage'));
+const BlogCottonToMmfPage = lazy(() => import('./components/blogs/BlogCottonToMmfPage'));
+const BlogGlobalBuyersShiftPage = lazy(() => import('./components/blogs/BlogGlobalBuyersShiftPage'));
+const BlogGlobalCottonDemandSurgePage = lazy(() => import('./components/blogs/BlogGlobalCottonDemandSurgePage'));
+const BlogGlobalSupplyChainSriLankaPage = lazy(() => import('./components/blogs/BlogGlobalSupplyChainSriLankaPage'));
+const BlogIBFPage = lazy(() => import('./components/blogs/BlogIBFPage'));
+const BlogIntexGatewayPage = lazy(() => import('./components/blogs/BlogIntexGatewayPage'));
+const BlogIntexInmacDualPowerhousesPage = lazy(() => import('./components/blogs/BlogIntexInmacDualPowerhousesPage'));
+const BlogIntexInmacSourcingManufacturingPage = lazy(() => import('./components/blogs/BlogIntexInmacSourcingManufacturingPage'));
+const BlogLinkdinNewsletterPage = lazy(() => import('./components/blogs/BlogLinkdinNewsletterPage'));
+const BlogOpeningDayPage = lazy(() => import('./components/blogs/BlogOpeningDayPage'));
+const BlogSouthAsiaExportsPage = lazy(() => import('./components/blogs/BlogSouthAsiaExportsPage'));
+const BlogSustainableCottonPage = lazy(() => import('./components/blogs/BlogSustainableCottonPage'));
+const BlogTextileGenesisPage = lazy(() => import('./components/blogs/BlogTextileGenesisPage'));
+const BlogTop10GarmentManufacturersSriLankaPage = lazy(() => import('./components/blogs/BlogTop10GarmentManufacturersSriLankaPage'));
+const BlogTopExportersPage = lazy(() => import('./components/blogs/BlogTopExportersPage'));
+const BlogTopForeignBuyersPage = lazy(() => import('./components/blogs/BlogTopForeignBuyersPage'));
+const BlogZaraHmSourcingPage = lazy(() => import('./components/blogs/BlogZaraHmSourcingPage'));
+const EventDetailsPage = lazy(() => import('./components/EventDetailsPage'));
+const IntexAseanPage = lazy(() => import('./components/IntexAseanPage'));
+const VipOpeningCeremonyPage = lazy(() => import('./components/VipOpeningCeremonyPage'));
+const B2BNetworkingPage = lazy(() => import('./components/B2BNetworkingPage'));
+const BuyerRegistrationPage = lazy(() => import('./components/BuyerRegistrationPage'));
 
 /** Old online-form URLs now send visitors to the PDF form. */
 const ApplicationFormRedirect: React.FC = () => {
@@ -359,10 +358,10 @@ const App: React.FC = () => {
             <div className="lg:col-span-7 relative flex justify-end">
               <div className="relative w-full max-w-[600px] flex justify-end">
                 <div className="w-[80%] aspect-[3/4] border border-orange-100 overflow-hidden bg-archive-charcoal/5 p-2">
-                  <img src="/assets/intex collage.jpg.jpeg" className="w-full h-full object-cover mix-blend-multiply" />
+                  <img src="/assets/intex collage.jpg.jpeg" alt="Intex Exhibition Highlights" loading="lazy" decoding="async" className="w-full h-full object-cover mix-blend-multiply" />
                 </div>
                 <div className="absolute top-1/4 -left-12 w-[60%] aspect-square border border-orange-300 bg-archive-cream overflow-hidden z-10 p-2">
-                  <img src="/assets/squareImage.jpg.jpeg" className="w-full h-full object-cover mix-blend-multiply" />
+                  <img src="/assets/squareImage.jpg.jpeg" alt="Intex Textile Showcase" loading="lazy" decoding="async" className="w-full h-full object-cover mix-blend-multiply" />
                 </div>
               </div>
             </div>
@@ -495,17 +494,25 @@ const App: React.FC = () => {
       <Navbar />
 
       <main className={`flex flex-col relative z-10 ${isInsidePage ? 'mt-28' : ''}`}>
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={currentPath}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            {renderContent()}
-          </motion.div>
-        </AnimatePresence>
+        <Suspense
+          fallback={
+            <div className="min-h-[60vh] flex items-center justify-center bg-archive-cream">
+              <div className="w-10 h-10 rounded-full border-4 border-archive-clay/30 border-t-archive-clay animate-spin" />
+            </div>
+          }
+        >
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={currentPath}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.35 }}
+            >
+              {renderContent()}
+            </motion.div>
+          </AnimatePresence>
+        </Suspense>
       </main>
 
       <Footer />

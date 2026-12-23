@@ -290,24 +290,15 @@ const SocialFeed: React.FC = () => {
         }
       `}</style>
 
-      {/* SKEWED PREMIUM BACKGROUND */}
-      <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
-        <motion.div
-          initial={{ rotate: 0, scale: 1 }}
-          whileInView={{ rotate: 0, scale: 1 }}
-          transition={{ duration: 1.5, ease: "easeOut" }}
-          className="absolute inset-0 bg-archive-cream shadow-[0_0_100px_rgba(0,0,0,0.03)] origin-center overflow-hidden"
-        >
-          <div
-            className="absolute inset-0 grid"
-            style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(125px, 1fr))', gridAutoRows: '125px' }}
-          >
-            {Array.from({ length: 300 }).map((_, i) => (
-              <div key={i} className="w-full h-full border border-black/[0.03] relative bg-white overflow-hidden" />
-            ))}
-          </div>
-        </motion.div>
-      </div>
+      {/* LIGHTWEIGHT CSS GRID BACKGROUND (0 extra DOM nodes) */}
+      <div
+        className="absolute inset-0 pointer-events-none z-0 bg-white"
+        style={{
+          backgroundImage:
+            'linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px)',
+          backgroundSize: '125px 125px',
+        }}
+      />
 
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-16">
         {/* Section Header */}
@@ -320,9 +311,9 @@ const SocialFeed: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
           {/* LINKEDIN FEED */}
-          <div className="lg:col-span-4 bg-white/70 backdrop-blur-2xl border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
+          <div className="lg:col-span-4 bg-white/95 border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
             {/* Header */}
-            <div className="p-5 border-b border-black/5 bg-white/40 backdrop-blur-md sticky top-0 z-20 flex items-center justify-between">
+            <div className="p-5 border-b border-black/5 bg-white sticky top-0 z-20 flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <Linkedin size={20} className="text-[#0A66C2]" fill="currentColor" strokeWidth={0} />
                 <span className="text-[14px] font-black tracking-widest uppercase text-archive-charcoal leading-none mt-1">LinkedIn Activity</span>
@@ -413,9 +404,9 @@ const SocialFeed: React.FC = () => {
           </div>
 
           {/* FACEBOOK TIMELINE */}
-          <div className="lg:col-span-4 bg-white/70 backdrop-blur-2xl border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
+          <div className="lg:col-span-4 bg-white/95 border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
             {/* Header */}
-            <div className="p-5 border-b border-black/5 bg-white/40 backdrop-blur-md sticky top-0 z-20 flex items-center justify-between">
+            <div className="p-5 border-b border-black/5 bg-white sticky top-0 z-20 flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <Facebook size={20} className="text-[#1877F2]" fill="currentColor" strokeWidth={0} />
                 <span className="text-[14px] font-black tracking-widest uppercase text-archive-charcoal leading-none mt-1">Facebook Timeline</span>
@@ -505,9 +496,9 @@ const SocialFeed: React.FC = () => {
           </div>
 
           {/* INSTAGRAM FEED */}
-          <div className="lg:col-span-4 bg-white/70 backdrop-blur-2xl border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
+          <div className="lg:col-span-4 bg-white/95 border-[4.2px] border-double border-black/10 rounded-[24px] shadow-xl flex flex-col overflow-hidden h-[550px] relative">
             {/* Header */}
-            <div className="p-5 border-b border-black/5 bg-white/40 backdrop-blur-md sticky top-0 z-20 flex items-center justify-between">
+            <div className="p-5 border-b border-black/5 bg-white sticky top-0 z-20 flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-5 h-5 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] rounded-md flex items-center justify-center text-white shrink-0">
                   <Instagram size={14} />

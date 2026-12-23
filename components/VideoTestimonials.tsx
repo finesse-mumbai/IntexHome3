@@ -299,10 +299,33 @@ interface VideoCardProps {
 }
 
 const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect }) => {
+  const cardRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isLoaded, setIsLoaded] = useState(false);
+  const [shouldLoad, setShouldLoad] = useState(false);
   // Default to 3.5s - 4.5s to bypass the standard Intex intro bumper animation and display the speaker
   const startTime = item.previewTime ?? (3.5 + (idx % 3) * 0.5);
+
+  useEffect(() => {
+    const el = cardRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setShouldLoad(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (entry.isIntersecting) {
+          setShouldLoad(true);
+        } else if (videoRef.current && !videoRef.current.paused) {
+          videoRef.current.pause();
+        }
+      },
+      { rootMargin: '200px 100px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const handleLoadedMetadata = () => {
     if (videoRef.current) {
@@ -331,6 +354,7 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect }) => {
 
   return (
     <motion.div
+      ref={cardRef}
       initial={{ opacity: 0, scale: 0.95 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
@@ -341,20 +365,22 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect }) => {
       className="w-[85vw] sm:w-[calc(50%-12px)] lg:w-[calc((100%-48px)/3)] h-[520px] sm:h-[560px] lg:h-[580px] shrink-0 snap-start relative rounded-2xl p-2.5 bg-[#ffffff0a] cursor-pointer group transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-black/60 flex flex-col"
     >
       <div className="relative w-full h-full rounded-xl overflow-hidden flex flex-col justify-end bg-black">
-        {/* 9:16 Background Video Preview */}
-        <video
-          ref={videoRef}
-          src={getSafeVideoUrl(item.videoUrl)}
-          preload="metadata"
-          playsInline
-          muted
-          loop
-          onLoadedMetadata={handleLoadedMetadata}
-          onSeeked={() => setIsLoaded(true)}
-          className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 pointer-events-none ${
-            isLoaded ? 'opacity-85 group-hover:opacity-100 group-hover:scale-105' : 'opacity-0'
-          }`}
-        />
+        {/* 9:16 Background Video Preview — lazy-mounted only when near viewport */}
+        {shouldLoad && (
+          <video
+            ref={videoRef}
+            src={getSafeVideoUrl(item.videoUrl)}
+            preload="metadata"
+            playsInline
+            muted
+            loop
+            onLoadedMetadata={handleLoadedMetadata}
+            onSeeked={() => setIsLoaded(true)}
+            className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 pointer-events-none ${
+              isLoaded ? 'opacity-85 group-hover:opacity-100 group-hover:scale-105' : 'opacity-0'
+            }`}
+          />
+        )}
 
         {/* Subtle loading placeholder while seeking frame */}
         {!isLoaded && (

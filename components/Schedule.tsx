@@ -77,20 +77,29 @@ const EventImageSlider: React.FC<{ images: string[]; title: string }> = ({ image
             transform: `translateX(calc(-${startIndex} * (100% + 12px)))`,
           }}
         >
-          {images.map((img, idx) => (
-            <div
-              key={idx}
-              className="flex-none w-full h-[240px] sm:h-[280px] lg:h-[310px] relative rounded-2xl overflow-hidden bg-archive-charcoal shadow-sm group/item"
-            >
-              <img
-                src={img}
-                alt={`${title} photo ${idx + 1}`}
-                loading={idx < 2 ? 'eager' : 'lazy'}
-                className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-500"
-               decoding="async"/>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover/item:opacity-100 transition-opacity" />
-            </div>
-          ))}
+          {images.map((img, idx) => {
+            const isNearActive =
+              Math.abs(idx - startIndex) <= 1 ||
+              (startIndex === 0 && idx === maxIndex) ||
+              (startIndex === maxIndex && idx === 0);
+            return (
+              <div
+                key={idx}
+                className="flex-none w-full h-[240px] sm:h-[280px] lg:h-[310px] relative rounded-2xl overflow-hidden bg-archive-charcoal shadow-sm group/item"
+              >
+                {isNearActive && (
+                  <img
+                    src={img}
+                    alt={`${title} photo ${idx + 1}`}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-500"
+                  />
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover/item:opacity-100 transition-opacity" />
+              </div>
+            );
+          })}
         </div>
       </div>
 
