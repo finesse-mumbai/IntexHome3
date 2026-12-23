@@ -1,2 +1,2 @@
-/** Official Exhibitor Space Application & Contract Form (PDF). Replaces the old online form. */
-export const APPLICATION_FORM_PDF = 'https://sl.intexsouthasia.com/assets/pdf/application-form.pdf';
+/** Official Exhibitor Space Application & Contract Form (PDF) — Intex 2027. */
+export const APPLICATION_FORM_PDF = '/assets/pdf/application-form-intex-2027.pdf';
