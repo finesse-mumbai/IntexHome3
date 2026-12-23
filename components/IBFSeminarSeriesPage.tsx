@@ -673,9 +673,6 @@ const IBFSeminarSeriesPage: React.FC = () => {
             <h1 className="text-4xl md:text-7xl font-semibold tracking-tighter leading-[0.9] text-white uppercase max-w-4xl">
               IBF Seminar Series
             </h1>
-            <p className="mt-6 max-w-3xl text-white/85 text-lg md:text-xl font-semibold">
-              23rd & 24th June 2027
-            </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
                 href="#home"
