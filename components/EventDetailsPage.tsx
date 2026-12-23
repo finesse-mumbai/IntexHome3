@@ -48,7 +48,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     id: 'ex-bg',
     title: 'Intex Bangladesh',
     subtitle: 'The Premier International Textile Sourcing Show of South Asia',
-    edition: '17th Edition',
+    edition: '',
     date: '22-23-24 June, 2027',
     location: 'Dhaka, Bangladesh',
     venue: 'International Convention City Bashundhara (ICCB)',
@@ -88,7 +88,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     id: 'ex-sl',
     title: 'Intex Sri Lanka',
     subtitle: 'The Strategic Textile & Sourcing Marketplace of South Asia',
-    edition: '17th Edition',
+    edition: '',
     date: '4-5-6 August 2027',
     location: 'Colombo, Sri Lanka',
     venue: 'Bandaranaike Memorial International Conference Hall (BMICH)',
@@ -129,7 +129,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     id: 'ex-in',
     title: 'Intex India',
     subtitle: 'The Gateway to India’s USD 150+ Billion Textile & Apparel Ecosystem',
-    edition: '17th Edition',
+    edition: '',
     date: 'Announcing Soon',
     location: 'India',
     venue: 'Announcing Soon',
@@ -320,10 +320,14 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
               {/* Left Column: Edition, Title & Subtitle */}
               <div className="lg:col-span-7 space-y-4">
                 <div className="flex items-center gap-3">
-                  <span className="px-3 py-1 bg-archive-clay/10 text-archive-clay text-xs font-bold tracking-wider uppercase rounded">
-                    {event.edition}
-                  </span>
-                  <span className="text-archive-charcoal/40 text-xs">•</span>
+                  {event.edition && (
+                    <>
+                      <span className="px-3 py-1 bg-archive-clay/10 text-archive-clay text-xs font-bold tracking-wider uppercase rounded">
+                        {event.edition}
+                      </span>
+                      <span className="text-archive-charcoal/40 text-xs">•</span>
+                    </>
+                  )}
                   <span className="text-xs font-bold tracking-wider uppercase text-archive-charcoal">
                     {event.region}
                   </span>

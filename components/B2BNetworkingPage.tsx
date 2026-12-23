@@ -1,10 +1,29 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, ChevronLeft, ChevronRight, X } from 'lucide-react';
-import { B2B_IMAGES } from '../constants/b2bImages';
+import { HIGH_COMMISSION_EVENT, FASHION_FIESTA_2025 } from '../constants/b2bImages';
+
+type B2BCategoryId = 'trade-forum-2026' | 'fashion-fiesta-2025';
+
+const B2B_CATEGORIES: { id: B2BCategoryId; title: string; images: string[] }[] = [
+  {
+    id: 'trade-forum-2026',
+    title: '2026 - India - Sri Lanka Textile Trade Forum',
+    images: HIGH_COMMISSION_EVENT,
+  },
+  {
+    id: 'fashion-fiesta-2025',
+    title: 'Intex Fashion Fiesta Networking Reception 2025',
+    images: FASHION_FIESTA_2025,
+  },
+];
 
 const B2BNetworkingPage: React.FC = () => {
+  const [activeCategoryId, setActiveCategoryId] = useState<B2BCategoryId>('trade-forum-2026');
   const [activePhotoIndex, setActivePhotoIndex] = useState<number | null>(null);
+
+  const activeCategory = B2B_CATEGORIES.find((c) => c.id === activeCategoryId) ?? B2B_CATEGORIES[0];
+  const visibleImages = activeCategory.images;
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -15,17 +34,17 @@ const B2BNetworkingPage: React.FC = () => {
       if (activePhotoIndex === null) return;
       if (e.key === 'Escape') setActivePhotoIndex(null);
       if (e.key === 'ArrowRight') {
-        setActivePhotoIndex((prev) => (prev !== null ? (prev + 1) % B2B_IMAGES.length : null));
+        setActivePhotoIndex((prev) => (prev !== null ? (prev + 1) % visibleImages.length : null));
       }
       if (e.key === 'ArrowLeft') {
         setActivePhotoIndex((prev) =>
-          prev !== null ? (prev - 1 + B2B_IMAGES.length) % B2B_IMAGES.length : null
+          prev !== null ? (prev - 1 + visibleImages.length) % visibleImages.length : null
         );
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [activePhotoIndex]);
+  }, [activePhotoIndex, visibleImages.length]);
 
   const navigateTo = (hash: string) => {
     window.location.hash = hash;
@@ -48,30 +67,62 @@ const B2BNetworkingPage: React.FC = () => {
         </div>
 
         {/* CLEAN TITLE */}
-        <div>
+        <div className="space-y-6">
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-archive-charcoal leading-none">
             B2B Meetings & <span className="text-archive-clay">Networking Session.</span>
           </h1>
+
+          {/* 2-CATEGORY FILTER DIVISION */}
+          <div className="flex flex-wrap gap-3 p-2 rounded-2xl bg-white/80 border border-archive-charcoal/10 shadow-sm w-fit max-w-full">
+            {B2B_CATEGORIES.map((category) => {
+              const isActive = category.id === activeCategoryId;
+              return (
+                <button
+                  key={category.id}
+                  type="button"
+                  onClick={() => {
+                    setActiveCategoryId(category.id);
+                    setActivePhotoIndex(null);
+                  }}
+                  className={`px-5 py-3 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all text-left ${
+                    isActive
+                      ? 'bg-archive-charcoal text-white shadow-sm'
+                      : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-archive-cream/50'
+                  }`}
+                >
+                  {category.title}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {/* PURE IMAGE BOXES (NO TEXT) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 pt-2">
-          {B2B_IMAGES.map((imgUrl, index) => (
+        {/* ACTIVE CATEGORY HEADING */}
+        <div className="flex items-center gap-4 border-b border-archive-charcoal/10 pb-4">
+          <span className="w-8 h-[3px] bg-archive-clay rounded-full shrink-0" />
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase tracking-tight text-archive-charcoal">
+            {activeCategory.title}
+          </h2>
+        </div>
+
+        {/* PURE IMAGE BOXES */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          {visibleImages.map((imgUrl, index) => (
             <motion.div
               key={imgUrl}
               initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: index * 0.04 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.35, delay: (index % 6) * 0.04 }}
               onClick={() => setActivePhotoIndex(index)}
               className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-archive-charcoal/10 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer bg-archive-charcoal/5"
             >
               <img
                 src={imgUrl}
-                alt={`B2B Meetings & Networking Session ${index + 1}`}
+                alt={`${activeCategory.title} ${index + 1}`}
                 loading="lazy"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-               decoding="async"/>
+                decoding="async"
+              />
             </motion.div>
           ))}
         </div>
@@ -103,7 +154,7 @@ const B2BNetworkingPage: React.FC = () => {
               onClick={(e) => {
                 e.stopPropagation();
                 setActivePhotoIndex(
-                  (activePhotoIndex - 1 + B2B_IMAGES.length) % B2B_IMAGES.length
+                  (activePhotoIndex - 1 + visibleImages.length) % visibleImages.length
                 );
               }}
               aria-label="Previous photo"
@@ -116,7 +167,7 @@ const B2BNetworkingPage: React.FC = () => {
             <button
               onClick={(e) => {
                 e.stopPropagation();
-                setActivePhotoIndex((activePhotoIndex + 1) % B2B_IMAGES.length);
+                setActivePhotoIndex((activePhotoIndex + 1) % visibleImages.length);
               }}
               aria-label="Next photo"
               className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-archive-clay text-white transition-colors z-30"
@@ -130,10 +181,12 @@ const B2BNetworkingPage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <img
-                src={B2B_IMAGES[activePhotoIndex]}
-                alt={`B2B Meetings & Networking Session photo ${activePhotoIndex + 1}`}
+                src={visibleImages[activePhotoIndex]}
+                alt={`${activeCategory.title} photo ${activePhotoIndex + 1}`}
                 className="max-h-[85vh] w-auto max-w-full object-contain rounded-xl shadow-2xl"
-               loading="lazy" decoding="async"/>
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </motion.div>
         )}
