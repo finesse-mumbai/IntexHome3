@@ -13,10 +13,9 @@ interface Blog {
 interface BlogCardProps {
   blog: Blog;
   index: number;
-  categoryLabel?: string;
 }
 
-const BlogCard: React.FC<BlogCardProps> = ({ blog, index, categoryLabel }) => {
+const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
   const cardRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -52,13 +51,6 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index, categoryLabel }) => {
     >
       {/* Left Side: Content */}
       <div className="relative flex-1 p-5 md:p-9 flex flex-col justify-center z-10">
-        {categoryLabel && (
-          <div className="mb-3">
-            <span className="inline-block px-3 py-1 rounded-full bg-archive-clay/10 group-hover:bg-archive-clay/20 text-archive-clay text-[11px] font-black uppercase tracking-[0.18em]">
-              Intex {categoryLabel}
-            </span>
-          </div>
-        )}
         <h2 className="text-xl md:text-2xl font-black text-archive-charcoal group-hover:text-white mb-4 leading-snug tracking-tight transition-colors duration-300">
           {blog.heading}
         </h2>
@@ -92,18 +84,16 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index, categoryLabel }) => {
 
 interface BlogListProps {
   blogs: Blog[];
-  activeCategory?: string;
 }
 
-export default function BlogList({ blogs, activeCategory }: BlogListProps) {
+export default function BlogList({ blogs }: BlogListProps) {
   return (
     <div className="space-y-6">
       {blogs.map((blog, index) => (
         <BlogCard
-          key={`${activeCategory || "all"}-${blog.id}`}
+          key={blog.id}
           blog={blog}
           index={index}
-          categoryLabel={activeCategory}
         />
       ))}
     </div>

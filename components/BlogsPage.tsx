@@ -1,5 +1,4 @@
-import React, { useState, useMemo } from "react";
-import { MapPin } from "lucide-react";
+import React from "react";
 import BlogList from "./BlogList";
 
 export type BlogCategory = "Bangladesh" | "Sri Lanka";
@@ -160,20 +159,12 @@ export const blogs: BlogItem[] = [
   },
 ];
 
-type CategoryFilter = "Bangladesh" | "Sri Lanka";
-
 export default function BlogsPage() {
-  const [activeCategory, setActiveCategory] = useState<CategoryFilter>("Bangladesh");
-
-  const filteredBlogs = useMemo(() => {
-    return blogs.filter((b) => b.categories.includes(activeCategory));
-  }, [activeCategory]);
-
   return (
     <main className="min-h-screen bg-archive-cream pt-32 pb-24 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-        {/* Page Header + Country Category Tabs */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-archive-charcoal/10 pb-10 mb-14">
+        {/* Page Header */}
+        <div className="border-b border-archive-charcoal/10 pb-10 mb-14">
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               LATEST <br />
@@ -183,31 +174,10 @@ export default function BlogsPage() {
               Stay updated with the latest trends, market reports, and strategic shifts in the South Asian textile and garment landscape.
             </p>
           </div>
-
-          <div className="flex items-center gap-1.5 bg-white/75 p-1.5 rounded-2xl border border-archive-charcoal/10 self-start lg:self-auto">
-            <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-[11px] font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
-              <MapPin size={13} className="text-archive-clay" />
-              Country
-            </span>
-            {(["Bangladesh", "Sri Lanka"] as CategoryFilter[]).map((cat) => (
-              <button
-                key={cat}
-                type="button"
-                onClick={() => setActiveCategory(cat)}
-                className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${
-                  activeCategory === cat
-                    ? "bg-archive-charcoal text-white"
-                    : "text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5"
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* Blogs List */}
-        <BlogList blogs={filteredBlogs} activeCategory={activeCategory} />
+        <BlogList blogs={blogs} />
       </div>
     </main>
   );
