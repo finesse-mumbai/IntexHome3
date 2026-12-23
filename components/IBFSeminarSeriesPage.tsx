@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowRight, CalendarDays, Clock, MapPin, Quote, Users, Mic, Lock, Phone } from "lucide-react";
+import { CalendarDays, Clock, MapPin, Quote, Mic, Lock, Phone } from "lucide-react";
 
 const PHOTO_BASE = "/assets/intex-bangladesh/img/IBF-sessions/";
 
@@ -44,6 +44,7 @@ interface IbfEdition {
   dates?: string;
   venue: string;
   upcoming?: boolean;
+  intro?: string[];
   sessions: IbfSession[];
   speakersTitle?: string;
   speakers?: Speaker[];
@@ -68,6 +69,8 @@ const ibfEditions: IbfEdition[] = [
         time: "3.00 PM to 4.00 PM",
         venue: SL_HALL,
         note: "Followed by High-Tea and Networking Reception.",
+        partner: "Jointly with ITC-GTEX",
+        partnerLogo: "/assets/intex-srilanka/img/ITC.jpeg",
         speakers: [
           { name: "Dr. Prabod Munasinghe", role: "Senior Lecturer", org: "University of Moratuwa, Sri Lanka", photo: "/assets/intex-srilanka/img/IBF/2026/Prabhod.jpg" },
           { name: "Dr. Leonie Vaas", role: "General Manager – Group Sustainability", org: "Hirdaramani Apparel", photo: "/assets/intex-srilanka/img/IBF/2026/Leonie.jpg" },
@@ -121,6 +124,10 @@ const ibfEditions: IbfEdition[] = [
     year: "2026",
     dates: "18 – 20 June 2026",
     venue: DHAKA_HALL,
+    intro: [
+      "This year’s spotlight is on From Factory Floor to Global Fashion Influence: Bridging the Branding Gap in Bangladesh, focusing on how the industry can strengthen brand value, enhance global positioning, and move beyond manufacturing excellence.",
+      "Additionally, the forum will explore key opportunities and challenges in building a more resilient and sustainable textile ecosystem, with discussions centered on industry collaboration, evolving market demands, and long-term growth strategies.",
+    ],
     sessions: [
       {
         label: "Industry Session",
@@ -306,7 +313,7 @@ const bdSpeakerTestimonials = [
     name: "Abrar Hossain",
     designation: "BAYLA",
     quote:
-      "Thank you, Intex, for organizing this event. Definitely, the industry needs events like this, where people come together and can actually see what each of them is developing, what the suppliers are doing, and what the buyers actually want.",
+      "Thank you, Intex, for organizing this event. Definitely, the industry needs events like this, where people come together and can actually see what each of them is developing, what the suppliers are doing, and what the buyers actually want. There are also fruitful discussions with industry specialists coming together.",
   },
   {
     img: "/assets/intex-bangladesh/img/testinomial/Masud-Kabir-Motex-Fashion.png",
@@ -326,7 +333,7 @@ const bdSpeakerTestimonials = [
     name: "Md. Mahbur Rahman",
     designation: "R&G 3rd Eye",
     quote:
-      "This type of event is very helpful for us and for the audience as well. We get to learn a lot about the industry and understand how we can solve industry problems using AI.",
+      "Thank you, Intex, for inviting me. I would say this type of event is very helpful for us and for the audience as well. We get to learn a lot about the industry—especially on this topic—as it is essential to understand how we can solve our industry problems using AI. I wish Intex a bright future and good luck. Thank you.",
   },
 ];
 
@@ -625,12 +632,18 @@ const IbfYearWiseTopics: React.FC = () => {
               <span className="inline-flex items-center gap-2">
                 <MapPin size={15} className="text-archive-clay" /> {edition.venue}
               </span>
-              <span className="inline-flex items-center gap-2">
-                <Users size={15} className="text-archive-clay" /> {edition.sessions.length}{" "}
-                {edition.sessions.length === 1 ? "Topic" : "Topics"}
-              </span>
             </div>
           </div>
+
+          {edition.intro && edition.intro.length > 0 && (
+            <div className="px-6 md:px-10 pt-8 pb-2 border-b border-slate-200 bg-archive-cream/30 space-y-3 text-slate-700 text-base md:text-lg leading-relaxed">
+              {edition.intro.map((para, idx) => (
+                <p key={idx} className={idx === edition.intro!.length - 1 ? "pb-6" : ""}>
+                  {para}
+                </p>
+              ))}
+            </div>
+          )}
 
           <div className="px-6 md:px-10">
             {edition.sessions.map((session, index) => (
@@ -668,19 +681,11 @@ const IBFSeminarSeriesPage: React.FC = () => {
               <img src="/assets/intex-bangladesh/img/ibf-logo2026.jpg" alt="IBF Logo" className="w-full h-auto"  loading="lazy" decoding="async"/>
             </div>
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
-              Interactive Business Forum 2027
+              Interactive Business Forum
             </span>
             <h1 className="text-4xl md:text-7xl font-semibold tracking-tighter leading-[0.9] text-white uppercase max-w-4xl">
               IBF Seminar Series
             </h1>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a
-                href="#home"
-                className="inline-flex items-center gap-3 bg-archive-clay px-8 py-4 text-white text-[14px] font-black tracking-[0.25em] uppercase hover:bg-white hover:text-archive-charcoal transition-colors"
-              >
-                Register Now <ArrowRight size={16} />
-              </a>
-            </div>
           </div>
         </div>
       </section>
