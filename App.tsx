@@ -22,6 +22,7 @@ const ShowProfilePage = lazy(() => import('./components/ShowProfilePage'));
 const OrganiserPage = lazy(() => import('./components/OrganiserPage'));
 const WhyIntexPage = lazy(() => import('./components/WhyIntexPage'));
 const PromotionActivitiesPage = lazy(() => import('./components/PromotionActivitiesPage'));
+const PromotionsPage = lazy(() => import('./components/PromotionsPage'));
 const ExhibitorProfilePage = lazy(() => import('./components/ExhibitorProfilePage'));
 const FeaturedExhibitorsPage = lazy(() => import('./components/FeaturedExhibitorsPage'));
 const ExhibitorsTestimonialPage = lazy(() => import('./components/ExhibitorsTestimonialPage'));
@@ -211,6 +212,9 @@ const App: React.FC = () => {
     }
     if (currentPath === '#branding-opportunities') {
       return <BrandingOpportunitiesPage />;
+    }
+    if (currentPath === '#promotions') {
+      return <PromotionsPage />;
     }
     if (currentPath === '#media-coverage-report') {
       return <MediaCoverageReportPage />;
@@ -428,6 +432,7 @@ const App: React.FC = () => {
     '#brochure',
     '#factsheet',
     '#branding-opportunities',
+    '#promotions',
     '#media-coverage-report',
     '#post-show-reports',
     '#post-show-video',

@@ -68,6 +68,7 @@ const NAV_ITEMS = [
     label: "Promotion",
     link: "/",
     children: [
+      { label: "Promotions", link: "/promotions", icon: Share2 },
       { label: "Blogs", link: "/blogs", icon: FileText },
       { label: "Intex Times", link: "/intex-times", icon: Newspaper },
       { label: "Promotion Activities", link: "/promotion-activities", icon: TrendingUp },
