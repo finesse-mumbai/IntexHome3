@@ -197,10 +197,11 @@ const FAQ_SECTIONS: FaqSection[] = [
           <>
             <p>Please follow us on our Social Media Pages as below -</p>
             <ul className="list-disc space-y-2 pl-5">
-              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.linkedin.com/in/intexsouthasia/">LinkedIn</a></li>
-              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.facebook.com/Intexfair/">Facebook</a></li>
-              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.instagram.com/intex_south_asia/">Instagram</a></li>
-              <li><a className="font-bold text-archive-clay hover:underline" href="https://twitter.com/intexfair">Twitter</a></li>
+              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.linkedin.com/in/intexsouthasia/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.facebook.com/Intexfair/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.instagram.com/intex_south_asia/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a className="font-bold text-archive-clay hover:underline" href="https://twitter.com/intexfair" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+              <li><a className="font-bold text-archive-clay hover:underline" href="https://www.youtube.com/@worldexindia" target="_blank" rel="noopener noreferrer">YouTube</a></li>
             </ul>
           </>
         )

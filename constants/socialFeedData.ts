@@ -34,9 +34,11 @@ export const FEED_CONFIG: SocialFeedConfig = {
 };
 
 export const OFFICIAL_LINKS = {
-  linkedin: "https://www.linkedin.com/company/intexsouthasia/",
-  facebook: "https://www.facebook.com/intexsouthasia/",
+  linkedin: "https://www.linkedin.com/in/intexsouthasia/",
+  facebook: "https://www.facebook.com/Intexfair/",
   instagram: "https://www.instagram.com/intex_south_asia/",
+  twitter: "https://twitter.com/intexfair",
+  youtube: "https://www.youtube.com/@worldexindia",
 };
 
 export const BRAND_AVATAR = "/assets/logo-dark.webp";
@@ -51,7 +53,7 @@ export const REAL_LINKEDIN_POSTS: SocialPost[] = [
     timestamp: "2 hours ago",
     content: "We are thrilled to announce that the 15th edition of Intex Bangladesh 2026 is scheduled for 18–20 June 2026 at the International Convention City Bashundhara (ICCB) in Dhaka! 🇧🇩 More than 100 global textile manufacturers, yarn suppliers, and industry leaders are gathering to bridge the global textile matrix. Book your exhibition space now to connect with Bangladesh's premier RMG buyers! 🌐🧵\n\n#IntexBangladesh #TextileSourcing #GarmentIndustry #RMG #B2BExpo #DhakaEvents #SupplyChain",
     mediaUrl: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.linkedin.com/company/intexsouthasia/",
+    postUrl: "https://www.linkedin.com/in/intexsouthasia/",
     likes: 148,
     comments: 32,
     shares: 19
@@ -64,7 +66,7 @@ export const REAL_LINKEDIN_POSTS: SocialPost[] = [
     timestamp: "1 day ago",
     content: "Sustainability is no longer a choice; it's the future of fashion. 🌿 Recycle, repurpose, and innovate! At the upcoming Intex Sri Lanka 2026 (5-7 August at BMICH, Colombo), explore our exclusive Sustainable Sourcing Pavilion featuring certified organic cotton, recycled polyester yarns, eco-friendly dyes, and circular fibers. Connect with over 300 international buyers driving the circular economy! ♻️🌎\n\n#Sustainability #EcoFashion #IntexSriLanka #CircularFashion #TextileInnovation #GreenSourcing",
     mediaUrl: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.linkedin.com/company/intexsouthasia/",
+    postUrl: "https://www.linkedin.com/in/intexsouthasia/",
     likes: 215,
     comments: 45,
     shares: 28
@@ -77,7 +79,7 @@ export const REAL_LINKEDIN_POSTS: SocialPost[] = [
     timestamp: "3 days ago",
     content: "Empowering global textile partnerships! Intex South Asia has successfully connected over 50,000+ buyers and exhibitors across 10+ countries. Our platform serves as the premier bridge for trade, investment, and joint ventures in the textile and apparel manufacturing sectors of South Asia. 🤝🌐\n\n#TextileSupplyChain #BusinessMatchmaking #SouthAsiaSourcing #IntexFair #B2BNetwork",
     mediaUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.linkedin.com/company/intexsouthasia/",
+    postUrl: "https://www.linkedin.com/in/intexsouthasia/",
     likes: 189,
     comments: 18,
     shares: 12
@@ -93,7 +95,7 @@ export const REAL_FACEBOOK_POSTS: SocialPost[] = [
     timestamp: "4 hours ago",
     content: "Countdown starts now! 🚀 Only a few weeks left for the grand opening of Intex Bangladesh 2026! Join us at ICCB, Dhaka from 18-20 June 2026. Discover global innovations in fibers, yarns, apparel fabrics, denims, and software solutions under one roof. Pre-register as a buyer today and enjoy priority B2B meeting access! 📸👇\n\n#IntexBangladesh #RMGIndustry #DhakaExhibition #TextileBuyers #BusinessMatchmaking #GarmentSourcing",
     mediaUrl: "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.facebook.com/intexsouthasia/",
+    postUrl: "https://www.facebook.com/Intexfair/",
     likes: 412,
     comments: 67,
     shares: 43
@@ -106,7 +108,7 @@ export const REAL_FACEBOOK_POSTS: SocialPost[] = [
     timestamp: "1 day ago",
     content: "Relive the highlights of our previous highly successful editions in New Delhi, Colombo, and Dhaka! 🌟 By providing a highly interactive platform for manufacturers, exporters, and buying agents, Intex South Asia continues to expand trade and collaboration. Watch this space for key speaker announcements and panel discussions for the 2026 editions! 🌍🤝\n\n#Throwback #IntexExhibition #TextileTrends #SouthAsianBusiness #InternationalSourcing",
     mediaUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.facebook.com/intexsouthasia/",
+    postUrl: "https://www.facebook.com/Intexfair/",
     likes: 358,
     comments: 29,
     shares: 22
@@ -119,7 +121,7 @@ export const REAL_FACEBOOK_POSTS: SocialPost[] = [
     timestamp: "2 days ago",
     content: "Are you ready to discover the latest in fiber technology? From premium man-made fibers, organic linen, to high-performance activewear yarns, Intex South Asia connects you with vetted, premium suppliers worldwide. Join the green transition in textiles! 🌿🧶\n\n#FibersAndYarns #TextileTechnology #ActivewearFabrics #GreenTransition #EcoTextiles",
     mediaUrl: "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&q=80&w=600",
-    postUrl: "https://www.facebook.com/intexsouthasia/",
+    postUrl: "https://www.facebook.com/Intexfair/",
     likes: 294,
     comments: 15,
     shares: 14

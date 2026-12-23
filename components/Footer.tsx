@@ -1,8 +1,9 @@
 import React, { type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { APPLICATION_FORM_PDF } from '../constants/applicationForm';
+import { OFFICIAL_LINKS } from '../constants/socialFeedData';
 import { motion } from 'framer-motion';
-import { CornerRightUp, Facebook, Instagram, Linkedin, MessageCircle } from 'lucide-react';
+import { CornerRightUp, Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 
 const XIcon = ({ size = 20 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -96,16 +97,22 @@ const Footer: React.FC = () => {
         <div className="relative z-20 bg-[#111111] shadow-[0_-30px_60px_rgba(0,0,0,0.8)]">
           <div className="mx-auto w-[95%] bg-[#111111]">
             <div className="grid grid-cols-1 md:grid-cols-2 ">
-              <div className="group flex cursor-pointer items-center justify-center p-5 px-8 transition-colors hover:bg-archive-clay/5">
+              <a
+                href="tel:+912240376700"
+                className="group flex cursor-pointer items-center justify-center p-5 px-8 transition-colors hover:bg-archive-clay/5"
+              >
                 <span className="block text-center text-lg font-semibold tracking-tighter text-archive-clay md:text-[22px]">
                   +(91)-(22) 40376700 - 36
                 </span>
-              </div>
-              <div className="group flex cursor-pointer items-center justify-center overflow-hidden p-5 px-8 transition-colors hover:bg-archive-clay/5">
+              </a>
+              <a
+                href="mailto:intexfair@worldexindia.com"
+                className="group flex cursor-pointer items-center justify-center overflow-hidden p-5 px-8 transition-colors hover:bg-archive-clay/5"
+              >
                 <span className="block truncate text-center text-lg font-semibold lowercase leading-none tracking-tighter text-archive-clay md:text-[22px]">
                   intexfair@worldexindia.com
                 </span>
-              </div>
+              </a>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2">
@@ -137,11 +144,31 @@ const Footer: React.FC = () => {
                 </div>
 
                 <div className="flex flex-row items-center gap-5 pt-0 md:flex-col md:pt-4">
-                  <SocialIcon icon={<Instagram size={20} />} />
-                  <SocialIcon icon={<XIcon size={16} />} active />
-                  <SocialIcon icon={<Facebook size={20} />} />
-                  <SocialIcon icon={<MessageCircle size={20} />} />
-                  <SocialIcon icon={<Linkedin size={20} />} />
+                  <SocialIcon
+                    href={OFFICIAL_LINKS.facebook}
+                    label="Facebook"
+                    icon={<Facebook size={20} />}
+                  />
+                  <SocialIcon
+                    href={OFFICIAL_LINKS.twitter}
+                    label="X (Twitter)"
+                    icon={<XIcon size={16} />}
+                  />
+                  <SocialIcon
+                    href={OFFICIAL_LINKS.instagram}
+                    label="Instagram"
+                    icon={<Instagram size={20} />}
+                  />
+                  <SocialIcon
+                    href={OFFICIAL_LINKS.linkedin}
+                    label="LinkedIn"
+                    icon={<Linkedin size={20} />}
+                  />
+                  <SocialIcon
+                    href={OFFICIAL_LINKS.youtube}
+                    label="YouTube"
+                    icon={<Youtube size={20} />}
+                  />
                 </div>
               </div>
 
@@ -181,17 +208,26 @@ const Footer: React.FC = () => {
   );
 };
 
-function SocialIcon({ icon, active = false }: { icon: ReactNode; active?: boolean }) {
+function SocialIcon({
+  icon,
+  href,
+  label,
+}: {
+  icon: ReactNode;
+  href: string;
+  label: string;
+}) {
   return (
-    <button
-      className={`group/icon relative flex h-12 w-12 items-center justify-center rounded-full transition-all duration-500 ${active
-        ? 'scale-110 bg-archive-clay text-[#111] shadow-[0_0_20px_rgba(238,117,57,0.2)]'
-        : 'bg-white/5 text-white/50 hover:bg-archive-clay/5 hover:text-archive-clay'
-        }`}
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Follow Intex South Asia on ${label}`}
+      title={label}
+      className="group/icon relative flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-white/80 transition-all duration-300 hover:scale-110 hover:bg-archive-clay hover:text-[#111] hover:shadow-[0_0_20px_rgba(238,117,57,0.35)]"
     >
-      <div className="absolute inset-0 scale-0 rounded-full opacity-0 transition-all duration-700 group-hover/icon:scale-125"></div>
       {icon}
-    </button>
+    </a>
   );
 }
 
