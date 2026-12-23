@@ -398,42 +398,44 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
         </div>
       </section>
 
-      {/* 3. Key Exhibition Metrics Band */}
-      <section className="max-w-[1440px] mx-auto px-6 md:px-12 mb-20">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-          <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-            <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Exhibitors</span>
-            <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
-              {event.stats.exhibitors}
+      {/* 3. Key Exhibition Metrics Band (hidden for Bangladesh, Sri Lanka, and India) */}
+      {!['ex-bg', 'ex-sl', 'ex-in'].includes(event.id) && (
+        <section className="max-w-[1440px] mx-auto px-6 md:px-12 mb-20">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
+              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Exhibitors</span>
+              <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
+                {event.stats.exhibitors}
+              </div>
+              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Global textile suppliers & mills</p>
             </div>
-            <p className="text-xs md:text-sm text-archive-charcoal font-medium">Global textile suppliers & mills</p>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-            <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Trade Buyers</span>
-            <div className="text-3xl md:text-4xl font-black text-archive-clay tracking-tight">
-              {event.stats.buyers}
+            <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
+              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Trade Buyers</span>
+              <div className="text-3xl md:text-4xl font-black text-archive-clay tracking-tight">
+                {event.stats.buyers}
+              </div>
+              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Apparel exporters & buying houses</p>
             </div>
-            <p className="text-xs md:text-sm text-archive-charcoal font-medium">Apparel exporters & buying houses</p>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-            <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Countries</span>
-            <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
-              {event.stats.countries}
+            <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
+              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Countries</span>
+              <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
+                {event.stats.countries}
+              </div>
+              <p className="text-xs md:text-sm text-archive-charcoal font-medium">International sourcing delegations</p>
             </div>
-            <p className="text-xs md:text-sm text-archive-charcoal font-medium">International sourcing delegations</p>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-            <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Categories</span>
-            <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
-              {event.stats.categories}
+            <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
+              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Categories</span>
+              <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
+                {event.stats.categories}
+              </div>
+              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Core textile & yarn exhibits</p>
             </div>
-            <p className="text-xs md:text-sm text-archive-charcoal font-medium">Core textile & yarn exhibits</p>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* 4. Editorial Market Brief (Why Intex Regional Node) */}
       <section className="max-w-[1440px] mx-auto px-6 md:px-12 mb-24">
