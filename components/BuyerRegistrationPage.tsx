@@ -847,27 +847,6 @@ export const BuyerRegistrationPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '2'
-                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
-                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
-                      }`}
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="font-black text-sm text-archive-charcoal uppercase">Sri Lanka</span>
-                      <input
-                        type="radio"
-                        name="visiting_country"
-                        value="2"
-                        checked={formData.visiting_country === '2'}
-                        onChange={handleTextChange}
-                        className="accent-archive-clay"
-                      />
-                    </div>
-                    <span className="text-xs font-bold text-archive-clay mt-2">5-6-7 August 2026</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">BMICH, Colombo</span>
-                  </label>
-
-                  <label
                     className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '1'
                       ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
                       : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
@@ -889,24 +868,24 @@ export const BuyerRegistrationPage: React.FC = () => {
                   </label>
 
                   <label
-                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '3'
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '2'
                       ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
                       : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
                       }`}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-black text-sm text-archive-charcoal uppercase">India</span>
+                      <span className="font-black text-sm text-archive-charcoal uppercase">Sri Lanka</span>
                       <input
                         type="radio"
                         name="visiting_country"
-                        value="3"
-                        checked={formData.visiting_country === '3'}
+                        value="2"
+                        checked={formData.visiting_country === '2'}
                         onChange={handleTextChange}
                         className="accent-archive-clay"
                       />
                     </div>
-                    <span className="text-xs font-bold text-archive-clay mt-2">Venue Announcing Soon</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">Dates to be announced</span>
+                    <span className="text-xs font-bold text-archive-clay mt-2">5-6-7 August 2026</span>
+                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">BMICH, Colombo</span>
                   </label>
 
                   <label
@@ -931,6 +910,27 @@ export const BuyerRegistrationPage: React.FC = () => {
                     </div>
                     <span className="text-xs font-bold text-archive-clay mt-2">JICC, Jakarta</span>
                     <span className="text-[11px] text-archive-charcoal/60 mt-0.5">11-12-13 November, 2027</span>
+                  </label>
+
+                  <label
+                    className={`cursor-pointer rounded-2xl p-4 border transition-all flex flex-col justify-between ${formData.visiting_country === '3'
+                      ? 'border-archive-clay bg-archive-clay/5 ring-2 ring-archive-clay/20 shadow-sm'
+                      : 'border-gray-200 hover:border-gray-300 bg-gray-50/50'
+                      }`}
+                  >
+                    <div className="flex items-center justify-between">
+                      <span className="font-black text-sm text-archive-charcoal uppercase">India</span>
+                      <input
+                        type="radio"
+                        name="visiting_country"
+                        value="3"
+                        checked={formData.visiting_country === '3'}
+                        onChange={handleTextChange}
+                        className="accent-archive-clay"
+                      />
+                    </div>
+                    <span className="text-xs font-bold text-archive-clay mt-2">Venue Announcing Soon</span>
+                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">Dates to be announced</span>
                   </label>
                 </div>
 
