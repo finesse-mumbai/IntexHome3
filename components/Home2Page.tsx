@@ -272,7 +272,7 @@ const Home2Page: React.FC = () => {
           </div>
           <div className="grid gap-px bg-white/10 md:grid-cols-2">
             {RESOURCES.map((resource) => (
-              <a key={resource.id} href={resource.id === 'faq' ? '#faq' : '#info-kit'} className="group flex min-h-[150px] flex-col justify-between bg-white/[0.06] p-6 backdrop-blur-md transition-colors hover:bg-white/[0.1]">
+              <a key={resource.id} href={resource.link} className="group flex min-h-[150px] flex-col justify-between bg-white/[0.06] p-6 backdrop-blur-md transition-colors hover:bg-white/[0.1]">
                 <FileText size={22} className="text-archive-clay" />
                 <div>
                   <h3 className="text-lg font-black uppercase tracking-tight">{resource.title}</h3>

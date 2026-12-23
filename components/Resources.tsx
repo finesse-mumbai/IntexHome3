@@ -55,6 +55,7 @@ const ResourceModule: React.FC<{ resource: any; index: number }> = ({ resource, 
       window.open(resource.link, '_blank', 'noopener,noreferrer');
     } else {
       navigate(resource.link);
+      window.scrollTo(0, 0);
     }
   };
 
