@@ -11,14 +11,23 @@ interface MediaPartner {
 
 const PARTNERS_DATA: Record<string, MediaPartner[]> = {
   'Sri Lanka': [
-    { id: 'MP_SL_01', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textilevaluechain.png', companyName: "Textile Value Chain India", link: "https://textilevaluechain.in/" },
-    { id: 'MP_SL_02', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/FVC.png', companyName: "Fashion Value Chain", link: "https://fashionvaluechain.com/" },
-    { id: 'MP_SL_03', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/the-apparel-times.png', companyName: "The Apparel Times India", link: "https://timesinternational.in/the-apparel-times/" },
-    { id: 'MP_SL_04', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/otgl-news.png', companyName: "OTGL News", link: "https://otglnews.com/" },
-    { id: 'MP_SL_05', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/NMNlogohigh.png', companyName: "The Nippon Sewing Machine News", link: "https://www.nmn-news-japan.com/" },
-    { id: 'MP_SL_06', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textilelearnerlogo.png', companyName: "Textile Learner Bangladesh", link: "https://textilelearner.net/" },
-    { id: 'MP_SL_07', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textileinsights.png', companyName: "Textile Insights", link: "https://textileinsights.in/" },
-    { id: 'MP_SL_08', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/Globy.png', companyName: "Globy", link: "https://globy.com/" }
+    { id: 'MP_SL_01', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/TextileFocus.png', companyName: "Textile Focus Bangladesh", link: "https://textilefocus.com/" },
+    { id: 'MP_SL_02', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/BTJ.png', companyName: "Bangladesh Textile Journal Bangladesh", link: "https://bangladeshtextilejournal.com/" },
+    { id: 'MP_SL_03', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textile-network.png', companyName: "Textile Network", link: "https://textile-network.com/" },
+    { id: 'MP_SL_04', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textilevaluechain.png', companyName: "Textile Value Chain India", link: "https://textilevaluechain.in/" },
+    { id: 'MP_SL_05', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/FVC.png', companyName: "Fashion Value Chain", link: "https://fashionvaluechain.com/" },
+    { id: 'MP_SL_06', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/the-apparel-times.png', companyName: "The Apparel Times India", link: "https://timesinternational.in/the-apparel-times/" },
+    { id: 'MP_SL_07', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/otgl-news.png', companyName: "OTGL News", link: "https://otglnews.com/" },
+    { id: 'MP_SL_08', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/NMNlogohigh.png', companyName: "The Nippon Sewing Machine News", link: "https://www.nmn-news-japan.com/" },
+    { id: 'MP_SL_09', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textilelearnerlogo.png', companyName: "Textile Learner Bangladesh", link: "https://textilelearner.net/" },
+    { id: 'MP_SL_10', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textileinsights.png', companyName: "Textile Insights", link: "https://textileinsights.in/" },
+    { id: 'MP_SL_11', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/indian-apparel.png', companyName: "Indian Apparel", link: "https://www.indian-apparel.com/" },
+    { id: 'MP_SL_12', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/textile-times.png', companyName: "Textile Times", link: "https://textiletimes.net/" },
+    { id: 'MP_SL_13', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/chemicalToday.png', companyName: "Chemical Today", link: "https://chemicaltoday.in/" },
+    { id: 'MP_SL_14', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/FBj-logo.png', companyName: "Fashion Business Journal", link: "https://bjournal.net/" },
+    { id: 'MP_SL_15', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/technicaltextile.png', companyName: "Technical Textiles", link: "https://www.technicaltextiles.in/" },
+    { id: 'MP_SL_16', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/TEXTILE-DADDY.png', companyName: "Textile Daddy", link: "https://www.textiledaddy.com/" },
+    { id: 'MP_SL_17', img: 'https://sl.intexsouthasia.com/assets/img/mediaPartner/texfash.png', companyName: "Texfash", link: "https://texfash.com/" }
   ],
   'Bangladesh': [
     { id: 'MP_BD_01', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/TextileFocus.png', companyName: "Textile Focus Bangladesh", link: "https://textilefocus.com/" },
@@ -31,7 +40,15 @@ const PARTNERS_DATA: Record<string, MediaPartner[]> = {
     { id: 'MP_BD_08', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/otgl-news.png', companyName: "OTGL News", link: "https://otglnews.com/" },
     { id: 'MP_BD_09', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/NMNlogohigh.png', companyName: "The Nippon Sewing Machine News", link: "https://www.nmn-news-japan.com/" },
     { id: 'MP_BD_10', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/textileinsights.png', companyName: "Textile Insights", link: "https://textileinsights.in/" },
-    { id: 'MP_BD_11', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/Globy.png', companyName: "Globy", link: "https://globy.com/" }
+    { id: 'MP_BD_11', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/Globy.png', companyName: "Globy", link: "https://globy.com/" },
+    { id: 'MP_BD_12', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/indian-apparel.png', companyName: "Indian Apparel", link: "https://www.indian-apparel.com/" },
+    { id: 'MP_BD_13', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/kenyadetails.png', companyName: "Kenyadetails.com", link: "https://kenyadetails.com/" },
+    { id: 'MP_BD_14', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/textile-times.png', companyName: "Textile Times", link: "https://textiletimes.net/" },
+    { id: 'MP_BD_15', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/chemicalToday.png', companyName: "Chemical Today", link: "https://chemicaltoday.in/" },
+    { id: 'MP_BD_16', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/FBj-logo.png', companyName: "Fashion Business Journal", link: "https://bjournal.net/" },
+    { id: 'MP_BD_17', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/technicaltextile.png', companyName: "Technical Textiles", link: "https://www.technicaltextiles.in/" },
+    { id: 'MP_BD_18', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/TEXTILE-DADDY.png', companyName: "Textile Daddy", link: "https://www.textiledaddy.com/" },
+    { id: 'MP_BD_19', img: 'https://bd.intexsouthasia.com/assets/img/mediaPartner/texfash.png', companyName: "Texfash", link: "https://texfash.com/" }
   ]
 };
 

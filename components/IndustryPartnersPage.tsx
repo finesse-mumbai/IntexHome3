@@ -16,19 +16,14 @@ type Partner = {
 
 const PARTNERS: Partner[] = [
   { id: 'bd-ind-citi', event: 'Bangladesh', group: 'Industry Partners', name: 'Confederation of Indian Textile Industry (CITI)', country: 'India', link: 'https://citiindia.org/', img: '/assets/img/industrypartner/CITI.png' },
-  { id: 'bd-ind-jaaf', event: 'Bangladesh', group: 'Industry Partners', name: 'JAAF', country: 'Sri Lanka', link: '#', img: '/assets/img/industrypartner/JAAF.png' },
   { id: 'bd-ind-mkma', event: 'Bangladesh', group: 'Industry Partners', name: 'Malaysian Knitting Manufacturers Association (MKMA)', country: 'Malaysia', link: 'https://mkma.org/', img: '/assets/img/industrypartner/mkma.png' },
   { id: 'bd-ind-usbcci', event: 'Bangladesh', group: 'Industry Partners', name: 'U.S. Bangladesh Chamber of Commerce & Industry (USBCCI)', country: 'New York', img: '/assets/img/industrypartner/USBCCI.png' },
   { id: 'bd-ind-bgcci', event: 'Bangladesh', group: 'Industry Partners', name: 'The Bangladesh-German Chamber of Commerce & Industry (BGCCI)', country: 'Bangladesh', link: 'http://www.bgcci.com/', img: '/assets/img/industrypartner/BGCCI.png' },
   { id: 'bd-ind-labcci', event: 'Bangladesh', group: 'Industry Partners', name: 'LATIN AMERICA - BANGLADESH CHAMBER OF COMMERCE AND INDUSTRY', country: 'Bangladesh', link: 'http://www.lab-chamber.com/', img: '/assets/img/industrypartner/LABCCI.png' },
-  { id: 'bd-ind-kbcci', event: 'Bangladesh', group: 'Industry Partners', name: 'Korea Bangladesh Chamber of Commerce & Industry (KBCCI)', country: 'Bangladesh', link: 'https://www.kbcci.net/', img: '/assets/img/industrypartner/KBCCI.png' },
   { id: 'bd-ind-ibcci', event: 'Bangladesh', group: 'Industry Partners', name: 'India-Bangladesh Chamber of Commerce and Industry', country: 'Bangladesh', link: 'http://www.ibcci.net/', img: '/assets/img/industrypartner/IBCCI.png' },
   { id: 'bd-ind-bkdoa', event: 'Bangladesh', group: 'Industry Partners', name: 'Bangladesh Knit Dyeing Owners Association', country: 'Bangladesh', link: 'https://www.facebook.com/BKDOA', img: '/assets/img/industrypartner/BKDOA.png' },
   { id: 'bd-ind-buyer-council', event: 'Bangladesh', group: 'Industry Partners', name: 'Buyer Council', link: '#', img: '/assets/img/industrypartner/Buyers-Council.png' },
-  { id: 'bd-ind-tnfma', event: 'Bangladesh', group: 'Industry Partners', name: 'TamilNadu Fabrics Manufacturers Association (TNFMA)', country: 'India', link: 'https://www.tnfma.com/', img: '/assets/img/industrypartner/TNFMA.png' },
   { id: 'bd-ind-aacci', event: 'Bangladesh', group: 'Industry Partners', name: 'Asian African Chamber of Commerce & Industry (AACCI)', link: 'http://www.asianafrican.org/', img: '/assets/img/industrypartner/AACCI.png' },
-  { id: 'bd-ind-ccwe', event: 'Bangladesh', group: 'Industry Partners', name: 'Ceylon Chamber of Women Entrepreneurs', link: 'https://www.ccwe.lk/', img: '/assets/img/industrypartner/ccwe-logo.png' },
-  { id: 'bd-ind-tai', event: 'Bangladesh', group: 'Industry Partners', name: 'The Textile Association (India)', link: 'https://www.textileassociationindia.org/', img: '/assets/img/industrypartner/tai.png' },
 
   { id: 'sl-ind-citi', event: 'Sri Lanka', group: 'Industry Partners', name: 'Confederation of Indian Textile Industry (CITI)', country: 'India', link: 'https://citiindia.org/', img: '/assets/img/industry-partners/CITI.png' },
   { id: 'sl-ind-jaaf', event: 'Sri Lanka', group: 'Industry Partners', name: 'JAAF', country: 'Sri Lanka', link: 'https://www.srilankaapparel.com/', img: '/assets/img/industry-partners/JAAF.png' },
@@ -43,7 +38,6 @@ const PARTNERS: Partner[] = [
   { id: 'sl-ind-ccwe', event: 'Sri Lanka', group: 'Industry Partners', name: 'Ceylon Chamber of Women Entrepreneurs', link: 'https://www.ccwe.lk/', img: '/assets/img/industrypartner/ccwe-logo.png' },
   { id: 'sl-ind-ftzma', event: 'Sri Lanka', group: 'Industry Partners', name: 'Free Trade Zone Manufacturers Association (FTZMA)', country: 'Sri Lanka', link: 'https://ftzma.lk/', img: '/assets/img/industry-partners/FTZMA.png' },
   { id: 'sl-ind-slcbcc', event: 'Sri Lanka', group: 'Industry Partners', name: 'SLCBCC', country: 'Sri Lanka', link: 'https://www.slcbcc.lk/', img: '/assets/img/industrypartner/SLCBCC.png' },
-  { id: 'sl-ind-tai', event: 'Sri Lanka', group: 'Industry Partners', name: 'The Textile Association (India)', link: 'https://www.textileassociationindia.org/', img: '/assets/img/industry-partners/tai.png' },
 ];
 
 const GROUPS: Partner['group'][] = [
