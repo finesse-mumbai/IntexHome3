@@ -401,8 +401,6 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isLoaded, setIsLoaded] = useState(false);
   const [shouldLoad, setShouldLoad] = useState(false);
-  // Default to 3.5s - 4.5s to bypass the standard Intex intro bumper animation and display the speaker
-  const startTime = item.previewTime ?? (3.5 + (idx % 3) * 0.5);
 
   // Pause background preview video immediately whenever the modal player opens
   useEffect(() => {
@@ -426,19 +424,11 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
           videoRef.current.pause();
         }
       },
-      { rootMargin: '200px 100px' }
+      { rootMargin: '50px 20px' }
     );
     observer.observe(el);
     return () => observer.disconnect();
   }, []);
-
-  const handleLoadedMetadata = () => {
-    if (videoRef.current) {
-      const dur = videoRef.current.duration;
-      const targetTime = dur > 4 ? startTime : Math.max(0.8, dur * 0.3);
-      videoRef.current.currentTime = targetTime;
-    }
-  };
 
   const handleMouseEnter = () => {
     if (videoRef.current) {
@@ -452,8 +442,6 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
   const handleMouseLeave = () => {
     if (videoRef.current) {
       videoRef.current.pause();
-      const dur = videoRef.current.duration;
-      videoRef.current.currentTime = dur > 4 ? startTime : Math.max(0.8, dur * 0.3);
     }
   };
 
@@ -470,16 +458,17 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
       className="w-[85vw] sm:w-[calc(50%-12px)] lg:w-[calc((100%-48px)/3)] h-[520px] sm:h-[560px] lg:h-[580px] shrink-0 snap-start relative rounded-2xl p-2.5 bg-[#ffffff0a] cursor-pointer group transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-black/60 flex flex-col"
     >
       <div className="relative w-full h-full rounded-xl overflow-hidden flex flex-col justify-end bg-black">
-        {/* 9:16 Background Video Preview — lazy-mounted only when near viewport */}
+        {/* 9:16 Background Video Preview — lazy-mounted only when visible */}
         {shouldLoad && (
           <video
             ref={videoRef}
-            src={getSafeVideoUrl(item.videoUrl)}
+            src={`${getSafeVideoUrl(item.videoUrl)}#t=0.5`}
             preload="metadata"
             playsInline
             muted
             loop
-            onLoadedMetadata={handleLoadedMetadata}
+            onLoadedData={() => setIsLoaded(true)}
+            onCanPlay={() => setIsLoaded(true)}
             onSeeked={() => setIsLoaded(true)}
             className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 pointer-events-none ${
               isLoaded ? 'opacity-85 group-hover:opacity-100 group-hover:scale-105' : 'opacity-0'
@@ -621,7 +610,7 @@ const VideoTestimonials: React.FC = () => {
           sliderRef.current.scrollBy({ left: scrollAmt, behavior: 'smooth' });
         }
       }
-    }, 3800);
+    }, 6500);
 
     return () => clearInterval(interval);
   }, [isHovered, activeVideo, isAddModalOpen, filteredList]);
