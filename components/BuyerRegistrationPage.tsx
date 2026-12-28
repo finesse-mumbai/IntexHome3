@@ -1765,12 +1765,7 @@ export const BuyerRegistrationPage: React.FC = () => {
 
                 {errors.agree && <span className="text-[11px] font-bold text-red-500 block">{errors.agree}</span>}
 
-                <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
-                  <div className="flex items-center gap-2 text-xs text-archive-charcoal/60">
-                    <ShieldCheck size={16} className="text-emerald-600" />
-                    <span>256-bit encrypted secure registration</span>
-                  </div>
-
+                <div className="flex flex-col sm:flex-row items-center justify-end gap-4 pt-4">
                   <button
                     type="submit"
                     disabled={loading}
