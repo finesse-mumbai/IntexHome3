@@ -575,7 +575,7 @@ const PressReleasePage: React.FC = () => {
                       <QuoteBlock
                         quote="“Bangladesh continues to stand at the forefront of global apparel manufacturing, and Intex has been proud to contribute to this growth journey by enabling meaningful sourcing connections and industry collaboration,”"
                         author="— Mrs Arti Bhagat, Executive Director of Worldex India"
-                        imageSrc="/assets/intex-bangladesh/img/Arti-Bhagat.jpeg"
+                        imageSrc="/assets/intex-bangladesh/img/arti-bhagat.jpeg"
                         imageAlt="Mrs Arti Bhagat"
                       />
                       <p>
@@ -622,7 +622,7 @@ const PressReleasePage: React.FC = () => {
                       <QuoteBlock
                         quote="“বিশ্বের পোশাক উৎপাদন খাতে বাংলাদেশ এখন অন্যতম শীর্ষ অবস্থানে রয়েছে। সোর্সিং এর ক্ষেত্রে যোগাযোগ এবং শিল্পখাতে সহযোগিতা বাড়ানোর মাধ্যমে এই অগ্রযাত্রায় অবদান রাখতে পেরে ইনটেক্স গর্বিত।”"
                         author="— ওয়ার্ল্ডেক্স ইন্ডিয়ার নির্বাহী পরিচালক আরতি ভগত বলেন"
-                        imageSrc="/assets/intex-bangladesh/img/Arti-Bhagat.jpeg"
+                        imageSrc="/assets/intex-bangladesh/img/arti-bhagat.jpeg"
                         imageAlt="আরতি ভগত"
                       />
                       <p>
