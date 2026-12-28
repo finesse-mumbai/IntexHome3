@@ -234,10 +234,6 @@ const VipOpeningCeremonyPage: React.FC = () => {
             <ArrowLeft size={15} className="group-hover:-translate-x-0.5 transition-transform" />
             <span>Back to Events &amp; Program</span>
           </button>
-
-          <span className="text-xs font-mono font-bold uppercase tracking-widest text-archive-charcoal/50">
-            {visiblePhotos.length} Photos
-          </span>
         </div>
 
         {/* PAGE TITLE */}
@@ -307,27 +303,20 @@ const VipOpeningCeremonyPage: React.FC = () => {
             {countrySections.map((section) => (
               <section key={section.country} className="space-y-10">
                 {/* Country Section Banner */}
-                <div className="bg-archive-charcoal text-white rounded-2xl px-6 sm:px-10 py-6 sm:py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-lg">
-                  <div className="flex items-center gap-4">
-                    <span className="px-3 py-1 bg-archive-clay text-white text-[11px] font-black uppercase tracking-widest rounded-md">
-                      {section.country === 'Sri Lanka' ? 'SL' : 'BD'}
-                    </span>
-                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight">
-                      Intex {section.country}
-                    </h2>
-                  </div>
-                  <div className="flex items-center gap-4 text-xs font-mono uppercase tracking-widest text-white/60">
-                    <span>{section.years.length} Editions</span>
-                    <span className="text-white/25">•</span>
-                    <span className="text-archive-clay font-bold">{section.totalPhotos} Photos</span>
-                  </div>
+                <div className="bg-archive-charcoal text-white rounded-2xl px-6 sm:px-10 py-6 sm:py-7 flex items-center gap-4 shadow-lg">
+                  <span className="px-3 py-1 bg-archive-clay text-white text-[11px] font-black uppercase tracking-widest rounded-md">
+                    {section.country === 'Sri Lanka' ? 'SL' : 'BD'}
+                  </span>
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight">
+                    Intex {section.country}
+                  </h2>
                 </div>
 
                 {/* Year-wise Distribution */}
                 <div className="space-y-12">
                   {section.years.map((yearGroup) => (
                     <div key={`${section.country}-${yearGroup.year}`} className="space-y-5">
-                      <div className="flex items-center justify-between border-b border-archive-charcoal/10 pb-3">
+                      <div className="flex items-center border-b border-archive-charcoal/10 pb-3">
                         <div className="flex items-center gap-3">
                           <span className="text-2xl sm:text-3xl font-black tracking-tight text-archive-charcoal">
                             {yearGroup.year}
@@ -336,9 +325,6 @@ const VipOpeningCeremonyPage: React.FC = () => {
                             Intex {section.country} · VIP Opening Ceremony
                           </span>
                         </div>
-                        <span className="px-3 py-1 rounded-full bg-white border border-archive-charcoal/10 text-[11px] font-mono font-bold text-archive-charcoal/60">
-                          {yearGroup.photos.length} {yearGroup.photos.length === 1 ? 'Photo' : 'Photos'}
-                        </span>
                       </div>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
@@ -403,10 +389,6 @@ const VipOpeningCeremonyPage: React.FC = () => {
                 <span className="text-white/30">•</span>
                 <span className="text-xs font-bold uppercase tracking-widest">
                   {activePhoto.year}
-                </span>
-                <span className="text-white/30">•</span>
-                <span className="text-xs font-mono text-white/60">
-                  {activePhotoIndex + 1} / {visiblePhotos.length}
                 </span>
               </div>
 
