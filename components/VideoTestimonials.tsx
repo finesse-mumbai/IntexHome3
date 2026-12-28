@@ -357,15 +357,23 @@ interface VideoCardProps {
   item: VideoTestimonialItem;
   idx: number;
   onSelect: (item: VideoTestimonialItem) => void;
+  modalOpen: boolean;
 }
 
-const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect }) => {
+const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen }) => {
   const cardRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isLoaded, setIsLoaded] = useState(false);
   const [shouldLoad, setShouldLoad] = useState(false);
   // Default to 3.5s - 4.5s to bypass the standard Intex intro bumper animation and display the speaker
   const startTime = item.previewTime ?? (3.5 + (idx % 3) * 0.5);
+
+  // Pause background preview video immediately whenever the modal player opens
+  useEffect(() => {
+    if (modalOpen && videoRef.current && !videoRef.current.paused) {
+      videoRef.current.pause();
+    }
+  }, [modalOpen]);
 
   useEffect(() => {
     const el = cardRef.current;
@@ -679,6 +687,7 @@ const VideoTestimonials: React.FC = () => {
                 key={item.id}
                 item={item}
                 idx={idx}
+                modalOpen={activeVideo !== null}
                 onSelect={(selected) => setActiveVideo(selected)}
               />
             ))}
@@ -748,7 +757,8 @@ const VideoTestimonials: React.FC = () => {
                   controls
                   autoPlay
                   playsInline
-                  className="w-full h-full object-cover"
+                  preload="auto"
+                  className="w-full h-full object-contain bg-black"
                 />
               </div>
             </motion.div>
