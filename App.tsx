@@ -18,6 +18,7 @@ import { APPLICATION_FORM_PDF } from './constants/applicationForm';
 // Code-split inner pages so initial Home load stays fast and lightweight
 const Home2Page = lazy(() => import('./components/Home2Page'));
 const FaqPage = lazy(() => import('./components/FaqPage'));
+const PrivacyPolicyPage = lazy(() => import('./components/PrivacyPolicyPage'));
 const ShowProfilePage = lazy(() => import('./components/ShowProfilePage'));
 const OrganiserPage = lazy(() => import('./components/OrganiserPage'));
 const WhyIntexPage = lazy(() => import('./components/WhyIntexPage'));
@@ -215,6 +216,9 @@ const App: React.FC = () => {
     }
     if (currentPath === '#promotions') {
       return <PromotionsPage />;
+    }
+    if (currentPath === '#privacy-policy') {
+      return <PrivacyPolicyPage />;
     }
     if (currentPath === '#media-coverage-report') {
       return <MediaCoverageReportPage />;
@@ -434,6 +438,7 @@ const App: React.FC = () => {
     '#branding-opportunities',
     '#branding_opportunity',
     '#promotions',
+    '#privacy-policy',
     '#media-coverage-report',
     '#post-show-reports',
     '#post-show-video',
