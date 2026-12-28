@@ -119,7 +119,7 @@ const FAQ_SECTIONS: FaqSection[] = [
       { question: 'How do I order Exhibitor badges for our booth?', answer: <p>You can register &amp; order your Exhibitor badges on the Exhibitor portal.</p> },
       {
         question: 'What are the sponsorship and branding opportunities at the show?',
-        answer: <p>To know more about sponsorship and branding opportunities - <a className="font-bold text-archive-clay hover:underline" href="/branding_opportunity">Click here</a></p>
+        answer: <p>To know more about sponsorship and branding opportunities - <a className="font-bold text-archive-clay hover:underline" href="/branding-opportunities">Click here</a></p>
       },
       {
         question: 'Is there any speaking opportunity available at the Exhibition?',

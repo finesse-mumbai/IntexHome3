@@ -210,7 +210,7 @@ const App: React.FC = () => {
     if (currentPath === '#factsheet') {
       return <FactsheetPage />;
     }
-    if (currentPath === '#branding-opportunities') {
+    if (currentPath === '#branding-opportunities' || currentPath === '#branding_opportunity') {
       return <BrandingOpportunitiesPage />;
     }
     if (currentPath === '#promotions') {
@@ -432,6 +432,7 @@ const App: React.FC = () => {
     '#brochure',
     '#factsheet',
     '#branding-opportunities',
+    '#branding_opportunity',
     '#promotions',
     '#media-coverage-report',
     '#post-show-reports',
