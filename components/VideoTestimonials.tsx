@@ -22,6 +22,8 @@ const toTitleCase = (str: string) => {
 
 const BD_BUYER_TESTIMONIALS_BASE =
   'https://assets.bee2bee.asia/events/isa-bd-2027/buyer-testimonials';
+const SL_BUYER_TESTIMONIALS_BASE =
+  'https://assets.bee2bee.asia/events/isa-sl-2027/buyer-testimonials';
 
 const INITIAL_VIDEO_TESTIMONIALS: VideoTestimonialItem[] = [
   // ── Bangladesh Buyer Testimonials (S3 isa-bd-2027) ──
@@ -146,6 +148,40 @@ const INITIAL_VIDEO_TESTIMONIALS: VideoTestimonialItem[] = [
     edition: 'Intex Bangladesh',
     regionKey: 'BD',
     videoUrl: 'https://assets.bee2bee.asia/events/wofx/VideoTestimonials/BD/avc_rajesh%20ranjan%20sarkar%20-%20Threadify.mp4',
+  },
+
+  // ── Sri Lanka Buyer Testimonials (S3 isa-sl-2027) ──
+  {
+    id: 'vt-sl-buyer-1',
+    name: 'Lalindu',
+    company: 'Buyer Testimonial · Intex Sri Lanka',
+    edition: 'Intex Sri Lanka',
+    regionKey: 'SL',
+    videoUrl: `${SL_BUYER_TESTIMONIALS_BASE}/avc_testimonial-final-comp-lalindu.mp4`,
+  },
+  {
+    id: 'vt-sl-buyer-2',
+    name: 'Rumesh Manawasinghe',
+    company: 'Buyer Testimonial · Intex Sri Lanka',
+    edition: 'Intex Sri Lanka',
+    regionKey: 'SL',
+    videoUrl: `${SL_BUYER_TESTIMONIALS_BASE}/avc_rumesh-manawasinghe.mp4`,
+  },
+  {
+    id: 'vt-sl-buyer-3',
+    name: 'Lucy Merrin',
+    company: 'Buyer Testimonial · Intex Sri Lanka',
+    edition: 'Intex Sri Lanka',
+    regionKey: 'SL',
+    videoUrl: `${SL_BUYER_TESTIMONIALS_BASE}/avc_lucy-merrin.mp4`,
+  },
+  {
+    id: 'vt-sl-buyer-4',
+    name: 'Isabel Bentley',
+    company: 'Buyer Testimonial · Intex Sri Lanka',
+    edition: 'Intex Sri Lanka',
+    regionKey: 'SL',
+    videoUrl: `${SL_BUYER_TESTIMONIALS_BASE}/avc_isabel-bentley.mp4`,
   },
 
   // ── Sri Lanka Editions ──
