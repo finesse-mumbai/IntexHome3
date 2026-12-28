@@ -956,7 +956,7 @@ const EnquiryFormPage: React.FC = () => {
                   <span className="text-sm text-archive-charcoal/90 leading-relaxed">
                     I hereby agree to all the below terms & I have read and acknowledged the{' '}
                     <a
-                      href="https://www.worldexindia.com/privacy-policy.html"
+                      href="/privacy-policy"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-archive-clay font-medium underline hover:text-black transition-colors"

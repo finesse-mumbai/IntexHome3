@@ -1727,7 +1727,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                     <div className="text-xs text-archive-charcoal leading-relaxed font-medium">
                       <span>I hereby agree to all terms & conditions and acknowledge the </span>
                       <a
-                        href="https://www.worldexindia.com/privacy-policy.html"
+                        href="/privacy-policy"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-archive-clay font-bold underline"
