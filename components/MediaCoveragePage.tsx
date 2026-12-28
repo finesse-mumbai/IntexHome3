@@ -94,7 +94,29 @@ const MediaCoveragePage: React.FC = () => {
   }, [filterLocation, filterYear]);
 
   const locations = ['ALL', 'BANGLADESH', 'SRI LANKA'];
-  const years = ['ALL', '2026', '2025', '2024', '2023'];
+
+  const years = useMemo(() => {
+    const source =
+      filterLocation === 'ALL'
+        ? MEDIA_DATA
+        : MEDIA_DATA.filter((item) => item.country.toUpperCase() === filterLocation.toUpperCase());
+    const uniqueYears = Array.from(new Set(source.map((item) => item.year.toString()))).sort(
+      (a, b) => Number(b) - Number(a)
+    );
+    return ['ALL', ...uniqueYears];
+  }, [filterLocation]);
+
+  const handleLocationChange = (loc: string) => {
+    setFilterLocation(loc);
+    if (filterYear !== 'ALL') {
+      const hasYear = MEDIA_DATA.some(
+        (item) =>
+          (loc === 'ALL' || item.country.toUpperCase() === loc.toUpperCase()) &&
+          item.year.toString() === filterYear
+      );
+      if (!hasYear) setFilterYear('ALL');
+    }
+  };
 
   const isDirectVideo = (url: string) => /\.(mp4|webm|ogg)(\?.*)?$/i.test(url);
 
@@ -117,7 +139,7 @@ const MediaCoveragePage: React.FC = () => {
                 {locations.map(loc => (
                   <button
                     key={loc}
-                    onClick={() => setFilterLocation(loc)}
+                    onClick={() => handleLocationChange(loc)}
                     className={`px-8 py-3 text-[14px] font-black tracking-widest border rounded-xl transition-all ${filterLocation === loc ? 'bg-archive-charcoal text-white border-archive-charcoal' : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-white'}`}
                   >
                     {loc}
