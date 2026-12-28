@@ -101,7 +101,7 @@ const NAV_ITEMS = [
       { label: "Show Info Kit", link: "/info-kit", icon: FolderDown },
       { label: "Show Brochure", link: "/show-brochure", icon: BookOpen },
       { label: "Factsheet", link: "/factsheet", icon: FileSpreadsheet },
-      // { label: "Branding Opportunities", link: "/branding-opportunities", icon: Target },
+      { label: "Branding Opportunities", link: "/branding-opportunities", icon: Target },
       { label: "Media Coverage Report", link: "/media-coverage-report", icon: BarChart3 },
       { label: "FAQ - Exhibitors | Buyers", link: "/faq", icon: HelpCircle },
     ],
