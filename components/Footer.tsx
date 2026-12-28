@@ -75,12 +75,12 @@ const Footer: React.FC = () => {
             loop
             playsInline
             preload="none"
-            className="absolute inset-0 h-full w-full object-cover opacity-55"
+            className="absolute inset-0 h-full w-full object-cover contrast-125"
           >
             <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
           </video>
         )}
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 px-4">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black mix-blend-multiply px-4">
           <motion.h1
             initial={{ letterSpacing: '0.8em', opacity: 0 }}
             whileInView={{ letterSpacing: '0.05em', opacity: 1 }}
