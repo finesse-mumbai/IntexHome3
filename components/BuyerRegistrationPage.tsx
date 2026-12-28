@@ -908,8 +908,8 @@ export const BuyerRegistrationPage: React.FC = () => {
                         className="accent-archive-clay"
                       />
                     </div>
-                    <span className="text-xs font-bold text-archive-clay mt-2">JICC, Jakarta</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">11-12-13 November, 2027</span>
+                    <span className="text-xs font-bold text-archive-clay mt-2">11-12-13 November 2027</span>
+                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">JICC, Jakarta</span>
                   </label>
 
                   <label
