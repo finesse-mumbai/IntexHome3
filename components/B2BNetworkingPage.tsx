@@ -108,22 +108,19 @@ const B2BNetworkingPage: React.FC = () => {
         {/* PURE IMAGE BOXES */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {visibleImages.map((imgUrl, index) => (
-            <motion.div
+            <div
               key={imgUrl}
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, delay: (index % 6) * 0.04 }}
               onClick={() => setActivePhotoIndex(index)}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-archive-charcoal/10 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer bg-archive-charcoal/5"
+              className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-archive-charcoal/10 shadow-sm hover:shadow-xl transition-shadow duration-300 cursor-pointer bg-archive-charcoal/5"
             >
               <img
                 src={imgUrl}
                 alt={`${activeCategory.title} ${index + 1}`}
                 loading="lazy"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 decoding="async"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
               />
-            </motion.div>
+            </div>
           ))}
         </div>
 

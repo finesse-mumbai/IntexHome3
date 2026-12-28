@@ -1,7 +1,7 @@
-// Photos for "B2B Meetings & Networking Session", hosted on the Intex Sri Lanka site.
+// Photos for "B2B Meetings & Networking Session", served locally from Vercel CDN for instant load.
 // Used by the B2B page (/#b2b-meetings-networking) and the home page schedule card.
 
-const SL_IMG = 'https://sl.intexsouthasia.com/assets/img';
+const SL_IMG = '/assets/intex-srilanka/img';
 
 // 2026 - India - Sri Lanka Textile Trade Forum (photos 1–12; there is no photo 09)
 export const HIGH_COMMISSION_EVENT = ['01', '02', '03', '04', '05', '06', '07', '08', '10', '11', '12', '13'].map(
