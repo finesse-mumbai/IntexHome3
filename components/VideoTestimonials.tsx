@@ -20,7 +20,68 @@ const toTitleCase = (str: string) => {
   );
 };
 
+const BD_BUYER_TESTIMONIALS_BASE =
+  'https://assets.bee2bee.asia/events/isa-bd-2027/buyer-testimonials';
+
 const INITIAL_VIDEO_TESTIMONIALS: VideoTestimonialItem[] = [
+  // ── Bangladesh Buyer Testimonials (S3 isa-bd-2027) ──
+  {
+    id: 'vt-bd-buyer-1',
+    name: 'Jan Russell',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_jan-russell.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-2',
+    name: 'Aditya Puri',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_aditya-puri.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-3',
+    name: 'Md. Janib Ul Haque',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_md-janib-ul-haque.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-4',
+    name: 'Shahul Hameed Mohammed Shakir',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_shahul-hameed-mohammed-shakir.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-5',
+    name: 'Gardin',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_gardin.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-6',
+    name: 'Nafis Habib',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_nafis-habib.mp4`,
+  },
+  {
+    id: 'vt-bd-buyer-7',
+    name: 'Tusar',
+    company: 'Buyer Testimonial · Intex Bangladesh',
+    edition: 'Intex Bangladesh',
+    regionKey: 'BD',
+    videoUrl: `${BD_BUYER_TESTIMONIALS_BASE}/avc_tusar.mp4`,
+  },
+
   // ── Bangladesh Editions ──
   {
     id: 'vt-bd-5',
@@ -414,14 +475,13 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect }) => {
 
 const VideoTestimonials: React.FC = () => {
   const [testimonials, setTestimonials] = useState<VideoTestimonialItem[]>(INITIAL_VIDEO_TESTIMONIALS);
-  const [selectedFilter, setSelectedFilter] = useState<'ALL' | 'SL' | 'BD'>('ALL');
+  const [selectedFilter, setSelectedFilter] = useState<'BD' | 'SL'>('BD');
   const [activeVideo, setActiveVideo] = useState<VideoTestimonialItem | null>(null);
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [showSuccessToast, setShowSuccessToast] = useState(false);
 
   // Filtered testimonials
   const filteredList = useMemo(() => {
-    if (selectedFilter === 'ALL') return testimonials;
     return testimonials.filter((item) => item.regionKey === selectedFilter);
   }, [testimonials, selectedFilter]);
 
@@ -539,14 +599,41 @@ const VideoTestimonials: React.FC = () => {
   return (
     <section className="py-24 md:py-32 bg-[#121111] text-white relative overflow-hidden border-b border-white/10" id="video-testimonials">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-10">
-        {/* Section Header: Minimal & Clean (Title Left, Prev/Next Right) */}
-        <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-6">
+        {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-white leading-none">
             Video <span className="text-archive-clay">Testimonials.</span>
           </h2>
 
-          {/* Slider Prev / Next Controls on Right */}
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center justify-between md:justify-end gap-4 shrink-0">
+            {/* 2-Country Division Filter (Bangladesh | Sri Lanka) */}
+            <div className="inline-flex items-center p-1.5 rounded-2xl bg-white/[0.06] border border-white/10">
+              {(
+                [
+                  { key: 'BD', label: 'Intex Bangladesh' },
+                  { key: 'SL', label: 'Intex Sri Lanka' },
+                ] as const
+              ).map((tab) => {
+                const isActive = selectedFilter === tab.key;
+                return (
+                  <button
+                    key={tab.key}
+                    type="button"
+                    onClick={() => setSelectedFilter(tab.key)}
+                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all ${
+                      isActive
+                        ? 'bg-archive-clay text-white shadow-md'
+                        : 'text-white/65 hover:text-white hover:bg-white/5'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Slider Prev / Next Controls on Right */}
+            <div className="flex items-center gap-3 shrink-0">
             <button
               onClick={slideLeft}
               disabled={!canScrollLeft}
@@ -571,6 +658,7 @@ const VideoTestimonials: React.FC = () => {
             >
               <ArrowRight size={18} />
             </button>
+          </div>
           </div>
         </div>
 
