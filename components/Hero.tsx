@@ -21,7 +21,7 @@ interface HeroEventCard {
 const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   {
     id: 'ex-bg',
-    title: 'INTEX Bangladesh',
+    title: 'Intex Bangladesh',
     date: '22-23-24 June, 2027',
     location: 'Dhaka, Bangladesh',
     venue: 'ICCB, Dhaka',
@@ -31,7 +31,7 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   },
   {
     id: 'ex-sl',
-    title: 'INTEX Sri Lanka',
+    title: 'Intex Sri Lanka',
     date: '4-5-6 August, 2027',
     location: 'Colombo, Sri Lanka',
     venue: 'BMICH, Colombo',
@@ -40,7 +40,7 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
   },
   {
     id: 'ex-id',
-    title: 'INTEX Indonesia',
+    title: 'Intex Indonesia',
     date: '11-12-13 November, 2027',
     location: 'Jakarta, Indonesia',
     venue: 'JICC, Jakarta',
@@ -51,7 +51,7 @@ const SOUTH_ASIA_EVENTS: HeroEventCard[] = [
 
 const ASEAN_EVENT: HeroEventCard = {
   id: 'ex-in',
-  title: 'INTEX India',
+  title: 'Intex India',
   date: 'Dates & Venue Announcing Soon',
   location: '',
   venue: '',
@@ -179,7 +179,7 @@ const Hero: React.FC = () => {
             className="flex flex-col items-center gap-3 sm:gap-4 text-center"
           >
             <h1 className="w-full whitespace-nowrap text-[clamp(2rem,7.5vw,6.5rem)] font-sora font-extrabold tracking-tight leading-none text-archive-clay">
-              INTEX Exhibitions
+              INTEX EXHIBITIONS
             </h1>
             <h2 className="w-full text-[clamp(1.1rem,3.6vw,3rem)] font-sora font-bold tracking-tight leading-tight text-archive-charcoal">
               Across South Asia &amp; ASEAN
