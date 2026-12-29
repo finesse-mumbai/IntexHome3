@@ -58,7 +58,7 @@ export default function IndustryPartnersPage() {
           <div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-[0.85] text-archive-charcoal">
               INDUSTRY <br className="hidden lg:inline" />
-              <span className="text-white">PARTNERS.</span>
+              <span className="text-white">PARTNERS</span>
             </h1>
           </div>
 
@@ -68,8 +68,8 @@ export default function IndustryPartnersPage() {
                 key={event}
                 onClick={() => setActiveEvent(event)}
                 className={`px-8 py-4 text-[14px] font-black tracking-widest transition-all uppercase ${activeEvent === event
-                    ? 'bg-archive-charcoal text-white'
-                    : 'text-archive-charcoal/40 hover:text-archive-charcoal'
+                  ? 'bg-archive-charcoal text-white'
+                  : 'text-archive-charcoal/40 hover:text-archive-charcoal'
                   }`}
               >
                 {event.toUpperCase()}

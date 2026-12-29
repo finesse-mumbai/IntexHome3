@@ -48,7 +48,7 @@ const MediaCoverageReportPage: React.FC = () => {
           <div className="space-y-6">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               COVERAGE <br />
-              <span className="text-white">REPORTS.</span>
+              <span className="text-white">REPORTS</span>
             </h1>
           </div>
 

@@ -203,7 +203,7 @@ const WhatPeopleAreSaying: React.FC = () => {
             </div>
             <h2 className="text-3xl md:text-5xl font-black tracking-tight leading-[0.95] text-archive-charcoal">
               What People Are{' '}
-              <span className="text-archive-clay">Saying.</span>
+              <span className="text-archive-clay">Saying</span>
             </h2>
           </div>
 
@@ -213,11 +213,10 @@ const WhatPeopleAreSaying: React.FC = () => {
                 key={region}
                 type="button"
                 onClick={() => handleRegionChange(region)}
-                className={`px-6 py-2.5 rounded-xl text-xs font-black tracking-wider transition-all ${
-                  activeRegion === region
-                    ? 'bg-archive-charcoal text-white'
-                    : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
-                }`}
+                className={`px-6 py-2.5 rounded-xl text-xs font-black tracking-wider transition-all ${activeRegion === region
+                  ? 'bg-archive-charcoal text-white'
+                  : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
+                  }`}
               >
                 Intex {region}
               </button>
@@ -341,11 +340,10 @@ const WhatPeopleAreSaying: React.FC = () => {
                     type="button"
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`View testimonial ${idx + 1}`}
-                    className={`h-2 rounded-full transition-all duration-300 ${
-                      idx === activeIndex
-                        ? 'w-7 bg-archive-clay'
-                        : 'w-2 bg-archive-charcoal/20 hover:bg-archive-charcoal/40'
-                    }`}
+                    className={`h-2 rounded-full transition-all duration-300 ${idx === activeIndex
+                      ? 'w-7 bg-archive-clay'
+                      : 'w-2 bg-archive-charcoal/20 hover:bg-archive-charcoal/40'
+                      }`}
                   />
                 ))}
               </div>

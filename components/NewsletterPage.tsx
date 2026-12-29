@@ -46,7 +46,7 @@ const NewsletterPage: React.FC = () => {
             </div>
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               NEWSLETTER <br />
-              <span className="text-white">ARCHIVE.</span>
+              <span className="text-white">ARCHIVE</span>
             </h1>
           </div>
 

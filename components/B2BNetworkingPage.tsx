@@ -69,7 +69,7 @@ const B2BNetworkingPage: React.FC = () => {
         {/* CLEAN TITLE */}
         <div className="space-y-6">
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-archive-charcoal leading-none">
-            B2B Meetings & <span className="text-archive-clay">Networking Session.</span>
+            B2B Meetings & <span className="text-archive-clay">Networking Session</span>
           </h1>
 
           {/* 2-CATEGORY FILTER DIVISION */}
@@ -84,11 +84,10 @@ const B2BNetworkingPage: React.FC = () => {
                     setActiveCategoryId(category.id);
                     setActivePhotoIndex(null);
                   }}
-                  className={`px-5 py-3 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all text-left ${
-                    isActive
-                      ? 'bg-archive-charcoal text-white shadow-sm'
-                      : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-archive-cream/50'
-                  }`}
+                  className={`px-5 py-3 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all text-left ${isActive
+                    ? 'bg-archive-charcoal text-white shadow-sm'
+                    : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-archive-cream/50'
+                    }`}
                 >
                   {category.title}
                 </button>

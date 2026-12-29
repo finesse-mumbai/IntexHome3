@@ -197,7 +197,7 @@ const IntexTimesPage: React.FC = () => {
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               INTEX <br />
-              <span className="text-white">TIMES.</span>
+              <span className="text-white">TIMES</span>
             </h1>
             <p className="text-sm md:text-base text-archive-charcoal/70 max-w-2xl font-medium">
               Official daily show bulletins &amp; event previews across Intex Bangladesh and Intex Sri Lanka, organised by edition year and country.
@@ -216,11 +216,10 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={ev}
                     onClick={() => setActiveEvent(ev)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${
-                      activeEvent === ev
+                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${activeEvent === ev
                         ? 'bg-archive-charcoal text-white border-archive-charcoal'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
-                    }`}
+                      }`}
                   >
                     {ev}
                   </button>
@@ -238,11 +237,10 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={yr}
                     onClick={() => setActiveYear(yr)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${
-                      activeYear === yr
+                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${activeYear === yr
                         ? 'bg-archive-clay border-archive-clay text-white'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
-                    }`}
+                      }`}
                   >
                     {yr}
                   </button>

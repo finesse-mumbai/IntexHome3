@@ -138,7 +138,7 @@ const ShowBrochurePage: React.FC = () => {
             </div>
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.88] text-archive-charcoal">
-              SHOW <span className="text-archive-clay">BROCHURES.</span>
+              SHOW <span className="text-archive-clay">BROCHURES</span>
             </h1>
           </div>
 
@@ -159,11 +159,10 @@ const ShowBrochurePage: React.FC = () => {
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: idx * 0.12, ease: [0.16, 1, 0.3, 1] }}
-                className={`relative rounded-[2rem] overflow-hidden ${brochure.gradientClass} text-white p-6 sm:p-8 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.45)] border flex flex-col justify-between gap-7 group transition-all ${
-                  isSelected
-                    ? 'border-archive-clay ring-2 ring-archive-clay/60'
-                    : 'border-white/10'
-                }`}
+                className={`relative rounded-[2rem] overflow-hidden ${brochure.gradientClass} text-white p-6 sm:p-8 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.45)] border flex flex-col justify-between gap-7 group transition-all ${isSelected
+                  ? 'border-archive-clay ring-2 ring-archive-clay/60'
+                  : 'border-white/10'
+                  }`}
               >
                 {/* Ambient Theme Glow */}
                 <div
@@ -320,11 +319,10 @@ const ShowBrochurePage: React.FC = () => {
                         key={b.id}
                         type="button"
                         onClick={() => setActiveBrochure(b)}
-                        className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${
-                          activeBrochure.id === b.id
-                            ? 'bg-archive-clay text-white'
-                            : 'text-white/60 hover:text-white'
-                        }`}
+                        className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${activeBrochure.id === b.id
+                          ? 'bg-archive-clay text-white'
+                          : 'text-white/60 hover:text-white'
+                          }`}
                       >
                         {b.country}
                       </button>
@@ -336,22 +334,20 @@ const ShowBrochurePage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setPdfFitMode('FitH')}
-                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${
-                        pdfFitMode === 'FitH'
-                          ? 'bg-white text-archive-charcoal'
-                          : 'text-white/60 hover:text-white'
-                      }`}
+                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
+                        ? 'bg-white text-archive-charcoal'
+                        : 'text-white/60 hover:text-white'
+                        }`}
                     >
                       Fit Width
                     </button>
                     <button
                       type="button"
                       onClick={() => setPdfFitMode('Fit')}
-                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${
-                        pdfFitMode === 'Fit'
-                          ? 'bg-white text-archive-charcoal'
-                          : 'text-white/60 hover:text-white'
-                      }`}
+                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
+                        ? 'bg-white text-archive-charcoal'
+                        : 'text-white/60 hover:text-white'
+                        }`}
                     >
                       Fit Page
                     </button>

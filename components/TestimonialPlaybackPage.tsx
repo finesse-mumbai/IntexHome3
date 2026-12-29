@@ -51,7 +51,7 @@ const TestimonialPlaybackPage: React.FC = () => {
       <div className="flex items-center justify-between mb-8">
         <div className="space-y-1">
           <h1 className="text-3xl md:text-5xl font-black tracking-tighter uppercase leading-none text-archive-charcoal">
-            Testimonial <span className="text-archive-clay">Records.</span>
+            Testimonial <span className="text-archive-clay">Records</span>
           </h1>
         </div>
       </div>

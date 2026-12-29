@@ -128,7 +128,7 @@ const MediaCoveragePage: React.FC = () => {
           <div className="space-y-6">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               MEDIA <br />
-              <span className="text-white">COVERAGE.</span>
+              <span className="text-white">COVERAGE</span>
             </h1>
           </div>
 
@@ -286,7 +286,7 @@ const MediaCoveragePage: React.FC = () => {
                   />
                 )
               ) : (
-                <img src={selectedMedia.url} className="w-full h-full object-contain" alt={selectedMedia.title}  loading="lazy" decoding="async"/>
+                <img src={selectedMedia.url} className="w-full h-full object-contain" alt={selectedMedia.title} loading="lazy" decoding="async" />
               )}
 
               <div className="absolute -bottom-24 left-0 w-full flex justify-between items-end">

@@ -168,7 +168,7 @@ export default function BlogsPage() {
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               LATEST <br />
-              <span className="text-white">INSIGHTS.</span>
+              <span className="text-white">INSIGHTS</span>
             </h1>
             <p className="text-archive-charcoal/70 text-sm md:text-base max-w-2xl font-medium">
               Stay updated with the latest trends, market reports, and strategic shifts in the South Asian textile and garment landscape.

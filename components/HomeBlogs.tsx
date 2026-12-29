@@ -11,7 +11,7 @@ export default function HomeBlogs() {
         <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
           <div>
             <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
-              Intex <br /> Blogs.
+              Intex <br /><span className="text-archive-clay">Blogs</span>
             </h2>
           </div>
           <Link
@@ -34,7 +34,7 @@ export default function HomeBlogs() {
                   src={blog.image}
                   alt={blog.heading}
                   className="w-full h-full object-cover transition-transform rounded-xl duration-700 group-hover:scale-110"
-                 loading="lazy" decoding="async"/>
+                  loading="lazy" decoding="async" />
               </div>
 
               {/* Content Section - 50% Width */}

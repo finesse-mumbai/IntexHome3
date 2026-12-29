@@ -11,7 +11,7 @@ const BuyerProfilePage: React.FC = () => {
           <div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               Buyer <br className="hidden lg:inline" />
-              <span className="text-white">Profiles.</span>
+              <span className="text-white">Profiles</span>
             </h1>
           </div>
 

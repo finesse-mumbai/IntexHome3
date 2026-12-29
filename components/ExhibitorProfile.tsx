@@ -71,7 +71,7 @@ const ExhibitorProfile: React.FC = () => {
         {/* Section Main Header */}
         <div className="space-y-6">
           <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
-            Upcoming <br /><span className="text-archive-clay">Exhibitions.</span>
+            Upcoming <br /><span className="text-archive-clay">Exhibitions</span>
           </h2>
         </div>
 
@@ -120,7 +120,7 @@ const ExhibitorProfile: React.FC = () => {
                     src={ex.imageUrl}
                     alt={ex.title}
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-all duration-1000 opacity-80 group-hover:opacity-100"
-                   loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async" />
                   <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-archive-charcoal/60 to-transparent opacity-90" />
 
                   {/* Technical Overlay */}
@@ -224,7 +224,7 @@ const ExhibitorProfile: React.FC = () => {
                         src={ex.imageUrl}
                         alt={ex.title}
                         className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-75 group-hover:opacity-90"
-                       loading="lazy" decoding="async"/>
+                        loading="lazy" decoding="async" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#141212] via-[#141212]/60 to-transparent" />
 
                       {/* Content Overlay */}
@@ -280,9 +280,9 @@ const ExhibitorProfile: React.FC = () => {
                     </span>
 
                     <h4 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-black text-white tracking-tight leading-[1.1]">
-                      Where Global Textile Supply Meets{" "}
-                      <span className="text-archive-clay">ASEAN’s Evolving</span>{" "}
-                      <span className="text-white/60">Manufacturing Landscape</span>
+                      WHERE GLOBAL TEXTILE SUPPLY MEETS{" "}
+                      <span className="text-archive-clay">ASEAN’S EVOLVING</span>{" "}
+                      <span className="text-white/60">MANUFACTURING LANDSCAPE</span>
                     </h4>
 
                     <div className="space-y-4 text-xs sm:text-sm md:text-base font-normal text-white/75 leading-relaxed max-w-2xl">

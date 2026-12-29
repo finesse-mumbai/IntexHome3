@@ -24,7 +24,7 @@ const PrivacyPolicyPage: React.FC = () => {
           </button>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.88] text-archive-charcoal">
-            PRIVACY <span className="text-white">POLICY.</span>
+            PRIVACY <span className="text-white">POLICY</span>
           </h1>
         </div>
 

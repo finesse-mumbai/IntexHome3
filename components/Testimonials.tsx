@@ -274,7 +274,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
           className="relative z-10 space-y-4"
         >
           <h2 className="text-2xl md:text-4xl font-black leading-[0.9] text-archive-charcoal">
-            Industry <span className="text-archive-clay">Voice.</span>
+            Industry <span className="text-archive-clay">Voice</span>
           </h2>
         </motion.div>
 

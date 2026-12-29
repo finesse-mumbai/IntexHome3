@@ -43,7 +43,7 @@ const BrandingOpportunitiesPage: React.FC = () => {
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9] text-archive-charcoal">
               BRANDING{' '}
-              <span className="text-archive-clay">OPPORTUNITIES.</span>
+              <span className="text-archive-clay">OPPORTUNITIES</span>
             </h1>
           </div>
 
@@ -93,21 +93,19 @@ const BrandingOpportunitiesPage: React.FC = () => {
               <div className="flex bg-white/5 p-1 rounded-xl border border-white/10">
                 <button
                   onClick={() => setPdfFitMode('FitH')}
-                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${
-                    pdfFitMode === 'FitH'
-                      ? 'bg-white text-archive-charcoal'
-                      : 'text-white/60 hover:text-white'
-                  }`}
+                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
+                    ? 'bg-white text-archive-charcoal'
+                    : 'text-white/60 hover:text-white'
+                    }`}
                 >
                   Fit Width
                 </button>
                 <button
                   onClick={() => setPdfFitMode('Fit')}
-                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${
-                    pdfFitMode === 'Fit'
-                      ? 'bg-white text-archive-charcoal'
-                      : 'text-white/60 hover:text-white'
-                  }`}
+                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
+                    ? 'bg-white text-archive-charcoal'
+                    : 'text-white/60 hover:text-white'
+                    }`}
                 >
                   Fit Page
                 </button>

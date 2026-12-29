@@ -190,7 +190,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
               </span>
             </div>
             <h2 className="text-3xl md:text-4xl font-black text-archive-charcoal uppercase tracking-tight leading-none">
-              Testimonials<span className="text-archive-clay">.</span>
+              Testimonials<span className="text-archive-clay"></span>
             </h2>
           </div>
 
@@ -201,11 +201,10 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 <button
                   key={cat}
                   onClick={() => setFilterCategory(cat)}
-                  className={`px-4 py-2 text-xs font-black tracking-widest uppercase border transition-all ${
-                    filterCategory === cat
-                      ? 'bg-archive-clay border-archive-clay text-white'
-                      : 'bg-white border-archive-charcoal/15 text-archive-charcoal/60 hover:text-archive-charcoal hover:border-archive-charcoal/40'
-                  }`}
+                  className={`px-4 py-2 text-xs font-black tracking-widest uppercase border transition-all ${filterCategory === cat
+                    ? 'bg-archive-clay border-archive-clay text-white'
+                    : 'bg-white border-archive-charcoal/15 text-archive-charcoal/60 hover:text-archive-charcoal hover:border-archive-charcoal/40'
+                    }`}
                 >
                   {cat === 'ALL' ? 'All' : `${cat}s`}
                 </button>
@@ -218,11 +217,10 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 onClick={() => slideBy(-1)}
                 disabled={!canScrollLeft}
                 aria-label="Previous testimonials"
-                className={`w-11 h-11 border flex items-center justify-center transition-all ${
-                  canScrollLeft
-                    ? 'bg-archive-clay border-archive-clay text-white hover:bg-archive-charcoal hover:border-archive-charcoal cursor-pointer'
-                    : 'bg-white border-archive-charcoal/15 text-archive-charcoal/25 cursor-not-allowed'
-                }`}
+                className={`w-11 h-11 border flex items-center justify-center transition-all ${canScrollLeft
+                  ? 'bg-archive-clay border-archive-clay text-white hover:bg-archive-charcoal hover:border-archive-charcoal cursor-pointer'
+                  : 'bg-white border-archive-charcoal/15 text-archive-charcoal/25 cursor-not-allowed'
+                  }`}
               >
                 <ArrowLeft size={16} />
               </button>
@@ -230,11 +228,10 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 onClick={() => slideBy(1)}
                 disabled={!canScrollRight}
                 aria-label="Next testimonials"
-                className={`w-11 h-11 border flex items-center justify-center transition-all ${
-                  canScrollRight
-                    ? 'bg-archive-clay border-archive-clay text-white hover:bg-archive-charcoal hover:border-archive-charcoal cursor-pointer'
-                    : 'bg-white border-archive-charcoal/15 text-archive-charcoal/25 cursor-not-allowed'
-                }`}
+                className={`w-11 h-11 border flex items-center justify-center transition-all ${canScrollRight
+                  ? 'bg-archive-clay border-archive-clay text-white hover:bg-archive-charcoal hover:border-archive-charcoal cursor-pointer'
+                  : 'bg-white border-archive-charcoal/15 text-archive-charcoal/25 cursor-not-allowed'
+                  }`}
               >
                 <ArrowRight size={16} />
               </button>

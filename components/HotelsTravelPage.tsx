@@ -351,7 +351,7 @@ const HotelsTravelPage: React.FC = () => {
           <div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               Hotels & <br className="hidden lg:inline" />
-              <span className="text-white">Travel.</span>
+              <span className="text-white">Travel</span>
             </h1>
           </div>
 
@@ -392,7 +392,7 @@ const HotelsTravelPage: React.FC = () => {
                     src={hotel.image}
                     alt={hotel.name}
                     className="w-full h-full object-cover transition-all duration-[2000ms] group-hover:scale-110 group-hover:brightness-50"
-                   loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async" />
                   <div className="absolute top-4 left-4 bg-white/90 px-3 py-1 flex items-center gap-1 group-hover:bg-archive-clay transition-colors">
                     {renderStars(hotel.star)}
                   </div>

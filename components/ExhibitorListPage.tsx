@@ -45,7 +45,7 @@ const ExhibitorListPage: React.FC = () => {
             </div>
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               Exhibitor <br />
-              <span className="text-white">Lists.</span>
+              <span className="text-white">Lists</span>
             </h1>
           </div>
 

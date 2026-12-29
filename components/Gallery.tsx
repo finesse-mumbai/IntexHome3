@@ -53,7 +53,7 @@ const Gallery: React.FC = () => {
                     src={src}
                     alt=""
                     className="w-full h-full object-cover transition-all duration-700"
-                   loading="lazy" decoding="async"/>
+                    loading="lazy" decoding="async" />
                   <div className={`absolute inset-0 opacity-20 mix-blend-overlay ${i % 3 === 0 ? 'bg-archive-clay' : i % 3 === 1 ? 'bg-blue-900' : 'bg-orange-900'}`} />
                 </div>
               ))}
@@ -75,7 +75,7 @@ const Gallery: React.FC = () => {
             <span className="text-[14px] font-black tracking-[0.5em] uppercase text-archive-clay">Spotlight Archive</span>
           </div>
           <h2 className="text-4xl md:text-8xl font-black tracking-tighter uppercase leading-none text-white">
-            VISUAL <span className="text-white">ARCHIVE.</span>
+            VISUAL <span className="text-white">ARCHIVE</span>
           </h2>
         </div>
 

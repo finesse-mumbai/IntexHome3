@@ -119,8 +119,8 @@ const PressReleasePage: React.FC = () => {
         ? '/assets/intex-srilanka/img/sri-lanka-banner.png'
         : '/assets/intex-srilanka/img/sri-lanka-banner-old.webp'
       : selectedYear === '2026'
-      ? '/assets/intex-bangladesh/img/banner.png'
-      : '/assets/intex-bangladesh/img/Emailer-Banners-3.jpg';
+        ? '/assets/intex-bangladesh/img/banner.png'
+        : '/assets/intex-bangladesh/img/Emailer-Banners-3.jpg';
 
   return (
     <div className="bg-archive-cream text-archive-charcoal min-h-screen pt-32 pb-24 overflow-hidden selection:bg-archive-clay selection:text-white">
@@ -130,7 +130,7 @@ const PressReleasePage: React.FC = () => {
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               PRESS <br />
-              <span className="text-white">RELEASE.</span>
+              <span className="text-white">RELEASE</span>
             </h1>
           </div>
 
@@ -146,11 +146,10 @@ const PressReleasePage: React.FC = () => {
                   key={country}
                   type="button"
                   onClick={() => setSelectedCountry(country)}
-                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${
-                    selectedCountry === country
+                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${selectedCountry === country
                       ? 'bg-archive-charcoal text-white'
                       : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
-                  }`}
+                    }`}
                 >
                   {country}
                 </button>
@@ -167,11 +166,10 @@ const PressReleasePage: React.FC = () => {
                   key={yr}
                   type="button"
                   onClick={() => setSelectedYear(yr)}
-                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${
-                    selectedYear === yr
+                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${selectedYear === yr
                       ? 'bg-archive-clay text-white'
                       : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
-                  }`}
+                    }`}
                 >
                   {yr}
                 </button>

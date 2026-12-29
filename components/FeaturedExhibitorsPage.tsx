@@ -123,7 +123,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
               </div>
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.88] text-archive-charcoal uppercase">
                 Featured <br className="hidden sm:inline" />
-                <span className="text-white">Exhibitors.</span>
+                <span className="text-white">Exhibitors</span>
               </h1>
             </div>
 
@@ -140,19 +140,17 @@ const FeaturedExhibitorsPage: React.FC = () => {
                       setActiveShow(show);
                       setSearchQuery('');
                     }}
-                    className={`px-7 py-3.5 rounded-xl text-left transition-all duration-300 ${
-                      isActive
+                    className={`px-7 py-3.5 rounded-xl text-left transition-all duration-300 ${isActive
                         ? 'bg-archive-charcoal text-white shadow-md'
                         : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-archive-cream/50'
-                    }`}
+                      }`}
                   >
                     <span className="block text-sm font-black uppercase tracking-widest">
                       {meta.label}
                     </span>
                     <span
-                      className={`mt-1 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider ${
-                        isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
-                      }`}
+                      className={`mt-1 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
+                        }`}
                     >
                       <CalendarDays size={12} />
                       {meta.dates}

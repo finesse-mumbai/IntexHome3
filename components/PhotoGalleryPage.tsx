@@ -147,7 +147,7 @@ const PhotoGalleryPage: React.FC = () => {
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black uppercase tracking-tighter leading-[0.85] text-white">
               PHOTO{' '}
-              <span className="text-archive-clay">GALLERY.</span>
+              <span className="text-archive-clay">GALLERY</span>
             </h1>
             <p className="max-w-2xl text-sm md:text-base font-medium leading-relaxed text-white/70">
               Select a country and edition year below to explore event highlights in full resolution.
@@ -161,19 +161,17 @@ const PhotoGalleryPage: React.FC = () => {
               return (
                 <div
                   key={country.event}
-                  className={`rounded-3xl p-6 md:p-8 backdrop-blur-md border transition-all duration-300 ${
-                    isCountryActive
-                      ? 'bg-white/15 border-archive-clay/70 ring-1 ring-archive-clay/40'
-                      : 'bg-white/10 border-white/10 hover:bg-white/[0.13]'
-                  }`}
+                  className={`rounded-3xl p-6 md:p-8 backdrop-blur-md border transition-all duration-300 ${isCountryActive
+                    ? 'bg-white/15 border-archive-clay/70 ring-1 ring-archive-clay/40'
+                    : 'bg-white/10 border-white/10 hover:bg-white/[0.13]'
+                    }`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-white/10">
                     <div className="space-y-1">
                       <div className="flex items-center gap-2.5">
                         <span
-                          className={`w-2 h-2 rounded-full ${
-                            isCountryActive ? 'bg-archive-clay' : 'bg-white/30'
-                          }`}
+                          className={`w-2 h-2 rounded-full ${isCountryActive ? 'bg-archive-clay' : 'bg-white/30'
+                            }`}
                         />
                         <h2 className="text-xl md:text-2xl font-black uppercase tracking-tight text-white">
                           {country.title}
@@ -199,11 +197,10 @@ const PhotoGalleryPage: React.FC = () => {
                             key={`${country.event}-${year}`}
                             type="button"
                             onClick={() => handleSelectEdition(country.event, year)}
-                            className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wider border transition-all duration-200 ${
-                              isActive
-                                ? 'bg-archive-clay border-archive-clay text-white shadow-lg scale-[1.03]'
-                                : 'bg-white/10 border-white/10 text-white/80 hover:bg-white/20 hover:text-white'
-                            }`}
+                            className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wider border transition-all duration-200 ${isActive
+                              ? 'bg-archive-clay border-archive-clay text-white shadow-lg scale-[1.03]'
+                              : 'bg-white/10 border-white/10 text-white/80 hover:bg-white/20 hover:text-white'
+                              }`}
                           >
                             {year}
                           </button>

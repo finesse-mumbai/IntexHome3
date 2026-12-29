@@ -114,7 +114,7 @@ const ExhibitorProfilePage: React.FC = () => {
           <div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               Exhibitor <br className="hidden lg:inline" />
-              <span className="text-white">Profiles.</span>
+              <span className="text-white">Profiles</span>
             </h1>
           </div>
 
@@ -145,7 +145,7 @@ const ExhibitorProfilePage: React.FC = () => {
                   src={cat.imageUrl}
                   alt={cat.title}
                   className="w-full h-full object-cover brightness-50 group-hover:scale-110 group-hover:brightness-[0.3] transition-all duration-[2000ms]"
-                 loading="lazy" decoding="async"/>
+                  loading="lazy" decoding="async" />
                 <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-transparent to-transparent opacity-60"></div>
 
                 {/* Tech Overlays */}

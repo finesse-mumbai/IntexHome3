@@ -17,7 +17,7 @@ const BuyerCategories: React.FC = () => {
               <span className="text-[14px] font-black tracking-[0.5em] text-archive-clay uppercase">Technical Demographics</span>
             </div>
             <h2 className="text-[14px] md:text-4xl font-black tracking-tighter text-archive-charcoal leading-[0.8] uppercase">
-              BUYER <br /><span className="text-outline">PROFILE.</span>
+              BUYER <br /><span className="text-outline">PROFILE</span>
             </h2>
           </div>
           <div className="max-w-md space-y-6">
@@ -139,7 +139,7 @@ const ArchiveCard: React.FC<{ profile: any; index: number }> = ({ profile, index
               src={profile.imageUrl}
               alt={profile.title}
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1500ms]"
-             loading="lazy" decoding="async"/>
+              loading="lazy" decoding="async" />
           </div>
 
           {/* Viewfinder brackets - dotted */}

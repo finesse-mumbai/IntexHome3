@@ -63,7 +63,7 @@ const PromotionActivitiesPage: React.FC = () => {
           <div className="space-y-6">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               Promotion <br />
-              <span>Activities.</span>
+              <span>Activities</span>
             </h1>
           </div>
         </div>

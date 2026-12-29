@@ -434,7 +434,7 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
     if (videoRef.current) {
       const promise = videoRef.current.play();
       if (promise !== undefined) {
-        promise.catch(() => {});
+        promise.catch(() => { });
       }
     }
   };
@@ -470,9 +470,8 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
             onLoadedData={() => setIsLoaded(true)}
             onCanPlay={() => setIsLoaded(true)}
             onSeeked={() => setIsLoaded(true)}
-            className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 pointer-events-none ${
-              isLoaded ? 'opacity-85 group-hover:opacity-100 group-hover:scale-105' : 'opacity-0'
-            }`}
+            className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 pointer-events-none ${isLoaded ? 'opacity-85 group-hover:opacity-100 group-hover:scale-105' : 'opacity-0'
+              }`}
           />
         )}
 
@@ -635,7 +634,7 @@ const VideoTestimonials: React.FC = () => {
         {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-white leading-none">
-            Video <span className="text-archive-clay">Testimonials.</span>
+            Video <span className="text-archive-clay">Testimonials</span>
           </h2>
 
           <div className="flex flex-wrap items-center justify-between md:justify-end gap-4 shrink-0">
@@ -653,11 +652,10 @@ const VideoTestimonials: React.FC = () => {
                     key={tab.key}
                     type="button"
                     onClick={() => setSelectedFilter(tab.key)}
-                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wide transition-all ${
-                      isActive
-                        ? 'bg-archive-clay text-white shadow-md'
-                        : 'text-white/65 hover:text-white hover:bg-white/5'
-                    }`}
+                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wide transition-all ${isActive
+                      ? 'bg-archive-clay text-white shadow-md'
+                      : 'text-white/65 hover:text-white hover:bg-white/5'
+                      }`}
                   >
                     {tab.label}
                   </button>
@@ -667,31 +665,29 @@ const VideoTestimonials: React.FC = () => {
 
             {/* Slider Prev / Next Controls on Right */}
             <div className="flex items-center gap-3 shrink-0">
-            <button
-              onClick={slideLeft}
-              disabled={!canScrollLeft}
-              aria-label="Previous slide"
-              className={`w-11 h-11 md:w-12 md:h-12 rounded-xl border flex items-center justify-center transition-all ${
-                canScrollLeft
+              <button
+                onClick={slideLeft}
+                disabled={!canScrollLeft}
+                aria-label="Previous slide"
+                className={`w-11 h-11 md:w-12 md:h-12 rounded-xl border flex items-center justify-center transition-all ${canScrollLeft
                   ? 'bg-archive-clay border-archive-clay text-white hover:bg-white hover:text-archive-charcoal hover:border-white shadow-lg shadow-archive-clay/30 cursor-pointer active:scale-95'
                   : 'bg-archive-clay/40 border-archive-clay/30 text-white/40 cursor-not-allowed'
-              }`}
-            >
-              <ArrowLeft size={18} />
-            </button>
-            <button
-              onClick={slideRight}
-              disabled={!canScrollRight}
-              aria-label="Next slide"
-              className={`w-11 h-11 md:w-12 md:h-12 rounded-xl border flex items-center justify-center transition-all ${
-                canScrollRight
+                  }`}
+              >
+                <ArrowLeft size={18} />
+              </button>
+              <button
+                onClick={slideRight}
+                disabled={!canScrollRight}
+                aria-label="Next slide"
+                className={`w-11 h-11 md:w-12 md:h-12 rounded-xl border flex items-center justify-center transition-all ${canScrollRight
                   ? 'bg-archive-clay border-archive-clay text-white hover:bg-white hover:text-archive-charcoal hover:border-white shadow-lg shadow-archive-clay/30 cursor-pointer active:scale-95'
                   : 'bg-archive-clay/40 border-archive-clay/30 text-white/40 cursor-not-allowed'
-              }`}
-            >
-              <ArrowRight size={18} />
-            </button>
-          </div>
+                  }`}
+              >
+                <ArrowRight size={18} />
+              </button>
+            </div>
           </div>
         </div>
 

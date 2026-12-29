@@ -359,7 +359,7 @@ const FactsheetPage: React.FC = () => {
           <div className="space-y-4">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               FACT <br />
-              <span className="text-white">SHEETS.</span>
+              <span className="text-white">SHEETS</span>
             </h1>
           </div>
 
@@ -368,8 +368,8 @@ const FactsheetPage: React.FC = () => {
             <button
               onClick={() => setSelectedTab('ALL')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'ALL'
-                  ? 'bg-archive-charcoal text-white shadow-md'
-                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+                ? 'bg-archive-charcoal text-white shadow-md'
+                : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
                 }`}
             >
               All Shows
@@ -377,8 +377,8 @@ const FactsheetPage: React.FC = () => {
             <button
               onClick={() => setSelectedTab('BD')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'BD'
-                  ? 'bg-archive-clay text-white shadow-md'
-                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+                ? 'bg-archive-clay text-white shadow-md'
+                : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
                 }`}
             >
               Bangladesh
@@ -386,8 +386,8 @@ const FactsheetPage: React.FC = () => {
             <button
               onClick={() => setSelectedTab('SL')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'SL'
-                  ? 'bg-archive-clay text-white shadow-md'
-                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+                ? 'bg-archive-clay text-white shadow-md'
+                : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
                 }`}
             >
               Sri Lanka
@@ -395,8 +395,8 @@ const FactsheetPage: React.FC = () => {
             <button
               onClick={() => setSelectedTab('ID')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'ID'
-                  ? 'bg-archive-clay text-white shadow-md'
-                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+                ? 'bg-archive-clay text-white shadow-md'
+                : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
                 }`}
             >
               Indonesia
@@ -404,8 +404,8 @@ const FactsheetPage: React.FC = () => {
             <button
               onClick={() => setSelectedTab('IN')}
               className={`px-6 py-3 text-[12px] font-black tracking-[0.14em] transition-all uppercase ${selectedTab === 'IN'
-                  ? 'bg-archive-clay text-white shadow-md'
-                  : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
+                ? 'bg-archive-clay text-white shadow-md'
+                : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-black/5'
                 }`}
             >
               India

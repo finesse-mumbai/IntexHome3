@@ -316,12 +316,12 @@ const App: React.FC = () => {
         <Hero />
 
         <section className="bg-archive-cream py-32 border-b border-archive-charcoal/10 overflow-hidden" id="about">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-            <div className="lg:col-span-5 space-y-10">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+            <div className="lg:col-span-6 flex flex-col justify-between space-y-8">
               <div className="space-y-2">
                 <span className="text-[14px] font-black tracking-[0.2em] text-archive-clay">About Us</span>
                 <h2 className="text-2xl md:text-4xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
-                  Intex <br /> South Asia.
+                  Intex South Asia
                 </h2>
               </div>
               <div className="space-y-6">
@@ -329,7 +329,7 @@ const App: React.FC = () => {
                   The Premier International Textile Sourcing Shows of South Asia.
                 </h3>
                 <div className="space-y-4">
-                  <p className="text-archive-charcoal text-[14px] leading-relaxed max-w-lg tracking-widest font-medium opacity-80">
+                  <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
                     Since its inception in 2015, Intex has grown into South Asia’s most influential international B2B textile and apparel sourcing platform, with a strong footprint across Sri Lanka, Bangladesh, and India. Designed to connect global suppliers with serious buyers, Intex has consistently enabled high-value sourcing, strategic partnerships, and seamless cross-border trade across the region. Recognized as a trusted industry platform, Intex brings together textile manufacturers, garment producers, sourcing heads, retailers, and global brands under one roof. The show presents a comprehensive showcase of the textile value chain—from yarns, fabrics, denim, trims, and accessories to emerging segments such as MMF (man-made fibres), performance textiles, sportswear, knitwear, and sustainable materials, reflecting the evolving demands of the global market.
                   </p>
                   <AnimatePresence>
@@ -341,10 +341,10 @@ const App: React.FC = () => {
                         transition={{ duration: 0.5, ease: "easeInOut" }}
                         className="overflow-hidden space-y-4"
                       >
-                        <p className="text-archive-charcoal text-[14px] leading-relaxed max-w-lg tracking-widest font-medium opacity-80">
+                        <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
                           Over the years, Intex has facilitated thousands of successful B2B engagements, strengthening regional supply chains and supporting the consistent growth of the apparel and textile industry. With a focused approach to quality exhibitors, verified buyers, and meaningful networking, it has established itself as a preferred destination for sourcing and collaboration.
                         </p>
-                        <p className="text-archive-charcoal text-[14px] leading-relaxed max-w-lg tracking-widest font-medium opacity-80">
+                        <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
                           As South Asia continues to play a pivotal role in global textile manufacturing, Intex stands at the forefront—bridging markets, build trust, and shaping the future of textile and apparel sourcing.
                         </p>
                       </motion.div>
@@ -363,13 +363,19 @@ const App: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-7 relative flex justify-end">
-              <div className="relative w-full max-w-[600px] flex justify-end">
-                <div className="w-[80%] aspect-[3/4] border border-orange-100 overflow-hidden bg-archive-charcoal/5 p-2">
-                  <img src="/assets/intex collage.jpg.jpeg" alt="Intex Exhibition Highlights" loading="lazy" decoding="async" className="w-full h-full object-cover mix-blend-multiply" />
-                </div>
-                <div className="absolute top-1/4 -left-12 w-[60%] aspect-square border border-orange-300 bg-archive-cream overflow-hidden z-10 p-2">
-                  <img src="/assets/squareImage.jpg.jpeg" alt="Intex Textile Showcase" loading="lazy" decoding="async" className="w-full h-full object-cover mix-blend-multiply" />
+            <div className="lg:col-span-6 relative flex">
+              <div className="relative w-full h-full min-h-[320px] lg:min-h-0 rounded-3xl overflow-hidden border border-archive-charcoal/15 bg-archive-charcoal p-2.5 shadow-2xl flex">
+                <div className="relative w-full h-full aspect-video lg:aspect-auto rounded-2xl overflow-hidden bg-black">
+                  <video
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    preload="metadata"
+                    className="w-full h-full object-cover"
+                  >
+                    <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
+                  </video>
                 </div>
               </div>
             </div>

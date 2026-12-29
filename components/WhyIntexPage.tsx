@@ -114,8 +114,8 @@ const WhyIntexPage: React.FC = () => {
         <div className="flex">
           <div className="space-y-6">
             <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
-              Why <span>Intex</span> <br />
-              <span className="text-white">South Asia.</span>
+              Why <br />
+              <span className="text-white">Intex South Asia</span>
             </h1>
           </div>
         </div>

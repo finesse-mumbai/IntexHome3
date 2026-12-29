@@ -155,7 +155,7 @@ const Schedule: React.FC = () => {
         {/* FULL WIDTH SECTION HEADER */}
         <div className="pb-6 border-b border-archive-charcoal/15">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-archive-charcoal tracking-tight leading-[0.95]">
-            Events & <span className="text-archive-clay">Program.</span>
+            Events & <span className="text-archive-clay">Program</span>
           </h2>
         </div>
 
@@ -181,7 +181,7 @@ const Schedule: React.FC = () => {
                         src={event.logo}
                         alt="Logo"
                         className="max-h-full max-w-full object-contain"
-                       loading="lazy" decoding="async"/>
+                        loading="lazy" decoding="async" />
                     </div>
                   )}
                   <h3
