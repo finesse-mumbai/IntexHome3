@@ -154,7 +154,7 @@ const Schedule: React.FC = () => {
 
         {/* FULL WIDTH SECTION HEADER */}
         <div className="pb-6 border-b border-archive-charcoal/15">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-archive-charcoal tracking-tight leading-[0.95] uppercase">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-archive-charcoal tracking-tight leading-[0.95]">
             Events & <span className="text-archive-clay">Program.</span>
           </h2>
         </div>
@@ -190,7 +190,7 @@ const Schedule: React.FC = () => {
                       else if (event.id === 'u2') navigateTo('#ibf-seminar-series');
                       else navigateTo('#b2b-meetings-networking');
                     }}
-                    className="text-xl sm:text-2xl md:text-3xl font-black text-archive-charcoal group-hover:text-archive-clay transition-colors leading-tight uppercase tracking-tight flex-1 cursor-pointer"
+                    className="text-xl sm:text-2xl md:text-3xl font-black text-archive-charcoal group-hover:text-archive-clay transition-colors leading-tight tracking-tight flex-1 cursor-pointer"
                   >
                     {event.title}
                   </h3>
@@ -204,7 +204,7 @@ const Schedule: React.FC = () => {
                       else if (event.id === 'u2') navigateTo('#ibf-seminar-series');
                       else navigateTo('#b2b-meetings-networking');
                     }}
-                    className="px-6 py-3 bg-archive-charcoal hover:bg-archive-clay text-white text-xs font-bold uppercase tracking-wider rounded-xl transition-colors flex items-center gap-2 group/btn shadow-sm"
+                    className="px-6 py-3 bg-archive-charcoal hover:bg-archive-clay text-white text-xs font-bold tracking-wide rounded-xl transition-colors flex items-center gap-2 group/btn shadow-sm"
                   >
                     <span>View Detail</span>
                     <ArrowUpRight size={14} className="text-white/70 group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
@@ -223,10 +223,10 @@ const Schedule: React.FC = () => {
         {/* FULL WIDTH BRANDING OPPORTUNITIES BANNER */}
         <div className="p-8 sm:p-10 bg-archive-charcoal rounded-3xl text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl border border-white/5">
           <div className="space-y-2 max-w-2xl">
-            <span className="text-[11px] font-mono tracking-widest text-archive-clay uppercase block">
+            <span className="text-[12px] font-mono tracking-wider text-archive-clay block">
               Sponsorship & Partnerships
             </span>
-            <h4 className="text-lg sm:text-xl font-bold tracking-wider uppercase">
+            <h4 className="text-lg sm:text-xl font-bold tracking-wide">
               Branding Opportunities
             </h4>
             <p className="text-xs sm:text-sm text-white/60 leading-relaxed">
@@ -235,7 +235,7 @@ const Schedule: React.FC = () => {
           </div>
           <button
             onClick={() => navigateTo('#branding-opportunities')}
-            className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-bold uppercase tracking-wider rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
+            className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-bold tracking-wide rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
           >
             Enquire Now
           </button>

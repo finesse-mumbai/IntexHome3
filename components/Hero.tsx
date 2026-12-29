@@ -79,7 +79,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
       <div className="space-y-3.5">
         <div className="flex items-center justify-end gap-2">
           {ev.featured ? (
-            <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-[10px] font-black uppercase tracking-wider transition-colors">
+            <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-[10px] font-black tracking-wide transition-colors">
               <span className="relative flex w-1.5 h-1.5">
                 <span className="absolute inset-0 rounded-full bg-archive-clay group-hover:bg-white animate-ping" />
                 <span className="relative w-1.5 h-1.5 rounded-full bg-archive-clay group-hover:bg-white" />
@@ -112,7 +112,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
             </div>
           )}
           {days !== null && (
-            <div className={`pt-1 text-[11px] font-black uppercase tracking-wider ${dark ? 'text-white/80' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
+            <div className={`pt-1 text-[11px] font-black tracking-wide ${dark ? 'text-white/80' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
               Starts in <span className="tabular-nums">{days}</span> days
             </div>
           )}
@@ -124,7 +124,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
             e.stopPropagation();
             onOpen(ev.route);
           }}
-          className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider transition-colors ${ev.featured
+          className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold tracking-wide transition-colors ${ev.featured
             ? 'bg-archive-clay text-white group-hover:bg-white group-hover:text-archive-charcoal'
             : dark
               ? 'bg-white text-archive-charcoal group-hover:bg-archive-clay group-hover:text-white'
@@ -179,7 +179,7 @@ const Hero: React.FC = () => {
             className="flex flex-col items-center gap-3 sm:gap-4 text-center"
           >
             <h1 className="w-full whitespace-nowrap text-[clamp(2rem,7.5vw,6.5rem)] font-sora font-extrabold tracking-tight leading-none text-archive-clay">
-              INTEX EXHIBITIONS
+              Intex Exhibitions
             </h1>
             <h2 className="w-full text-[clamp(1.1rem,3.6vw,3rem)] font-sora font-bold tracking-tight leading-tight text-archive-charcoal">
               Across South Asia &amp; ASEAN
@@ -201,7 +201,7 @@ const Hero: React.FC = () => {
               <button
                 type="button"
                 onClick={() => go('/buyer-registration')}
-                className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-archive-clay hover:bg-archive-charcoal text-white text-xs sm:text-sm font-black uppercase tracking-wider shadow-[0_10px_30px_-10px_rgba(238,117,57,0.8)] transition-colors"
+                className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-archive-clay hover:bg-archive-charcoal text-white text-xs sm:text-sm font-black tracking-wide shadow-[0_10px_30px_-10px_rgba(238,117,57,0.8)] transition-colors"
               >
                 Register as Buyer
                 <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
@@ -209,7 +209,7 @@ const Hero: React.FC = () => {
               <button
                 type="button"
                 onClick={() => go('/enquiry-form')}
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-archive-charcoal text-archive-charcoal hover:bg-archive-charcoal hover:text-white text-xs sm:text-sm font-black uppercase tracking-wider transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-archive-charcoal text-archive-charcoal hover:bg-archive-charcoal hover:text-white text-xs sm:text-sm font-black tracking-wide transition-colors"
               >
                 Exhibitor Enquiry
               </button>

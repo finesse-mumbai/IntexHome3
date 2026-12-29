@@ -10,13 +10,13 @@ export default function HomeBlogs() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 p-2">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
           <div>
-            <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal uppercase">
+            <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
               Intex <br /> Blogs.
             </h2>
           </div>
           <Link
             to="/blogs"
-            className="px-8 py-4 bg-archive-charcoal text-archive-cream font-black text-[14px] tracking-[0.4em] hover:bg-archive-clay transition-all uppercase whitespace-nowrap"
+            className="px-8 py-4 bg-archive-charcoal text-archive-cream font-black text-[14px] tracking-wider hover:bg-archive-clay transition-all whitespace-nowrap"
           >
             Read All Blogs
           </Link>

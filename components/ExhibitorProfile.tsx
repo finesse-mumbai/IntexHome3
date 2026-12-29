@@ -70,7 +70,7 @@ const ExhibitorProfile: React.FC = () => {
 
         {/* Section Main Header */}
         <div className="space-y-6">
-          <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal uppercase">
+          <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
             Upcoming <br /><span className="text-archive-clay">Exhibitions.</span>
           </h2>
         </div>
@@ -79,7 +79,7 @@ const ExhibitorProfile: React.FC = () => {
         <div className="space-y-8">
           {/* Subheader - Connected & Full Box Width */}
           <div className="w-full border-b-2 border-archive-charcoal/15 pb-4">
-            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight uppercase leading-none lg:leading-[0.85] text-archive-charcoal">
+            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight leading-none lg:leading-[0.85] text-archive-charcoal">
               Intex South Asia
             </h3>
           </div>
@@ -139,14 +139,14 @@ const ExhibitorProfile: React.FC = () => {
 
                         <div className="space-y-3">
                           <div className="flex flex-col">
-                            <span className="text-[14px] font-bold text-white/40 tracking-widest uppercase">Event Date</span>
-                            <span className="text-[14px] font-black text-white tracking-wider uppercase">{ex.date}</span>
+                            <span className="text-[14px] font-bold text-white/40 tracking-wide">Event Date</span>
+                            <span className="text-[14px] font-black text-white tracking-wide">{ex.date}</span>
                           </div>
                           <div className="flex flex-col">
-                            <span className="text-[14px] font-bold text-white/40 tracking-widest uppercase">Event Venue</span>
+                            <span className="text-[14px] font-bold text-white/40 tracking-wide">Event Venue</span>
                             <div className="flex items-center gap-2">
                               <MapPin size={12} className="text-archive-clay" />
-                              <span className="text-[14px] font-black text-white tracking-wider uppercase">{ex.location}</span>
+                              <span className="text-[14px] font-black text-white tracking-wide">{ex.location}</span>
                             </div>
                           </div>
                         </div>
@@ -157,9 +157,9 @@ const ExhibitorProfile: React.FC = () => {
                           navigate(`/#event/${ex.id}`);
                           window.scrollTo(0, 0);
                         }}
-                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-[12px] font-black tracking-[0.2em] transition-all flex items-center justify-center gap-2 rounded uppercase group/btn shadow-md"
+                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-[13px] font-black tracking-wider transition-all flex items-center justify-center gap-2 rounded group/btn shadow-md"
                       >
-                        <span>VIEW DETAILS</span>
+                        <span>View Details</span>
                         <ArrowUpRight size={14} className="text-archive-clay group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-all" />
                       </button>
                     </div>
@@ -177,8 +177,8 @@ const ExhibitorProfile: React.FC = () => {
         <div className="space-y-8 pt-8">
           {/* Subheader - Connected & Full Box Width */}
           <div className="w-full border-b-2 border-archive-charcoal/15 pb-4">
-            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight uppercase leading-none lg:leading-[0.85] text-archive-charcoal">
-              Intex ASEAN <span className="text-archive-clay">· NEW REGION · GLOBAL EXPANSION</span>
+            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight leading-none lg:leading-[0.85] text-archive-charcoal">
+              Intex ASEAN <span className="text-archive-clay">· New Region · Global Expansion</span>
             </h3>
           </div>
 
@@ -230,27 +230,27 @@ const ExhibitorProfile: React.FC = () => {
                       {/* Content Overlay */}
                       <div className="absolute inset-0 p-8 flex flex-col justify-between">
                         <div className="flex items-center justify-end">
-                          <span className="text-xs font-mono text-white/50 tracking-widest uppercase">
-                            01 // NEW SHOW
+                          <span className="text-xs font-mono text-white/50 tracking-wider">
+                            01 // New Show
                           </span>
                         </div>
 
                         <div className="space-y-6">
                           <div className="space-y-3">
-                            <h4 className="text-3xl md:text-4xl font-black text-white leading-tight uppercase tracking-tight">
+                            <h4 className="text-3xl md:text-4xl font-black text-white leading-tight tracking-tight">
                               {ex.title}
                             </h4>
 
                             <div className="flex items-center gap-6 pt-1 text-xs font-medium text-white/70">
                               <div>
-                                <span className="text-white/40 block text-[10px] uppercase tracking-wider font-bold">Venue</span>
+                                <span className="text-white/40 block text-[11px] tracking-wide font-bold">Venue</span>
                                 <span className="font-bold text-white flex items-center gap-1">
                                   <MapPin size={12} className="text-archive-clay" /> {ex.location}
                                 </span>
                               </div>
                               <div className="w-[1px] h-6 bg-white/15" />
                               <div>
-                                <span className="text-white/40 block text-[10px] uppercase tracking-wider font-bold">Date</span>
+                                <span className="text-white/40 block text-[11px] tracking-wide font-bold">Date</span>
                                 <span className="font-bold text-archive-clay">{ex.date}</span>
                               </div>
                             </div>
@@ -261,9 +261,9 @@ const ExhibitorProfile: React.FC = () => {
                               navigate(`/#event/${ex.id}`);
                               window.scrollTo(0, 0);
                             }}
-                            className="w-full py-3.5 px-6 bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white transition-all duration-300 font-bold text-xs uppercase tracking-[0.25em] rounded flex items-center justify-between group/btn"
+                            className="w-full py-3.5 px-6 bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white transition-all duration-300 font-bold text-xs tracking-wider rounded flex items-center justify-between group/btn"
                           >
-                            <span>VIEW DETAILS</span>
+                            <span>View Details</span>
                             <ArrowUpRight size={16} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                           </button>
                         </div>
@@ -275,11 +275,11 @@ const ExhibitorProfile: React.FC = () => {
                 {/* Right Column: Clean Premium Expansion Overview */}
                 <div className="lg:col-span-7 flex flex-col justify-between space-y-8 py-2">
                   <div className="space-y-6">
-                    <span className="text-xs font-mono font-bold text-archive-clay uppercase tracking-[0.35em] block">
-                      THE ASEAN OPPORTUNITY
+                    <span className="text-xs font-mono font-bold text-archive-clay tracking-[0.2em] block">
+                      The ASEAN Opportunity
                     </span>
 
-                    <h4 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-black text-white uppercase tracking-tight leading-[1.1]">
+                    <h4 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-black text-white tracking-tight leading-[1.1]">
                       Where Global Textile Supply Meets{" "}
                       <span className="text-archive-clay">ASEAN’s Evolving</span>{" "}
                       <span className="text-white/60">Manufacturing Landscape</span>
@@ -298,10 +298,10 @@ const ExhibitorProfile: React.FC = () => {
                   {/* Action Links */}
                   <div className="pt-4 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-6 border-t border-white/10">
                     <div className="space-y-0.5">
-                      <span className="text-[10px] font-mono font-bold text-white/40 uppercase tracking-widest">
+                      <span className="text-[11px] font-mono font-bold text-white/40 tracking-wider">
                         Opportunities
                       </span>
-                      <p className="text-sm font-bold text-white tracking-wide uppercase">
+                      <p className="text-sm font-bold text-white tracking-wide">
                         Join Upcoming Editions
                       </p>
                     </div>

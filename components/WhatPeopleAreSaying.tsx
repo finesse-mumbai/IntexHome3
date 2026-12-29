@@ -197,13 +197,13 @@ const WhatPeopleAreSaying: React.FC = () => {
           <div className="space-y-3">
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-archive-clay" />
-              <span className="text-xs font-black tracking-[0.35em] text-archive-clay uppercase">
+              <span className="text-xs font-black tracking-[0.2em] text-archive-clay">
                 Dignitaries &amp; Industry Leaders
               </span>
             </div>
-            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight leading-[0.95] text-archive-charcoal">
-              WHAT PEOPLE ARE{' '}
-              <span className="text-archive-clay">SAYING.</span>
+            <h2 className="text-3xl md:text-5xl font-black tracking-tight leading-[0.95] text-archive-charcoal">
+              What People Are{' '}
+              <span className="text-archive-clay">Saying.</span>
             </h2>
           </div>
 
@@ -213,7 +213,7 @@ const WhatPeopleAreSaying: React.FC = () => {
                 key={region}
                 type="button"
                 onClick={() => handleRegionChange(region)}
-                className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.18em] transition-all ${
+                className={`px-6 py-2.5 rounded-xl text-xs font-black tracking-wider transition-all ${
                   activeRegion === region
                     ? 'bg-archive-charcoal text-white'
                     : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
@@ -266,14 +266,14 @@ const WhatPeopleAreSaying: React.FC = () => {
                   {/* Bottom Title Strip */}
                   <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4">
                     <div className="space-y-1">
-                      <span className="inline-block text-[10px] font-black uppercase tracking-[0.25em] text-archive-clay">
+                      <span className="inline-block text-[11px] font-black tracking-wider text-archive-clay">
                         {video.subtitle}
                       </span>
-                      <p className="text-sm sm:text-base font-black uppercase tracking-wide text-white">
+                      <p className="text-sm sm:text-base font-black tracking-wide text-white">
                         Intex {activeRegion} Testimonial Film
                       </p>
                     </div>
-                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[10px] font-black uppercase tracking-widest text-white">
+                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[11px] font-black tracking-wider text-white">
                       Watch Video
                     </span>
                   </div>

@@ -34,11 +34,11 @@ const SpecimenPanel = memo(({
       <div className="space-y-1">
         <div className="flex items-center gap-3">
           <Hash size={14} className="text-archive-clay" />
-          <span className={`text-[14px] font-black tracking-[0.5em] uppercase ${isDark ? 'text-white/40' : 'text-archive-charcoal/60'}`}>{label} </span>
+          <span className={`text-[14px] font-black tracking-[0.2em] ${isDark ? 'text-white/40' : 'text-archive-charcoal/60'}`}>{label} </span>
         </div>
       </div>
       <div className="flex flex-col items-end gap-2">
-        <span className={`text-[14px] font-mono uppercase tracking-[0.3em] border px-4 py-2.5 rounded-none font-bold transition-all duration-500 ${isDark ? 'bg-[#EE7539] text-white border-transparent shadow-[0_0_15px_rgba(238,117,57,0.3)]' : 'bg-archive-charcoal text-white border-archive-charcoal'}`}>
+        <span className={`text-[14px] font-mono tracking-wider border px-4 py-2.5 rounded-none font-bold transition-all duration-500 ${isDark ? 'bg-[#EE7539] text-white border-transparent shadow-[0_0_15px_rgba(238,117,57,0.3)]' : 'bg-archive-charcoal text-white border-archive-charcoal'}`}>
           {testimonial.type}
         </span>
       </div>
@@ -73,14 +73,14 @@ const SpecimenPanel = memo(({
             </div>
 
             <div className="space-y-4 pt-2">
-              <h4 className={`text-2xl md:text-3xl font-black uppercase tracking-tight leading-[0.85] ${isDark ? 'text-white' : 'text-archive-charcoal'}`}>
+              <h4 className={`text-2xl md:text-3xl font-black tracking-tight leading-[0.95] ${isDark ? 'text-white' : 'text-archive-charcoal'}`}>
                 {testimonial.author}
               </h4>
               <div className="flex flex-col gap-3">
-                <span className="text-[14px] font-black tracking-[0.4em] uppercase text-archive-clay">
+                <span className="text-[14px] font-black tracking-wider text-archive-clay">
                   {testimonial.role}
                 </span>
-                <span className={`text-[14px] font-bold tracking-[0.25em] uppercase leading-relaxed max-w-[200px] ${isDark ? 'text-white/40' : 'text-archive-charcoal/50'}`}>
+                <span className={`text-[14px] font-bold tracking-wide leading-relaxed max-w-[200px] ${isDark ? 'text-white/40' : 'text-archive-charcoal/50'}`}>
                   {testimonial.company}
                 </span>
               </div>
@@ -273,7 +273,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
           viewport={{ once: true }}
           className="relative z-10 space-y-4"
         >
-          <h2 className="text-2xl md:text-4xl font-black uppercase leading-[0.9] text-archive-charcoal">
+          <h2 className="text-2xl md:text-4xl font-black leading-[0.9] text-archive-charcoal">
             Industry <span className="text-archive-clay">Voice.</span>
           </h2>
         </motion.div>
@@ -292,7 +292,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
             testimonial={exhibitors[exhibitorActive] || exhibitors[0]}
             onNext={handleNextExhibitor}
             onPrev={handlePrevExhibitor}
-            label="EXHIBITOR"
+            label="Exhibitor"
             index={exhibitorActive}
             isDark={true}
           />
@@ -305,7 +305,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
             testimonial={buyers[buyerActive] || buyers[0]}
             onNext={handleNextBuyer}
             onPrev={handlePrevBuyer}
-            label="BUYER"
+            label="Buyer"
             index={buyerActive}
             isDark={false}
           />

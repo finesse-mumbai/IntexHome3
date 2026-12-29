@@ -107,7 +107,7 @@ const VideoShowcase: React.FC = () => {
 
                         {/* Title Overlay in Modal */}
                         <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/80 to-transparent pointer-events-none hidden md:block">
-                            <h3 className="text-xl font-black text-white uppercase tracking-widest">{currentVideo.title}</h3>
+                            <h3 className="text-xl font-black text-white tracking-wide">{currentVideo.title}</h3>
                         </div>
                     </motion.div>
                 </div>
@@ -121,7 +121,7 @@ const VideoShowcase: React.FC = () => {
             <div className="max-w-[1440px] mx-auto px-6 md:px-12 mb-16 relative z-10">
                 <div className="flex flex-col lg:flex-row justify-between items-end gap-12">
                     <div className="space-y-6">
-                        <h2 className="text-2xl md:text-4xl font-black uppercase text-archive-charcoal leading-[0.9]">
+                        <h2 className="text-2xl md:text-4xl font-black text-archive-charcoal leading-[0.9]">
                             Latest Show <br /> <span className="text-archive-clay">Highlights.</span>
                         </h2>
                     </div>
@@ -129,7 +129,7 @@ const VideoShowcase: React.FC = () => {
                     <div className="flex flex-col items-start lg:items-end gap-5 max-w-sm text-left lg:text-right py-2">
                         <button
                             onClick={() => navigate('/post-show-video')}
-                            className="group flex items-center gap-3 px-6 py-3 border border-archive-clay text-archive-clay text-[14px] font-black tracking-widest uppercase hover:bg-archive-clay hover:text-white transition-all duration-300"
+                            className="group flex items-center gap-3 px-6 py-3 border border-archive-clay text-archive-clay text-[14px] font-black tracking-wider hover:bg-archive-clay hover:text-white transition-all duration-300"
                         >
                             View All Highlights
                             <span className="group-hover:translate-x-1 transition-transform inline-block">→</span>
@@ -182,7 +182,7 @@ const VideoShowcase: React.FC = () => {
                             </div>
 
                             <div className="mt-4 space-y-1">
-                                <h4 className="text-[14px] font-black uppercase text-archive-charcoal group-hover:text-archive-clay transition-colors">
+                                <h4 className="text-[14px] font-black text-archive-charcoal group-hover:text-archive-clay transition-colors">
                                     {video.title}
                                 </h4>
                             </div>

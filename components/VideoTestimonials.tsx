@@ -634,7 +634,7 @@ const VideoTestimonials: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-10">
         {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
-          <h2 className="text-2xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-white leading-none">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-white leading-none">
             Video <span className="text-archive-clay">Testimonials.</span>
           </h2>
 
@@ -653,7 +653,7 @@ const VideoTestimonials: React.FC = () => {
                     key={tab.key}
                     type="button"
                     onClick={() => setSelectedFilter(tab.key)}
-                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all ${
+                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wide transition-all ${
                       isActive
                         ? 'bg-archive-clay text-white shadow-md'
                         : 'text-white/65 hover:text-white hover:bg-white/5'

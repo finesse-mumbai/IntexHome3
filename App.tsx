@@ -319,14 +319,14 @@ const App: React.FC = () => {
           <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
             <div className="lg:col-span-5 space-y-10">
               <div className="space-y-2">
-                <span className="text-[14px] font-black tracking-[0.5em] text-archive-clay uppercase">About Us</span>
-                <h2 className="text-2xl md:text-4xl font-black tracking-tighter leading-[0.9] text-archive-charcoal uppercase">
+                <span className="text-[14px] font-black tracking-[0.2em] text-archive-clay">About Us</span>
+                <h2 className="text-2xl md:text-4xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
                   Intex <br /> South Asia.
                 </h2>
               </div>
               <div className="space-y-6">
                 <h3 className="text-xl font-black leading-tight text-archive-charcoal">
-                  THE PREMIER INTERNATIONAL TEXTILE SOURCING SHOWS OF SOUTH ASIA.
+                  The Premier International Textile Sourcing Shows of South Asia.
                 </h3>
                 <div className="space-y-4">
                   <p className="text-archive-charcoal text-[14px] leading-relaxed max-w-lg tracking-widest font-medium opacity-80">
@@ -352,13 +352,13 @@ const App: React.FC = () => {
                   </AnimatePresence>
                   <button
                     onClick={() => setIsAboutExpanded(!isAboutExpanded)}
-                    className="text-[14px] font-black tracking-[0.2em] text-archive-clay uppercase hover:underline block"
+                    className="text-[14px] font-black tracking-wider text-archive-clay hover:underline block"
                   >
                     {isAboutExpanded ? 'Read Less' : 'Read Full'}
                   </button>
                 </div>
-                <Link to="/post-show-reports" className="inline-block px-10 py-5 bg-archive-clay text-archive-cream font-black text-[14px] tracking-[0.4em] hover:bg-archive-charcoal hover:text-archive-cream transition-all uppercase">
-                  VIEW REPORTS
+                <Link to="/post-show-reports" className="inline-block px-10 py-5 bg-archive-clay text-archive-cream font-black text-[14px] tracking-wider hover:bg-archive-charcoal hover:text-archive-cream transition-all">
+                  View Reports
                 </Link>
               </div>
             </div>

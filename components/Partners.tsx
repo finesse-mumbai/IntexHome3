@@ -28,8 +28,8 @@ const Partners: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-12 mb-12 relative z-10">
         <div className="flex flex-col lg:flex-row justify-between items-end gap-12">
           <div className="space-y-6">
-            <h2 className="text-2xl md:text-4xl font-black uppercase text-archive-charcoal leading-[0.9]">
-              PARTNERSHIP <br /> <span className="text-archive-clay">NETWORK.</span>
+            <h2 className="text-2xl md:text-4xl font-black text-archive-charcoal leading-[0.9]">
+              Partnership <br /> <span className="text-archive-clay">Network.</span>
             </h2>
           </div>
         </div>

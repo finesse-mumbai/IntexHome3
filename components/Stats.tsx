@@ -3,11 +3,11 @@ import { motion } from 'framer-motion';
 import { Archive, Users, Globe, ShoppingBag, MapPin } from 'lucide-react';
 
 const statsData = [
-  { icon: Archive, value: '19', label: 'EDITIONS', desc: 'SUCCESSFULLY COMPLETED' },
-  { icon: Users, value: '3,500+', label: 'EXHIBITORS', desc: 'GLOBAL MANUFACTURERS' },
-  { icon: MapPin, value: '20+', label: 'EXHIBITING COUNTRIES', desc: 'INTERNATIONAL PAVILIONS' },
-  { icon: ShoppingBag, value: '75,000+', label: 'BUYERS', desc: 'QUALIFIED TRADE VISITORS' },
-  { icon: Globe, value: '45+', label: 'BUYING COUNTRIES', desc: 'SOURCING WORLDWIDE' },
+  { icon: Archive, value: '19', label: 'Editions', desc: 'Successfully Completed' },
+  { icon: Users, value: '3,500+', label: 'Exhibitors', desc: 'Global Manufacturers' },
+  { icon: MapPin, value: '20+', label: 'Exhibiting Countries', desc: 'International Pavilions' },
+  { icon: ShoppingBag, value: '75,000+', label: 'Buyers', desc: 'Qualified Trade Visitors' },
+  { icon: Globe, value: '45+', label: 'Buying Countries', desc: 'Sourcing Worldwide' },
 ];
 
 const Stats: React.FC = () => {
@@ -27,7 +27,7 @@ const Stats: React.FC = () => {
             >
               <stat.icon size={32} strokeWidth={1} className="mb-6 text-archive-clay opacity-60 group-hover:opacity-100" />
               <h3 className="text-3xl md:text-4xl xl:text-5xl font-black leading-none text-archive-charcoal group-hover:text-archive-cream mb-4">{stat.value}</h3>
-              <p className="text-[12px] md:text-[13px] font-black tracking-[0.25em] uppercase leading-snug text-archive-charcoal group-hover:text-archive-clay">{stat.label}</p>
+              <p className="text-[13px] md:text-[14px] font-black tracking-wider leading-snug text-archive-charcoal group-hover:text-archive-clay">{stat.label}</p>
             </motion.div>
           ))}
         </div>
