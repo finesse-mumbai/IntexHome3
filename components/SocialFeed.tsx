@@ -303,7 +303,7 @@ const SocialFeed: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-16">
         {/* Section Header */}
         <div className="flex flex-col items-start text-left space-y-6">
-          <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+          <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Social Network <br /> <span className="text-archive-clay">Feed Insight</span>
           </h2>
         </div>

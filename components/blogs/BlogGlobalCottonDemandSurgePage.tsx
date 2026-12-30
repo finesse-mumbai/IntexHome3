@@ -21,7 +21,7 @@ export default function BlogGlobalCottonDemandSurgePage() {
             </span>
           </div>
 
-          <h1 className="font-sora text-3xl md:text-4xl font-bold text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-3xl font-bold text-archive-charcoal leading-tight mb-8">
             Global Cotton Demand Surge:{" "}
             <span className="text-archive-clay">
               How Bangladeshi Garment Manufacturers Can Capitalize on the Rising

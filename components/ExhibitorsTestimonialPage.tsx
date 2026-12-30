@@ -571,7 +571,7 @@ const ExhibitorsTestimonialPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <div className="flex flex-col gap-12">
           <div className="space-y-6">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Exhibitor <br />
               <span className="text-white">Testimonials</span>
             </h1>

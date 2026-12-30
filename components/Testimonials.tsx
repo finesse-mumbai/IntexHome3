@@ -273,7 +273,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
           viewport={{ once: true }}
           className="relative z-10 space-y-4"
         >
-          <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+          <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Industry <span className="text-archive-clay">Voice</span>
           </h2>
         </motion.div>

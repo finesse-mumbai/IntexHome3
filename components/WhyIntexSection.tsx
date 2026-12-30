@@ -115,7 +115,7 @@ const WhyIntexSection: React.FC = () => {
               <div className="w-12 h-[1px] bg-archive-clay"></div>
               <span className="text-base font-black tracking-[0.5em] text-archive-clay uppercase">Why Intex South Asia</span>
             </div>
-            <h2 className="text-4xl md:text-6xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h2 className="text-3xl md:text-6xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               A Pan-South Asian Textile<br />
               <span className="text-archive-clay">Powerhouse.</span>
             </h2>

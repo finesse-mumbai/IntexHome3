@@ -121,7 +121,7 @@ const VideoShowcase: React.FC = () => {
             <div className="max-w-[1440px] mx-auto px-6 md:px-12 mb-16 relative z-10">
                 <div className="flex flex-col lg:flex-row justify-between items-end gap-12">
                     <div className="space-y-6">
-                        <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+                        <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
                             Latest Show <br /> <span className="text-archive-clay">Highlights</span>
                         </h2>
                     </div>

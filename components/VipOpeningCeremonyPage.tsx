@@ -305,7 +305,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                   <span className="px-3 py-1 bg-archive-clay text-white text-xs font-black uppercase tracking-widest rounded-md">
                     {section.country === 'Sri Lanka' ? 'SL' : 'BD'}
                   </span>
-                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight">
+                  <h2 className="text-2xl sm:text-3xl md:text-3xl font-black uppercase tracking-tight">
                     Intex {section.country}
                   </h2>
                 </div>

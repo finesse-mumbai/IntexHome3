@@ -221,7 +221,7 @@ export default function FaqPage() {
 
   return (
     <section className="mx-auto w-full max-w-screen-2xl py-12 lg:py-20">
-      <h2 className="mb-12 text-center text-4xl font-semibold uppercase tracking-tight text-archive-charcoal">
+      <h2 className="mb-12 text-center text-3xl font-semibold uppercase tracking-tight text-archive-charcoal">
         Frequently Asked Questions
       </h2>
       <div className="flex flex-wrap justify-center gap-8 px-4 md:px-24">

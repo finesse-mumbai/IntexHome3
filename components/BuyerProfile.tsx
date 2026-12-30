@@ -17,7 +17,7 @@ const BuyerProfile: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-between items-end mb-32 gap-12">
           <div className="space-y-6">
 
-            <h2 className="text-xl md:text-4xl font-black tracking-tighter text-black leading-[0.7] uppercase">
+            <h2 className="text-xl md:text-3xl font-black tracking-tighter text-black leading-[0.7] uppercase">
               Exhibitor <br />
               <span className="text-archive-clay">Profile</span>
             </h2>

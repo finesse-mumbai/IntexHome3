@@ -113,7 +113,7 @@ const WhyIntexPage: React.FC = () => {
       <section className="max-w-[1440px] mx-auto mb-32">
         <div className="flex">
           <div className="space-y-6">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Why <br />
               <span className="text-white">Intex South Asia</span>
             </h1>
@@ -126,7 +126,7 @@ const WhyIntexPage: React.FC = () => {
         <div className="max-w-5xl space-y-12">
           {/* Main Headline & Intro */}
           <div className="space-y-6">
-            <h2 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight text-archive-charcoal uppercase leading-[1.05]">
+            <h2 className="text-2xl md:text-3xl lg:text-5xl font-black tracking-tight text-archive-charcoal uppercase leading-[1.05]">
               THE WORLD’S NEXT TEXTILE POWERHOUSE <br className="hidden md:inline" />
               <span className="text-archive-clay">ISN’T ONE MARKET. IT’S A REGION.</span>
             </h2>

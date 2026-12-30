@@ -23,7 +23,7 @@ const OrganiserPage: React.FC = () => {
                 loading="lazy" decoding="async" />
             </div>
             <div className="space-y-6 text-center md:text-left">
-              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal max-w-2xl uppercase">
+              <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal max-w-2xl uppercase">
                 Worldex India Exhibition & <span>Promotion Pvt. Ltd.</span>
               </h1>
             </div>
@@ -35,7 +35,7 @@ const OrganiserPage: React.FC = () => {
       <section className="bg-archive-charcoal text-archive-cream py-32 border-y border-archive-clay/20">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-20 items-start">
           <div className="lg:col-span-4 space-y-8">
-            <h2 className="text-4xl md:text-8xl font-black tracking-tighter text-white uppercase">
+            <h2 className="text-3xl md:text-8xl font-black tracking-tighter text-white uppercase">
               About <span className="text-archive-clay"> Us</span>
             </h2>
             <div className="grid grid-cols-2 gap-4">

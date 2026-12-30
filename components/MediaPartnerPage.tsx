@@ -171,7 +171,7 @@ const MediaPartnerPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div>
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               MEDIA <br className="hidden lg:inline" />
               <span className="text-white">PARTNERS</span>
             </h1>

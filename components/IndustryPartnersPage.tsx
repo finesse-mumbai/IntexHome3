@@ -56,7 +56,7 @@ export default function IndustryPartnersPage() {
       <section className="mx-auto mb-20 max-w-[1440px] px-6 md:px-12">
         <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div>
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
               INDUSTRY <br className="hidden lg:inline" />
               <span className="text-white">PARTNERS</span>
             </h1>

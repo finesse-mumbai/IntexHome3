@@ -23,7 +23,7 @@ const Resources: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-12 relative z-10">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-24 gap-8">
           <div className="space-y-6">
-            <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Download <br /><span className="text-archive-clay">Collaterals</span>
             </h2>
           </div>

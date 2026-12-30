@@ -195,7 +195,7 @@ const IntexTimesPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="flex flex-col gap-10">
           <div className="space-y-4">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               INTEX <br />
               <span className="text-white">TIMES</span>
             </h1>
@@ -267,7 +267,7 @@ const IntexTimesPage: React.FC = () => {
               {/* Year Section Header */}
               <div className="flex items-center gap-4 border-b border-archive-charcoal/15 pb-4">
                 <span className="w-10 h-[3px] bg-archive-clay" />
-                <h2 className="text-2xl md:text-4xl font-black tracking-tight text-archive-charcoal uppercase">
+                <h2 className="text-2xl md:text-3xl font-black tracking-tight text-archive-charcoal uppercase">
                   Intex Times <span className="text-archive-clay">{group.year}</span>
                 </h2>
               </div>

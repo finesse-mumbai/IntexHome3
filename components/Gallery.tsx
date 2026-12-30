@@ -74,7 +74,7 @@ const Gallery: React.FC = () => {
             <div className="w-12 h-[1px] bg-archive-clay"></div>
             <span className="text-[14px] font-black tracking-[0.5em] uppercase text-archive-clay">Spotlight Archive</span>
           </div>
-          <h2 className="text-4xl md:text-8xl font-black tracking-tighter uppercase leading-none text-white">
+          <h2 className="text-3xl md:text-8xl font-black tracking-tighter uppercase leading-none text-white">
             VISUAL <span className="text-white">ARCHIVE</span>
           </h2>
         </div>

@@ -22,7 +22,7 @@ const IntexAseanPage: React.FC = () => {
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Left Column: Title, Event Specs & CTA Buttons */}
               <div className="lg:col-span-7 space-y-8">
-                <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
+                <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
                   Intex Indonesia <span className="text-archive-clay">2027</span>
                 </h1>
 
@@ -97,7 +97,7 @@ const IntexAseanPage: React.FC = () => {
           <div className="p-8 sm:p-10 rounded-3xl bg-archive-charcoal text-white relative overflow-hidden">
             <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-archive-clay/15 rounded-full blur-[100px] pointer-events-none" />
             <div className="relative z-10 space-y-4">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight text-white leading-snug">
+              <h2 className="text-2xl sm:text-3xl md:text-3xl font-black uppercase tracking-tight text-white leading-snug">
                 ONE REGION. NEW CONNECTIONS. A BIGGER FUTURE.
               </h2>
               <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-4xl font-normal">
@@ -258,7 +258,7 @@ const IntexAseanPage: React.FC = () => {
 
           {/* Section Header */}
           <div className="space-y-3 pb-4">
-            <h2 className="text-4xl sm:text-6xl font-black uppercase tracking-tight text-archive-charcoal leading-none">
+            <h2 className="text-3xl sm:text-6xl font-black uppercase tracking-tight text-archive-charcoal leading-none">
               A Market in Numbers
             </h2>
             <p className="text-xl sm:text-2xl font-black text-archive-clay uppercase tracking-tight">

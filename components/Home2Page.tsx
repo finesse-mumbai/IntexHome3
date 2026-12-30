@@ -143,7 +143,7 @@ const Home2Page: React.FC = () => {
                     <p className="mb-3 flex items-center gap-2 text-[14px] font-bold uppercase tracking-[0.24em] text-archive-clay">
                       <MapPin size={14} /> {show.city}
                     </p>
-                    <h2 className="text-4xl font-black uppercase leading-none tracking-tight md:text-5xl">{show.country}</h2>
+                    <h2 className="text-3xl font-black uppercase leading-none tracking-tight md:text-5xl">{show.country}</h2>
                     <p className="mt-5 max-w-sm text-[14px] font-medium leading-relaxed text-white/65">{show.venue}</p>
                   </div>
                 </div>
@@ -157,7 +157,7 @@ const Home2Page: React.FC = () => {
         <div className="mx-auto grid max-w-[1500px] gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <div className="space-y-7">
             <SectionKicker label="Why Intex" />
-            <h2 className="text-4xl font-black uppercase leading-[0.9] tracking-tight md:text-7xl">
+            <h2 className="text-3xl font-black uppercase leading-[0.9] tracking-tight md:text-7xl">
               A serious sourcing floor, not a generic trade show.
             </h2>
             <p className="max-w-xl text-base font-medium leading-relaxed text-white/65">
@@ -206,7 +206,7 @@ const Home2Page: React.FC = () => {
         <div className="mx-auto grid max-w-[1500px] gap-px bg-white/10 lg:grid-cols-2">
           {PATHWAYS.map((pathway) => (
             <a key={pathway.title} href={pathway.href} className="group bg-white/[0.06] p-8 backdrop-blur-md transition-colors hover:bg-white/[0.1] md:p-12">
-              <h2 className="text-4xl font-black uppercase tracking-tight md:text-6xl">{pathway.title}</h2>
+              <h2 className="text-3xl font-black uppercase tracking-tight md:text-6xl">{pathway.title}</h2>
               <p className="mt-8 max-w-2xl text-base font-medium leading-relaxed text-white/65">{pathway.text}</p>
               <span className="mt-12 inline-flex items-center gap-4 bg-archive-clay px-7 py-5 text-[14px] font-black uppercase tracking-[0.28em] text-white">
                 {pathway.cta} <ArrowUpRight size={16} />
@@ -221,7 +221,7 @@ const Home2Page: React.FC = () => {
           <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
             <div>
               <SectionKicker label="Visual proof" />
-              <h2 className="mt-8 text-4xl font-black uppercase leading-none tracking-tight md:text-7xl">
+              <h2 className="mt-8 text-3xl font-black uppercase leading-none tracking-tight md:text-7xl">
                 The floor has its own momentum.
               </h2>
             </div>
@@ -265,7 +265,7 @@ const Home2Page: React.FC = () => {
       <section className="px-6 py-24 md:px-12">
         <div className="mx-auto grid max-w-[1500px] gap-1 lg:grid-cols-[1fr_1fr]">
           <div className="bg-archive-clay p-8 text-white md:p-12">
-            <h2 className="text-4xl font-black uppercase leading-none tracking-tight md:text-6xl">Move from interest to action.</h2>
+            <h2 className="text-3xl font-black uppercase leading-none tracking-tight md:text-6xl">Move from interest to action.</h2>
             <p className="mt-8 max-w-xl text-base font-medium leading-relaxed text-white/80">
               Download the show material, review the reports, or open the relevant registration path.
             </p>

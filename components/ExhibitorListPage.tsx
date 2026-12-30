@@ -43,7 +43,7 @@ const ExhibitorListPage: React.FC = () => {
               <div className="w-12 h-[1px] bg-archive-clay"></div>
               <span className="text-base font-black tracking-[0.5em] text-archive-clay uppercase">Registry // Directory Index</span>
             </div>
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Exhibitor <br />
               <span className="text-white">Lists</span>
             </h1>

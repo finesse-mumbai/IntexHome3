@@ -683,7 +683,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
               Interactive Business Forum
             </span>
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08] text-white uppercase max-w-4xl">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08] text-white uppercase max-w-4xl">
               IBF Seminar Series
             </h1>
           </div>

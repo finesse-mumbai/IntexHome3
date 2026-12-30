@@ -189,7 +189,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 Industry Voice {eventTitle ? `// ${eventTitle}` : ''}
               </span>
             </div>
-            <h2 className="text-3xl md:text-4xl font-black text-archive-charcoal uppercase tracking-tight leading-none">
+            <h2 className="text-3xl md:text-3xl font-black text-archive-charcoal uppercase tracking-tight leading-none">
               Testimonials<span className="text-archive-clay"></span>
             </h2>
           </div>

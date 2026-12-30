@@ -320,7 +320,7 @@ const App: React.FC = () => {
             <div className="lg:col-span-6 flex flex-col justify-between space-y-8">
               <div className="space-y-2">
                 <span className="text-[14px] font-black tracking-[0.2em] text-archive-clay">About Us</span>
-                <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+                <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
                   Intex South Asia
                 </h2>
               </div>

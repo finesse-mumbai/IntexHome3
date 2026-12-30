@@ -121,7 +121,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                   Global Textile Suppliers &amp; Mills
                 </span>
               </div>
-              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+              <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
                 Featured <br className="hidden sm:inline" />
                 <span className="text-white">Exhibitors</span>
               </h1>

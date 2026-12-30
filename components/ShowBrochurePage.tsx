@@ -137,7 +137,7 @@ const ShowBrochurePage: React.FC = () => {
               </span>
             </div>
 
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
               SHOW <span className="text-archive-clay">BROCHURES</span>
             </h1>
           </div>

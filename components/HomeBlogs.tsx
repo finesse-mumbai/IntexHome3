@@ -10,7 +10,7 @@ export default function HomeBlogs() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 p-2">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
           <div>
-            <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Intex <span className="text-archive-clay">Blogs</span>
             </h2>
           </div>

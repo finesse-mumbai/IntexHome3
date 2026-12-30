@@ -633,7 +633,7 @@ const VideoTestimonials: React.FC = () => {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-10">
         {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
-          <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-white">
+          <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-white">
             Video <span className="text-archive-clay">Testimonials</span>
           </h2>
 

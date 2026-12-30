@@ -16,7 +16,7 @@ const BuyerCategories: React.FC = () => {
               <div className="w-12 h-[1px] bg-archive-clay"></div>
               <span className="text-[14px] font-black tracking-[0.5em] text-archive-clay uppercase">Technical Demographics</span>
             </div>
-            <h2 className="text-[14px] md:text-4xl font-black tracking-tighter text-archive-charcoal leading-[0.8] uppercase">
+            <h2 className="text-[14px] md:text-3xl font-black tracking-tighter text-archive-charcoal leading-[0.8] uppercase">
               BUYER <br /><span className="text-outline">PROFILE</span>
             </h2>
           </div>

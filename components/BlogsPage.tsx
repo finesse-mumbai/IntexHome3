@@ -166,7 +166,7 @@ export default function BlogsPage() {
         {/* Page Header */}
         <div className="border-b border-archive-charcoal/10 pb-10 mb-14">
           <div className="space-y-4">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               LATEST <br />
               <span className="text-white">INSIGHTS</span>
             </h1>

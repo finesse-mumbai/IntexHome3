@@ -333,7 +333,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                   </span>
                 </div>
 
-                <h1 className="font-sora text-4xl md:text-6xl font-bold text-archive-charcoal uppercase tracking-tight leading-[1.08]">
+                <h1 className="font-sora text-3xl md:text-6xl font-bold text-archive-charcoal uppercase tracking-tight leading-[1.08]">
                   {event.title}
                 </h1>
 
@@ -455,7 +455,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
             {/* Left Headline & Takeaway Callout */}
             <div className="lg:col-span-5 space-y-6">
-              <h2 className="text-3xl md:text-4xl lg:text-[42px] font-black text-archive-charcoal uppercase leading-[1.02] tracking-tight">
+              <h2 className="text-3xl md:text-3xl lg:text-[42px] font-black text-archive-charcoal uppercase leading-[1.02] tracking-tight">
                 {event.headline || 'Strategic Textile Marketplace'}
               </h2>
 

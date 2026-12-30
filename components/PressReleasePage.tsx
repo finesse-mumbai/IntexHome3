@@ -128,7 +128,7 @@ const PressReleasePage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-12">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-archive-charcoal/10 pb-10">
           <div className="space-y-4">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               PRESS <br />
               <span className="text-white">RELEASE</span>
             </h1>

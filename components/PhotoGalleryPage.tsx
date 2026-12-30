@@ -145,7 +145,7 @@ const PhotoGalleryPage: React.FC = () => {
       <section className="relative z-10 mx-auto mb-12 max-w-[1440px] px-6 md:px-12">
         <div className="flex flex-col gap-10">
           <div className="space-y-4">
-            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-white">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-white">
               PHOTO{' '}
               <span className="text-archive-clay">GALLERY</span>
             </h1>
