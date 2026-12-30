@@ -266,16 +266,25 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
   return (
     <section className="flex flex-col border-b border-archive-charcoal/5 bg-archive-cream overflow-hidden" id="testimonials">
       {/* HEADER */}
-      <div className="w-full border-b border-archive-charcoal/5 bg-white py-10 px-6 md:px-12 overflow-hidden relative group">
+      <div className="w-full bg-white py-10 px-6 md:px-12 overflow-hidden relative group">
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          className="relative z-10 space-y-4"
+          className="relative z-10 max-w-[1440px] mx-auto space-y-3"
         >
+          <div className="flex items-center gap-3">
+            <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+            <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+              Industry
+            </span>
+          </div>
           <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Industry <span className="text-archive-clay">Voice</span>
           </h2>
+          <div className="relative w-full h-px bg-archive-charcoal/15 mt-4">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
+          </div>
         </motion.div>
 
         {/* Decorative elements */}

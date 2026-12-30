@@ -152,11 +152,20 @@ const Schedule: React.FC = () => {
     <section className="py-14 md:py-16 bg-[#FBF9F7] border-b border-archive-charcoal/10" id="schedule">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 space-y-10">
 
-        {/* FULL WIDTH SECTION HEADER */}
-        <div className="pb-6 border-b border-archive-charcoal/15">
+        {/* FULL WIDTH SECTION HEADER — Architectural Chapter Header */}
+        <div className="space-y-3">
+          <div className="flex items-center gap-3">
+            <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+            <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+              Program
+            </span>
+          </div>
           <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Events & <span className="text-archive-clay">Program</span>
           </h2>
+          <div className="relative w-full h-px bg-archive-charcoal/15 mt-4">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
+          </div>
         </div>
 
         {/* FULL WIDTH EVENT BOXES (CARDS) */}

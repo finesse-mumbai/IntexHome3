@@ -631,11 +631,20 @@ const VideoTestimonials: React.FC = () => {
   return (
     <section className="py-14 md:py-16 bg-[#121111] text-white relative overflow-hidden border-b border-white/10" id="video-testimonials">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-10">
-        {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
-          <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-white">
-            Video <span className="text-archive-clay">Testimonials</span>
-          </h2>
+        {/* Section Header: Title Left, Country Filter + Prev/Next Right — Architectural Chapter Header */}
+        <div className="space-y-4">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+                <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+                  Testimonials
+                </span>
+              </div>
+              <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-white">
+                Video <span className="text-archive-clay">Testimonials</span>
+              </h2>
+            </div>
 
           <div className="flex flex-wrap items-center justify-between md:justify-end gap-4 shrink-0">
             {/* 2-Country Division Filter (Bangladesh | Sri Lanka) */}
@@ -688,6 +697,11 @@ const VideoTestimonials: React.FC = () => {
                 <ArrowRight size={18} />
               </button>
             </div>
+          </div>
+          </div>
+
+          <div className="relative w-full h-px bg-white/15">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
           </div>
         </div>
 

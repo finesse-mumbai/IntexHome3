@@ -8,18 +8,29 @@ export default function HomeBlogs() {
   return (
     <section className="bg-archive-cream py-14 md:py-16 border-t border-archive-charcoal/10" id="home-blogs">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 p-2">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-8 gap-6">
-          <div>
-            <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-              Intex <span className="text-archive-clay">Blogs</span>
-            </h2>
+        <div className="mb-10 space-y-4">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+                <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+                  Editorial
+                </span>
+              </div>
+              <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+                Intex <span className="text-archive-clay">Blogs</span>
+              </h2>
+            </div>
+            <Link
+              to="/blogs"
+              className="px-7 py-3.5 rounded-full bg-archive-charcoal text-archive-cream font-bold text-sm tracking-wide hover:bg-archive-clay transition-all whitespace-nowrap"
+            >
+              Read All Blogs
+            </Link>
           </div>
-          <Link
-            to="/blogs"
-            className="px-8 py-4 bg-archive-charcoal text-archive-cream font-black text-[14px] tracking-wider hover:bg-archive-clay transition-all whitespace-nowrap"
-          >
-            Read All Blogs
-          </Link>
+          <div className="relative w-full h-px bg-archive-charcoal/15">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
+          </div>
         </div>
 
         <div className="flex flex-col space-y-12">

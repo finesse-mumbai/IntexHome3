@@ -192,35 +192,41 @@ const WhatPeopleAreSaying: React.FC = () => {
       className="bg-archive-cream py-14 md:py-16 border-t border-archive-charcoal/10 overflow-hidden"
     >
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-        {/* Section Header + Country Switcher */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-8 border-b border-archive-charcoal/10">
-          <div className="space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-8 h-[2px] bg-archive-clay" />
-              <span className="text-base sm:text-lg md:text-xl font-bold tracking-[0.12em] text-archive-clay">
-                Dignitaries &amp; Industry Leaders
-              </span>
+        {/* Section Header + Country Switcher — Architectural Chapter Header */}
+        <div className="mb-10 space-y-4">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+                <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+                  Dignitaries &amp; Industry Leaders
+                </span>
+              </div>
+              <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+                What People Are{' '}
+                <span className="text-archive-clay">Saying</span>
+              </h2>
             </div>
-            <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-              What People Are{' '}
-              <span className="text-archive-clay">Saying</span>
-            </h2>
+
+            <div className="flex items-center gap-1.5 bg-white/75 p-1.5 rounded-2xl border border-archive-charcoal/10 self-start md:self-auto">
+              {(['Bangladesh', 'Sri Lanka'] as RegionTab[]).map((region) => (
+                <button
+                  key={region}
+                  type="button"
+                  onClick={() => handleRegionChange(region)}
+                  className={`px-6 py-2.5 rounded-xl text-sm font-black tracking-wider transition-all ${activeRegion === region
+                    ? 'bg-archive-charcoal text-white'
+                    : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
+                    }`}
+                >
+                  Intex {region}
+                </button>
+              ))}
+            </div>
           </div>
 
-          <div className="flex items-center gap-1.5 bg-white/75 p-1.5 rounded-2xl border border-archive-charcoal/10 self-start md:self-auto">
-            {(['Bangladesh', 'Sri Lanka'] as RegionTab[]).map((region) => (
-              <button
-                key={region}
-                type="button"
-                onClick={() => handleRegionChange(region)}
-                className={`px-6 py-2.5 rounded-xl text-sm font-black tracking-wider transition-all ${activeRegion === region
-                  ? 'bg-archive-charcoal text-white'
-                  : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
-                  }`}
-              >
-                Intex {region}
-              </button>
-            ))}
+          <div className="relative w-full h-px bg-archive-charcoal/15">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
           </div>
         </div>
 

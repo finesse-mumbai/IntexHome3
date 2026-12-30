@@ -21,11 +21,18 @@ const Resources: React.FC = () => {
       </div>
 
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-12 gap-6">
-          <div className="space-y-6">
-            <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-              Download <span className="text-archive-clay">Collaterals</span>
-            </h2>
+        <div className="mb-10 md:mb-12 space-y-3">
+          <div className="flex items-center gap-3">
+            <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+            <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+              Resources
+            </span>
+          </div>
+          <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            Download <span className="text-archive-clay">Collaterals</span>
+          </h2>
+          <div className="relative w-full h-px bg-archive-charcoal/15 mt-4">
+            <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
           </div>
         </div>
 

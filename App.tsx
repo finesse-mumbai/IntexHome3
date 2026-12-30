@@ -320,15 +320,26 @@ const App: React.FC = () => {
         <Hero />
 
         <section className="bg-archive-cream py-14 md:py-16 border-b border-archive-charcoal/10 overflow-hidden" id="about">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
-              <div className="space-y-2.5">
-                <span className="inline-block text-base sm:text-lg md:text-xl font-bold tracking-[0.12em] text-archive-clay">About Us</span>
-                <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-                  Intex South Asia
-                </h2>
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 space-y-10">
+            {/* Architectural Chapter Header */}
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <span className="w-8 h-[2.5px] rounded-full bg-archive-clay" />
+                <span className="text-sm sm:text-base font-bold tracking-[0.18em] uppercase text-archive-clay">
+                  About Us
+                </span>
               </div>
-              <div className="space-y-6">
+              <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+                Intex South Asia
+              </h2>
+              <div className="relative w-full h-px bg-archive-charcoal/15 mt-4">
+                <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
+                <div className="space-y-6">
                 <h3 className="text-xl font-black leading-tight text-archive-charcoal">
                   The Premier International Textile Sourcing Shows of South Asia.
                 </h3>
@@ -455,6 +466,7 @@ const App: React.FC = () => {
                   </a>
                 </div>
               </div>
+            </div>
             </div>
           </div>
         </section>
