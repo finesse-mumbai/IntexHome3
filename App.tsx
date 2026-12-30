@@ -319,11 +319,11 @@ const App: React.FC = () => {
       <>
         <Hero />
 
-        <section className="bg-archive-cream py-32 border-b border-archive-charcoal/10 overflow-hidden" id="about">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
-            <div className="lg:col-span-6 flex flex-col justify-between space-y-8">
-              <div className="space-y-2">
-                <span className="text-[14px] font-black tracking-[0.2em] text-archive-clay">About Us</span>
+        <section className="bg-archive-cream py-24 md:py-28 border-b border-archive-charcoal/10 overflow-hidden" id="about">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
+              <div className="space-y-2.5">
+                <span className="inline-block text-base sm:text-lg md:text-xl font-bold tracking-[0.12em] text-archive-clay">About Us</span>
                 <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
                   Intex South Asia
                 </h2>
@@ -361,24 +361,99 @@ const App: React.FC = () => {
                     {isAboutExpanded ? 'Read Less' : 'Read Full'}
                   </button>
                 </div>
-                <Link to="/post-show-reports" className="inline-block px-10 py-5 bg-archive-clay text-archive-cream font-black text-[14px] tracking-wider hover:bg-archive-charcoal hover:text-archive-cream transition-all">
-                  View Reports
-                </Link>
+                <div className="pt-1">
+                  <Link
+                    to="/post-show-reports"
+                    className="group inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-archive-clay hover:bg-archive-charcoal text-white text-sm font-bold tracking-wide shadow-[0_10px_28px_-10px_rgba(238,117,57,0.75)] transition-all duration-300"
+                  >
+                    <span>View Reports</span>
+                    <span className="inline-block transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+                  </Link>
+                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-6 relative flex">
-              <div className="relative w-full h-full min-h-[320px] lg:min-h-0 aspect-video lg:aspect-auto rounded-2xl overflow-hidden bg-transparent">
-                <video
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                  className="w-full h-full object-cover"
-                >
-                  <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
-                </video>
+            <div className="lg:col-span-6 flex items-center">
+              <div
+                className="w-full h-[240px] sm:h-[340px] md:h-[415px] bg-white p-[6px] rounded-[6px]"
+                style={{
+                  boxShadow:
+                    'rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px',
+                }}
+              >
+                <div className="relative w-full h-full rounded-[4px] overflow-hidden bg-black">
+                  <video
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    preload="metadata"
+                    className="w-full h-full object-cover"
+                  >
+                    <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
+                  </video>
+
+                  {/* Soft Top Scrim & Channel Header */}
+                  <div className="pointer-events-none absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/65 via-black/25 to-transparent" />
+                  <div className="pointer-events-none absolute top-3.5 left-4 flex items-center gap-3">
+                    <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center p-1 shrink-0 shadow-sm">
+                      <img
+                        src="/assets/logo-dark.webp"
+                        alt="Intex South Asia"
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                    <div className="leading-tight">
+                      <p className="text-sm sm:text-base font-bold text-white drop-shadow-sm">
+                        Intex South Asia
+                      </p>
+                      <p className="text-xs font-medium text-white/85">
+                        Intex in South Asia &amp; ASEAN
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Center YouTube Play Button Overlay (Redirects to Original YouTube Video) */}
+                  <a
+                    href="https://www.youtube.com/watch?v=0MZxhnZizlU"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Intex South Asia Highlights on YouTube"
+                    className="group absolute inset-0 flex items-center justify-center"
+                  >
+                    <span className="inline-flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-[0_6px_18px_rgba(0,0,0,0.45)]">
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 68 48"
+                        className="w-[68px] h-[48px]"
+                      >
+                        <path
+                          d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z"
+                          fill="#FF0000"
+                        />
+                        <path d="M 45,24 27,14 27,34" fill="#FFFFFF" />
+                      </svg>
+                    </span>
+                  </a>
+
+                  {/* Bottom-Right Watch on YouTube Pill */}
+                  <a
+                    href="https://www.youtube.com/watch?v=0MZxhnZizlU"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute bottom-3.5 right-3.5 z-10 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/65 hover:bg-black/85 backdrop-blur-sm text-white text-sm font-semibold transition-colors"
+                  >
+                    <span>Watch on</span>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      className="w-5 h-5 fill-current text-white"
+                    >
+                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                    <span className="font-bold tracking-tight">YouTube</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
