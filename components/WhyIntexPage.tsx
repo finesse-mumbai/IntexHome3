@@ -1,5 +1,35 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+
+const MARKET_TABS = [
+  {
+    id: 'bangladesh' as const,
+    label: 'Bangladesh',
+    stat: 'US$38.8B',
+    statLabel: 'Garment Exports',
+    subStat: 'Targeting US$100B by 2030',
+    lead: 'Bangladesh brings scale.',
+    body: 'With US$38.8 billion in garment exports, RMG accounting for 81.5% of national exports, and a textile manufacturing market of approximately US$48.6 billion, the country is targeting US$100 billion in apparel exports by 2030. Its next growth phase is already moving beyond cotton, with rising demand for MMF, functional textiles, sustainable materials and higher-value products.',
+  },
+  {
+    id: 'srilanka' as const,
+    label: 'Sri Lanka',
+    stat: 'US$5.02B',
+    statLabel: 'Textile & Apparel Exports',
+    subStat: 'Targeting US$8B by 2030',
+    lead: 'Sri Lanka brings precision and premium manufacturing.',
+    body: 'Its textile and apparel exports reached approximately US$5.02 billion in 2025, growing 5.42% year-on-year, as the industry continues to build its reputation for quality, sustainability, innovation and high-value apparel. With an ambition to reach US$8 billion in apparel exports by 2030, the need for advanced materials, specialised inputs and manufacturing solutions is accelerating.',
+  },
+  {
+    id: 'india' as const,
+    label: 'India',
+    stat: 'US$194B',
+    statLabel: 'Domestic Textile Market',
+    subStat: 'Targeting US$350B by 2030',
+    lead: 'India brings depth and diversity.',
+    body: 'With a domestic textile and apparel market valued at approximately US$194 billion in 2025–26, growing at around 5% annually, and nearly 80% of market activity driven by domestic consumption, India represents both a manufacturing powerhouse and a massive consumption opportunity. Textile and apparel exports, reached approximately US$35.8 billion in 2025–26, while the industry is targeting US$350 billion by 2030.',
+  },
+];
 
 // --- SVG Flag Components ---
 
@@ -106,76 +136,179 @@ const REGIONS = [
 
 const WhyIntexPage: React.FC = () => {
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
+  const [activeMarketId, setActiveMarketId] = useState<'bangladesh' | 'srilanka' | 'india'>('bangladesh');
+  const activeMarket = MARKET_TABS.find((m) => m.id === activeMarketId) || MARKET_TABS[0];
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setActiveMarketId((prev) => {
+        const idx = MARKET_TABS.findIndex((m) => m.id === prev);
+        return MARKET_TABS[(idx + 1) % MARKET_TABS.length].id;
+      });
+    }, 6500);
+    return () => window.clearInterval(timer);
+  }, [activeMarketId]);
 
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Hero Section */}
-      <section className="max-w-[1440px] mx-auto mb-32">
-        <div className="flex">
-          <div className="space-y-6">
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              Why <br />
-              <span className="text-white">Intex South Asia</span>
-            </h1>
-          </div>
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
+        <div className="border-b border-archive-charcoal/20 pb-8 space-y-4">
+          <div className="w-14 h-1 rounded-full bg-archive-clay" />
+          <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            Why <br />
+            <span className="text-white">Intex South Asia</span>
+          </h1>
         </div>
       </section>
 
-      {/* Pan-South Asian Dominance Section */}
+      {/* Vertical Editorial Storyline + Interactive Country Switcher (Zero Boxes) */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
-        <div className="max-w-5xl space-y-12">
-          {/* Main Headline & Intro */}
-          <div className="space-y-6">
-            <h2 className="text-2xl md:text-3xl lg:text-5xl font-black tracking-tight text-archive-charcoal uppercase leading-[1.05]">
-              THE WORLD’S NEXT TEXTILE POWERHOUSE <br className="hidden md:inline" />
-              <span className="text-archive-clay">ISN’T ONE MARKET. IT’S A REGION.</span>
+        <div className="relative pl-7 sm:pl-12 border-l-2 border-archive-clay/40 space-y-14">
+          {/* 01 · The Region */}
+          <div className="relative space-y-5">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
+            />
+            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+              01 · The Region
+            </span>
+            <h2 className="font-sora text-2xl sm:text-3xl md:text-[38px] font-bold tracking-tight text-archive-charcoal leading-[1.15]">
+              The World’s Next Textile Powerhouse{' '}
+              <span className="text-archive-clay block sm:inline">
+                Isn’t One Market. It’s a Region.
+              </span>
             </h2>
-            <p className="text-base md:text-lg font-medium leading-relaxed text-archive-charcoal/85 pt-2">
+            <p className="text-base sm:text-lg md:text-[19px] font-medium leading-[1.75] text-archive-charcoal text-justify">
               Look at where global apparel is being made, sourced and scaled, and three markets stand out: India, Bangladesh and Sri Lanka. Together, they form the world’s second-largest textile and apparel market after China, representing a textile and apparel ecosystem worth US$80 billion+ in annual exports and a combined domestic market of more than US$245 billion—creating one of the most compelling sourcing opportunities in the global textile industry.
             </p>
           </div>
 
-          {/* Three Markets Breakdown */}
-          <div className="space-y-6">
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">Bangladesh brings scale.</strong> With US$38.8 billion in garment exports, RMG accounting for 81.5% of national exports, and a textile manufacturing market of approximately US$48.6 billion, the country is targeting US$100 billion in apparel exports by 2030. Its next growth phase is already moving beyond cotton, with rising demand for MMF, functional textiles, sustainable materials and higher-value products.
-            </p>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">Sri Lanka brings precision and premium manufacturing.</strong> Its textile and apparel exports reached approximately US$5.02 billion in 2025, growing 5.42% year-on-year, as the industry continues to build its reputation for quality, sustainability, innovation and high-value apparel. With an ambition to reach US$8 billion in apparel exports by 2030, the need for advanced materials, specialised inputs and manufacturing solutions is accelerating.
-            </p>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">India brings depth and diversity.</strong> With a domestic textile and apparel market valued at approximately US$194 billion in 2025–26, growing at around 5% annually, and nearly 80% of market activity driven by domestic consumption, India represents both a manufacturing powerhouse and a massive consumption opportunity. Textile and apparel exports, reached approximately US$35.8 billion in 2025–26, while the industry is targeting US$350 billion by 2030.
-            </p>
+          {/* 02 · Three Markets (Interactive Country Switcher) */}
+          <div className="relative space-y-6">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
+            />
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-archive-charcoal/15 pb-5">
+              <span className="font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+                02 · Three Markets
+              </span>
+
+              {/* Sleek Pill Tab Bar */}
+              <div className="inline-flex flex-wrap items-center gap-2">
+                {MARKET_TABS.map((tab) => {
+                  const isActive = tab.id === activeMarketId;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => setActiveMarketId(tab.id)}
+                      className={`px-5 py-2 rounded-full text-sm font-bold tracking-wide transition-all duration-300 cursor-pointer ${
+                        isActive
+                          ? 'bg-archive-charcoal text-white shadow-md'
+                          : 'bg-white/60 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
+                      }`}
+                    >
+                      {tab.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Smooth Animated Open-Canvas Market View */}
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeMarket.id}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -12 }}
+                transition={{ duration: 0.28, ease: 'easeOut' }}
+                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start pt-2"
+              >
+                <div className="lg:col-span-4 space-y-1.5">
+                  <div className="font-sora text-4xl sm:text-5xl font-bold text-archive-clay tracking-tight leading-none">
+                    {activeMarket.stat}
+                  </div>
+                  <div className="font-sora text-base font-bold text-archive-charcoal pt-1">
+                    {activeMarket.statLabel}
+                  </div>
+                  <div className="text-sm font-medium text-archive-charcoal/70">
+                    {activeMarket.subStat}
+                  </div>
+                </div>
+
+                <div className="lg:col-span-8">
+                  <p className="text-sm sm:text-base md:text-[17px] leading-[1.8] text-archive-charcoal/90 font-medium text-justify">
+                    <strong className="text-archive-charcoal font-bold">{activeMarket.lead}</strong>{' '}
+                    {activeMarket.body}
+                  </p>
+                </div>
+              </motion.div>
+            </AnimatePresence>
           </div>
 
-          {/* Subheading: Three Markets Strengths */}
-          <div className="space-y-6 pt-4">
-            <h3 className="text-xl md:text-3xl font-black tracking-tight text-archive-charcoal uppercase leading-tight">
-              THREE MARKETS. THREE DIFFERENT STRENGTHS. <br className="hidden md:inline" />
-              <span className="text-archive-clay">ONE EXTRAORDINARY SOURCING OPPORTUNITY.</span>
+          {/* 03 · Regional Strengths */}
+          <div className="relative space-y-5">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
+            />
+            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+              03 · Regional Strengths
+            </span>
+            <h3 className="font-sora text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-archive-charcoal leading-snug">
+              Three Markets. Three Different Strengths.{' '}
+              <span className="text-archive-clay">One Extraordinary Sourcing Opportunity.</span>
             </h3>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              What makes South Asia particularly powerful is not simply the size of these individual markets, but the complementary nature of their textile ecosystems. From Bangladesh’s export-driven apparel manufacturing and Sri Lanka’s premium production capabilities to India’s vast fibre-to-fashion value chain, the region offers global suppliers multiple routes into the same rapidly evolving industry.
-            </p>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              For international suppliers, this means access to markets where production is expanding, sourcing strategies are diversifying, technology is advancing and demand for better materials and higher-value solutions is accelerating.
-            </p>
+            <div className="space-y-4">
+              <p className="text-sm sm:text-base leading-[1.8] text-archive-charcoal/90 font-medium text-justify">
+                What makes South Asia particularly powerful is not simply the size of these individual markets, but the complementary nature of their textile ecosystems. From Bangladesh’s export-driven apparel manufacturing and Sri Lanka’s premium production capabilities to India’s vast fibre-to-fashion value chain, the region offers global suppliers multiple routes into the same rapidly evolving industry.
+              </p>
+              <p className="text-sm sm:text-base leading-[1.8] text-archive-charcoal/90 font-medium text-justify">
+                For international suppliers, this means access to markets where production is expanding, sourcing strategies are diversifying, technology is advancing and demand for better materials and higher-value solutions is accelerating.
+              </p>
+            </div>
           </div>
 
-          {/* Subheading: Where Intex Comes In */}
-          <div className="space-y-6 pt-4">
-            <h3 className="text-xl md:text-3xl font-black tracking-tight text-archive-charcoal uppercase leading-tight">
-              AND THAT IS WHERE <span className="text-archive-clay">INTEX SOUTH ASIA COMES IN.</span>
+          {/* 04 · Intex Corridor */}
+          <div className="relative space-y-5">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
+            />
+            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+              04 · Intex Corridor
+            </span>
+            <h3 className="font-sora text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-archive-charcoal leading-snug">
+              And That Is Where{' '}
+              <span className="text-archive-clay">Intex South Asia Comes In.</span>
             </h3>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              Intex connects this demand directly with the global supply community—bringing international manufacturers and suppliers of fibres, yarns, fabrics, denim, MMF, trims, accessories, sustainable materials, functional textiles, performance solutions and next-generation textile technologies face-to-face with manufacturers, exporters, sourcing houses, brands, buying offices and industry decision-makers.
-            </p>
-            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
-              With 19 successful editions and 75,000+ qualified trade buyers, Intex has evolved into more than an exhibition. It is a strategic sourcing corridor into three of South Asia’s most important textile and apparel markets.
-            </p>
-            <p className="text-base md:text-lg leading-relaxed text-archive-charcoal font-semibold italic bg-white/50 py-4 px-6 rounded-lg shadow-sm">
-              South Asia is not waiting for the next chapter of global textile manufacturing. It is already writing it. Intex is where the global textile industry comes to be part of that growth.
-            </p>
+            <div className="space-y-4">
+              <p className="text-sm sm:text-base leading-[1.8] text-archive-charcoal/90 font-medium text-justify">
+                Intex connects this demand directly with the global supply community—bringing international manufacturers and suppliers of fibres, yarns, fabrics, denim, MMF, trims, accessories, sustainable materials, functional textiles, performance solutions and next-generation textile technologies face-to-face with manufacturers, exporters, sourcing houses, brands, buying offices and industry decision-makers.
+              </p>
+              <p className="text-sm sm:text-base leading-[1.8] text-archive-charcoal/90 font-medium text-justify">
+                With 19 successful editions and 75,000+ qualified trade buyers, Intex has evolved into more than an exhibition. It is a strategic sourcing corridor into three of South Asia’s most important textile and apparel markets.
+              </p>
+            </div>
+
+            {/* Open Typographic Pull-Quote */}
+            <div className="pt-4">
+              <div className="border-y border-archive-charcoal/20 py-7 md:py-9 flex flex-col sm:flex-row items-start gap-3 sm:gap-6">
+                <span
+                  aria-hidden="true"
+                  className="font-sora text-6xl leading-none text-archive-clay select-none -mt-2"
+                >
+                  “
+                </span>
+                <p className="font-sora text-lg sm:text-xl md:text-2xl font-semibold italic leading-relaxed text-archive-charcoal text-justify">
+                  South Asia is not waiting for the next chapter of global textile manufacturing. It is already writing it. Intex is where the global textile industry comes to be part of that growth.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
