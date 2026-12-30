@@ -84,10 +84,12 @@ const ApplicationFormRedirect: React.FC = () => {
 };
 
 import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
+import { Volume2, VolumeX } from 'lucide-react';
 import { useLocation, Link } from 'react-router-dom';
 
 const App: React.FC = () => {
   const [isAboutExpanded, setIsAboutExpanded] = useState(false);
+  const [isAboutVideoMuted, setIsAboutVideoMuted] = useState(true);
   const location = useLocation();
   const currentPath = (() => {
     if (location.hash && location.hash !== '#home' && location.hash !== '#' && location.hash !== '#about') {
@@ -363,19 +365,66 @@ const App: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-6 relative flex">
-              <div className="relative w-full h-full min-h-[320px] lg:min-h-0 rounded-3xl overflow-hidden border border-archive-charcoal/15 bg-archive-charcoal p-2.5 shadow-2xl flex">
-                <div className="relative w-full h-full aspect-video lg:aspect-auto rounded-2xl overflow-hidden bg-black">
+            <div className="lg:col-span-6 relative flex pb-4 pr-0 sm:pr-4">
+              <div className="relative w-full h-full min-h-[320px] lg:min-h-0 group">
+                {/* Architectural Shadow-Grid Backdrop (Theme-Matched) */}
+                <div
+                  aria-hidden="true"
+                  className="hidden sm:block absolute top-4 left-4 -right-4 -bottom-4 rounded-2xl border border-archive-charcoal/15 bg-archive-charcoal/[0.04] pointer-events-none transition-transform duration-500 ease-out group-hover:translate-x-1 group-hover:translate-y-1"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(to right, rgba(24,24,27,0.11) 1px, transparent 1px), linear-gradient(to bottom, rgba(24,24,27,0.11) 1px, transparent 1px)',
+                    backgroundSize: '20px 20px',
+                  }}
+                />
+
+                {/* Subtle Clay Corner Accent */}
+                <div
+                  aria-hidden="true"
+                  className="hidden sm:block absolute -top-2.5 -left-2.5 w-12 h-12 rounded-tl-2xl border-t-2 border-l-2 border-archive-clay/80 pointer-events-none"
+                />
+
+                {/* Clean YouTube-Style Borderless Theater Video Container */}
+                <div className="relative w-full h-full aspect-video lg:aspect-auto rounded-2xl overflow-hidden bg-black shadow-[0_28px_65px_-16px_rgba(24,24,27,0.34),0_10px_24px_-8px_rgba(242,116,53,0.14)] ring-1 ring-white/50">
                   <video
                     autoPlay
-                    muted
+                    muted={isAboutVideoMuted}
                     loop
                     playsInline
                     preload="metadata"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                   >
                     <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
                   </video>
+
+                  {/* YouTube-Inspired Bottom Gradient & Minimal Control Bar */}
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+
+                  <div className="absolute inset-x-0 bottom-0 px-5 pb-4 pt-2 flex flex-col gap-2.5">
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/15">
+                        <span className="w-2 h-2 rounded-full bg-archive-clay animate-pulse" />
+                        <span className="text-[12px] font-semibold tracking-wide text-white/95">
+                          Intex South Asia • Official Showreel
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() => setIsAboutVideoMuted((prev) => !prev)}
+                        aria-label={isAboutVideoMuted ? 'Unmute video' : 'Mute video'}
+                        title={isAboutVideoMuted ? 'Unmute video' : 'Mute video'}
+                        className="w-9 h-9 rounded-full bg-black/50 hover:bg-archive-clay text-white backdrop-blur-md border border-white/20 flex items-center justify-center transition-colors shadow-lg cursor-pointer"
+                      >
+                        {isAboutVideoMuted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+                      </button>
+                    </div>
+
+                    {/* Crisp YouTube-Style Accent Progress Track */}
+                    <div className="w-full h-[3px] rounded-full bg-white/25 overflow-hidden">
+                      <div className="h-full w-2/5 rounded-full bg-archive-clay shadow-[0_0_10px_rgba(242,116,53,0.85)]" />
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
