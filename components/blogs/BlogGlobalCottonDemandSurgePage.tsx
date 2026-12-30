@@ -21,7 +21,7 @@ export default function BlogGlobalCottonDemandSurgePage() {
             </span>
           </div>
 
-          <h1 className="text-3xl md:text-4xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-4xl font-bold text-archive-charcoal leading-tight mb-8">
             Global Cotton Demand Surge:{" "}
             <span className="text-archive-clay">
               How Bangladeshi Garment Manufacturers Can Capitalize on the Rising
@@ -39,7 +39,7 @@ export default function BlogGlobalCottonDemandSurgePage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p>
               The <strong>global cotton market</strong> is entering a phase of{" "}
               <strong>steady, strategic growth</strong>, driven by a powerful mix of{" "}

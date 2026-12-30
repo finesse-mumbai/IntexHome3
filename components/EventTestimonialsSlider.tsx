@@ -278,10 +278,10 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                         {item.name}
                       </h3>
                       <div className="flex flex-col">
-                        <span className="text-[13px] font-black tracking-widest text-archive-charcoal/40 uppercase">
+                        <span className="text-sm font-black tracking-widest text-archive-charcoal/40 uppercase">
                           {item.designation}
                         </span>
-                        <span className="text-[13px] font-black tracking-widest text-archive-clay uppercase">
+                        <span className="text-sm font-black tracking-widest text-archive-clay uppercase">
                           {item.company}
                         </span>
                       </div>
@@ -294,11 +294,11 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 </div>
 
                 <div className="mt-8 pt-6 border-t border-archive-charcoal/5 flex justify-between items-center gap-3">
-                  <div className="flex items-center gap-2 text-[13px] font-bold text-archive-charcoal/60 tracking-widest">
+                  <div className="flex items-center gap-2 text-sm font-bold text-archive-charcoal/60 tracking-widest">
                     <div className="w-1.5 h-1.5 bg-archive-clay rotate-45 shrink-0" />
                     <span>{item.showName} | {item.year}</span>
                   </div>
-                  <span className="text-[11px] font-black tracking-widest uppercase text-archive-charcoal/40">
+                  <span className="text-xs font-black tracking-widest uppercase text-archive-charcoal/40">
                     {item.category}
                   </span>
                 </div>

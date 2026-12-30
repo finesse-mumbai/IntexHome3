@@ -25,7 +25,7 @@ export default function BlogIBFPage() {
             <span>8 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             IBF Seminar Series:{" "}
             <span className="text-archive-clay">
               The Conversations Shaping the Future of Fashion at Intex Bangladesh 2026
@@ -34,7 +34,7 @@ export default function BlogIBFPage() {
 
           <div className="border-b border-archive-charcoal/10 mb-8" />
 
-          <div className="intex-blog-body space-y-5 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-5 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p>The textile and apparel industry is standing at a defining moment.</p>
             <p>
               For decades, success was measured by production capacity, cost efficiency, and speed to market. Today, the conversation has changed. Brands are asking different questions. Consumers are demanding greater accountability. Regulators are introducing stricter compliance frameworks. Investors are looking closely at sustainability performance. And technology is reshaping the way supply chains operate.

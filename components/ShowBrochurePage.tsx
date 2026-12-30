@@ -131,13 +131,13 @@ const ShowBrochurePage: React.FC = () => {
             </button>
 
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay text-[11px] font-black uppercase tracking-[0.18em]">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay text-xs font-black uppercase tracking-[0.18em]">
                 <Sparkles size={13} />
                 Interactive Digital Editions
               </span>
             </div>
 
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.88] text-archive-charcoal">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
               SHOW <span className="text-archive-clay">BROCHURES</span>
             </h1>
           </div>
@@ -182,13 +182,13 @@ const ShowBrochurePage: React.FC = () => {
                 {/* Top Card Header */}
                 <div className="relative z-10 flex flex-wrap items-center justify-between gap-2.5">
                   <span
-                    className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full border text-[10px] font-black uppercase tracking-[0.16em] backdrop-blur-md ${brochure.badgeClass}`}
+                    className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full border text-xs font-black uppercase tracking-[0.16em] backdrop-blur-md ${brochure.badgeClass}`}
                   >
                     <span className={`w-1.5 h-1.5 rounded-full ${brochure.accentDotClass}`} />
                     {brochure.edition}
                   </span>
 
-                  <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-[10px] font-bold uppercase tracking-widest text-white/75">
+                  <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-xs font-bold uppercase tracking-widest text-white/75">
                     PDF · {brochure.fileSize}
                   </span>
                 </div>
@@ -260,7 +260,7 @@ const ShowBrochurePage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setFullscreenBrochure(brochure)}
-                    className="py-3 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 backdrop-blur-md text-[11px] font-black uppercase tracking-[0.14em] transition-all flex items-center justify-center gap-1.5"
+                    className="py-3 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 backdrop-blur-md text-xs font-black uppercase tracking-[0.14em] transition-all flex items-center justify-center gap-1.5"
                   >
                     <Maximize2 size={13} />
                     <span>Fullscreen</span>
@@ -269,7 +269,7 @@ const ShowBrochurePage: React.FC = () => {
                   <a
                     href={brochure.pdfUrl}
                     download={brochure.downloadName}
-                    className="py-3 px-3 rounded-xl bg-white/10 hover:bg-white text-white hover:text-archive-charcoal border border-white/15 backdrop-blur-md text-[11px] font-black uppercase tracking-[0.14em] transition-all flex items-center justify-center gap-1.5"
+                    className="py-3 px-3 rounded-xl bg-white/10 hover:bg-white text-white hover:text-archive-charcoal border border-white/15 backdrop-blur-md text-xs font-black uppercase tracking-[0.14em] transition-all flex items-center justify-center gap-1.5"
                   >
                     <Download size={13} />
                     <span>Download PDF</span>
@@ -304,7 +304,7 @@ const ShowBrochurePage: React.FC = () => {
                     <h2 className="text-sm sm:text-base font-black uppercase tracking-wider text-white truncate">
                       {activeBrochure.title} — Show Brochure
                     </h2>
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-white/50">
+                    <span className="text-xs font-mono uppercase tracking-widest text-white/50">
                       Official PDF Document · {activeBrochure.fileSize}
                     </span>
                   </div>
@@ -319,7 +319,7 @@ const ShowBrochurePage: React.FC = () => {
                         key={b.id}
                         type="button"
                         onClick={() => setActiveBrochure(b)}
-                        className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${activeBrochure.id === b.id
+                        className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider rounded-lg transition-all ${activeBrochure.id === b.id
                           ? 'bg-archive-clay text-white'
                           : 'text-white/60 hover:text-white'
                           }`}
@@ -334,7 +334,7 @@ const ShowBrochurePage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setPdfFitMode('FitH')}
-                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
+                      className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
                         ? 'bg-white text-archive-charcoal'
                         : 'text-white/60 hover:text-white'
                         }`}
@@ -344,7 +344,7 @@ const ShowBrochurePage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setPdfFitMode('Fit')}
-                      className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
+                      className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
                         ? 'bg-white text-archive-charcoal'
                         : 'text-white/60 hover:text-white'
                         }`}
@@ -356,7 +356,7 @@ const ShowBrochurePage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setFullscreenBrochure(activeBrochure)}
-                    className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                    className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                     title="Expand Fullscreen"
                   >
                     <Maximize2 size={13} />
@@ -367,7 +367,7 @@ const ShowBrochurePage: React.FC = () => {
                     href={activeBrochure.pdfUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                    className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                     title="Open in New Tab"
                   >
                     <ExternalLink size={13} />
@@ -377,7 +377,7 @@ const ShowBrochurePage: React.FC = () => {
                   <a
                     href={activeBrochure.pdfUrl}
                     download={activeBrochure.downloadName}
-                    className="px-3.5 py-2 rounded-xl bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow"
+                    className="px-3.5 py-2 rounded-xl bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow"
                   >
                     <Download size={13} />
                     <span>Download</span>
@@ -430,7 +430,7 @@ const ShowBrochurePage: React.FC = () => {
                   href={fullscreenBrochure.pdfUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all hidden sm:flex items-center gap-1.5"
+                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all hidden sm:flex items-center gap-1.5"
                 >
                   <ExternalLink size={13} />
                   <span>New Tab</span>
@@ -438,7 +438,7 @@ const ShowBrochurePage: React.FC = () => {
                 <a
                   href={fullscreenBrochure.pdfUrl}
                   download={fullscreenBrochure.downloadName}
-                  className="px-3.5 py-2 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                  className="px-3.5 py-2 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 >
                   <Download size={13} />
                   <span>Download</span>
@@ -446,7 +446,7 @@ const ShowBrochurePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setFullscreenBrochure(null)}
-                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 >
                   <Minimize2 size={13} />
                   <span>Close</span>

@@ -23,14 +23,14 @@ const PrivacyPolicyPage: React.FC = () => {
             <span>Back to Home</span>
           </button>
 
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.88] text-archive-charcoal">
+          <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
             PRIVACY <span className="text-white">POLICY</span>
           </h1>
         </div>
 
         {/* Main Content Container */}
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 shadow-sm p-8 sm:p-12 md:p-16">
-          <div className="max-w-none text-archive-charcoal/85 leading-relaxed space-y-6 text-[15px] md:text-base [&_p]:text-justify [&_h2]:pt-4 [&_h2]:text-xl [&_h2]:md:text-2xl [&_h2]:font-black [&_h2]:tracking-tight [&_h2]:text-archive-charcoal [&_h2]:border-l-4 [&_h2]:border-archive-clay [&_h2]:pl-4 [&_a]:text-archive-clay [&_a]:underline [&_a]:font-bold hover:[&_a]:text-archive-charcoal">
+          <div className="max-w-none text-archive-charcoal/85 leading-relaxed space-y-6 text-base md:text-base [&_p]:text-justify [&_h2]:pt-4 [&_h2]:text-xl [&_h2]:md:text-2xl [&_h2]:font-black [&_h2]:tracking-tight [&_h2]:text-archive-charcoal [&_h2]:border-l-4 [&_h2]:border-archive-clay [&_h2]:pl-4 [&_a]:text-archive-clay [&_a]:underline [&_a]:font-bold hover:[&_a]:text-archive-charcoal">
             <p>
               Worldex India Exhibitions &amp; Promotions Pvt. Ltd., considers the
               privacy and protection of data of visitors to our website as one of

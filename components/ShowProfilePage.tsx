@@ -14,7 +14,7 @@ const ShowProfilePage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-32">
         <div className="flex flex-col gap-12">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.8] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Show <br /> <span className="text-archive-clay">Profile</span>
             </h1>
           </div>
@@ -40,7 +40,7 @@ const ShowProfilePage: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-6 pt-8">
                 <Link
                   to="/buyer-registration"
-                  className="flex-1 px-10 py-6 bg-archive-clay text-white font-black text-[15px] tracking-[0.4em] hover:bg-archive-charcoal transition-all flex items-center justify-center gap-4"
+                  className="flex-1 px-10 py-6 bg-archive-clay text-white font-black text-base tracking-[0.4em] hover:bg-archive-charcoal transition-all flex items-center justify-center gap-4"
                 >
                   BUYER REGISTRATION <ArrowRight size={14} className="uppercase" />
                 </Link>
@@ -48,7 +48,7 @@ const ShowProfilePage: React.FC = () => {
                   href={APPLICATION_FORM_PDF}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 px-10 py-6 border border-archive-charcoal text-archive-charcoal font-black text-[15px] tracking-[0.4em] hover:bg-archive-charcoal hover:text-white transition-all flex items-center justify-center text-center"
+                  className="flex-1 px-10 py-6 border border-archive-charcoal text-archive-charcoal font-black text-base tracking-[0.4em] hover:bg-archive-charcoal hover:text-white transition-all flex items-center justify-center text-center"
                 >
                   BOOTH APPLICATION FORM (PDF)
                 </a>

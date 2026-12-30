@@ -47,7 +47,7 @@ const IBFDetailsPage: React.FC = () => {
             </div>
 
             <div className="relative">
-              <h1 className="text-6xl md:text-[10rem] font-black tracking-tighter leading-[0.8] text-white uppercase italic">
+              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-white uppercase italic">
                 AI <span className="text-archive-clay">IN</span> <br />
                 FASHION.
               </h1>

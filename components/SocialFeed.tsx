@@ -361,7 +361,7 @@ const SocialFeed: React.FC = () => {
                                 <div className="flex items-center gap-1.5">
                                   <h4 className="text-[14px] font-black text-archive-charcoal leading-none">{post.authorName}</h4>
                                 </div>
-                                <span className="text-[13px] font-bold tracking-wide text-archive-charcoal/40">{post.timestamp}</span>
+                                <span className="text-sm font-bold tracking-wide text-archive-charcoal/40">{post.timestamp}</span>
                               </div>
                             </div>
                             <MoreHorizontal size={20} className="text-archive-charcoal/30 hover:text-black hidden sm:block" />
@@ -374,7 +374,7 @@ const SocialFeed: React.FC = () => {
                           <div className="aspect-video bg-archive-cream/50 rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
                             <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic" loading="lazy" decoding="async" />
                             <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                              <span className="bg-white/95 px-3 py-1.5 rounded-full text-[13px] font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
+                              <span className="bg-white/95 px-3 py-1.5 rounded-full text-sm font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
                                 View Post <ExternalLink size={10} />
                               </span>
                             </div>
@@ -453,7 +453,7 @@ const SocialFeed: React.FC = () => {
                                 <div className="flex items-center gap-1.5">
                                   <h4 className="text-[14px] font-black text-archive-charcoal leading-none">{post.authorName}</h4>
                                 </div>
-                                <span className="text-[13px] font-bold tracking-wide text-archive-charcoal/40">{post.timestamp}</span>
+                                <span className="text-sm font-bold tracking-wide text-archive-charcoal/40">{post.timestamp}</span>
                               </div>
                             </div>
                             <MoreHorizontal size={20} className="text-archive-charcoal/30 hover:text-black hidden sm:block" />
@@ -466,7 +466,7 @@ const SocialFeed: React.FC = () => {
                           <div className="aspect-video bg-archive-cream/50 rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
                             <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Post graphic" loading="lazy" decoding="async" />
                             <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                              <span className="bg-white/95 px-3 py-1.5 rounded-full text-[13px] font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
+                              <span className="bg-white/95 px-3 py-1.5 rounded-full text-sm font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
                                 View Post <ExternalLink size={10} />
                               </span>
                             </div>
@@ -548,7 +548,7 @@ const SocialFeed: React.FC = () => {
                               <div className="flex items-center gap-1">
                                 <h4 className="text-[14px] font-black text-archive-charcoal leading-none">{post.authorName}</h4>
                               </div>
-                              <span className="text-[13px] font-bold text-archive-charcoal/30 tracking-wide">{post.timestamp}</span>
+                              <span className="text-sm font-bold text-archive-charcoal/30 tracking-wide">{post.timestamp}</span>
                             </div>
                           </div>
                           <ExternalLink size={12} className="text-archive-charcoal/30 group-hover:text-archive-clay transition-colors" />
@@ -557,7 +557,7 @@ const SocialFeed: React.FC = () => {
                         <div className="aspect-square rounded-xl overflow-hidden border border-black/5 relative group-hover:scale-[1.01] transition-transform duration-500">
                           <img src={post.mediaUrl} className="w-full h-full object-cover transition-all duration-500" alt="Instagram creative" loading="lazy" decoding="async" />
                           <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <span className="bg-white/95 px-3 py-1.5 rounded-full text-[13px] font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
+                            <span className="bg-white/95 px-3 py-1.5 rounded-full text-sm font-black tracking-wide text-archive-charcoal flex items-center gap-1 shadow-md">
                               View on IG <ExternalLink size={10} />
                             </span>
                           </div>

@@ -466,7 +466,7 @@ const EnquiryFormPage: React.FC = () => {
                 {banner.badge}
               </span>
             </div>
-            <h1 className="text-3xl md:text-5xl font-bold tracking-tight text-archive-charcoal">
+            <h1 className="font-sora text-3xl md:text-5xl font-bold tracking-tight text-archive-charcoal">
               {banner.title}
             </h1>
           </div>
@@ -583,7 +583,7 @@ const EnquiryFormPage: React.FC = () => {
                           </span>
                         )}
                         {loc.venue && (
-                          <span className="text-[11px] text-archive-charcoal/60 mt-1">
+                          <span className="text-xs text-archive-charcoal/60 mt-1">
                             {loc.venue}
                           </span>
                         )}

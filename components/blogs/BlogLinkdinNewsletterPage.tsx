@@ -25,7 +25,7 @@ export default function BlogLinkdinNewsletterPage() {
             <span>8 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Top Global Buyers Visiting Intex Bangladesh 2026:{" "}
             <span className="text-archive-clay">
               Why This Textile Fair in Bangladesh Is a Must-Attend Sourcing Destination
@@ -34,7 +34,7 @@ export default function BlogLinkdinNewsletterPage() {
 
           <div className="border-b border-archive-charcoal/10 mb-8" />
 
-          <div className="intex-blog-body space-y-5 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-5 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p className="text-lg text-archive-charcoal font-medium leading-relaxed">
               As Bangladesh strengthens its position as the world&apos;s second-largest apparel exporting nation, the demand for innovative fabrics, sustainable materials, functional textiles, trims, accessories, and next-generation sourcing solutions continues to grow rapidly. With apparel exports exceeding USD 45 billion annually and the country supplying some of the world&apos;s biggest fashion brands, sourcing has become more strategic than ever.
             </p>

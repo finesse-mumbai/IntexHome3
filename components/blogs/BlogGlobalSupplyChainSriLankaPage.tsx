@@ -25,7 +25,7 @@ export default function BlogGlobalSupplyChainSriLankaPage() {
             <span>6 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Where the Global Textile Supply Chain{" "}
             <span className="text-archive-clay">Meets Sri Lanka&apos;s Apparel Excellence</span>
           </h1>
@@ -40,7 +40,7 @@ export default function BlogGlobalSupplyChainSriLankaPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p className="text-lg text-archive-charcoal font-medium">
               Every successful apparel industry is built on two essentials—access to the right products and access to the right partners.
             </p>

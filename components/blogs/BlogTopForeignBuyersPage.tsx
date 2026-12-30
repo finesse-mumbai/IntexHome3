@@ -58,7 +58,7 @@ export default function BlogTopForeignBuyersPage() {
           {/* Hero Section */}
           <div>
 
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           The Top 10 Foreign Companies Purchasing <span className="text-[#F27B35]">Bangladeshi Garments</span>
         </h1>
 

@@ -25,7 +25,7 @@ export default function BlogOpeningDayPage() {
             <span>8 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Intex Bangladesh 2026 Set to Open in Dhaka,{" "}
             <span className="text-archive-clay">
               Bringing Global Textile Leaders Together for Sourcing, Innovation &amp; Collaboration
@@ -34,7 +34,7 @@ export default function BlogOpeningDayPage() {
 
           <div className="border-b border-archive-charcoal/10 mb-8" />
 
-          <div className="intex-blog-body space-y-5 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-5 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p>A new chapter in global textile sourcing is set to begin tomorrow.</p>
             <p>
               <strong>Intex Bangladesh 2026</strong>, South Asia&rsquo;s premier international textile sourcing platform, will officially open on <strong>18 June 2026</strong> at the <strong>International Convention City Bashundhara (ICCB), Dhaka</strong>, bringing together the global textile community for three days of business networking, sourcing opportunities, innovation, knowledge exchange, and cross-border collaboration.

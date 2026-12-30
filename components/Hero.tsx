@@ -79,7 +79,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
       <div className="space-y-3.5">
         <div className="flex items-center justify-end gap-2">
           {ev.featured ? (
-            <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-[10px] font-black tracking-wide transition-colors">
+            <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-xs font-black tracking-wide transition-colors">
               <span className="relative flex w-1.5 h-1.5">
                 <span className="absolute inset-0 rounded-full bg-archive-clay group-hover:bg-white animate-ping" />
                 <span className="relative w-1.5 h-1.5 rounded-full bg-archive-clay group-hover:bg-white" />
@@ -112,7 +112,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
             </div>
           )}
           {days !== null && (
-            <div className={`pt-1 text-[11px] font-black tracking-wide ${dark ? 'text-white/80' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
+            <div className={`pt-1 text-xs font-black tracking-wide ${dark ? 'text-white/80' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
               Starts in <span className="tabular-nums">{days}</span> days
             </div>
           )}

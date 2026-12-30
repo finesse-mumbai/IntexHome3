@@ -571,7 +571,7 @@ const ExhibitorsTestimonialPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <div className="flex flex-col gap-12">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Exhibitor <br />
               <span className="text-white">Testimonials</span>
             </h1>
@@ -681,19 +681,19 @@ const ExhibitorsTestimonialPage: React.FC = () => {
           <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter mb-4">
             Ready to <span className="text-archive-clay">Join Intex?</span>
           </h2>
-          <p className="text-white/60 text-[15px] font-bold tracking-widest max-w-2xl mx-auto mb-10 leading-relaxed">
+          <p className="text-white/60 text-base font-bold tracking-widest max-w-2xl mx-auto mb-10 leading-relaxed">
             Secure your booth space or register as a buyer for the upcoming editions.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 w-full">
             <a
               href="#enquiry-form"
-              className="px-12 py-6 bg-archive-clay text-white font-black text-[15px] tracking-[0.3em] hover:bg-white hover:text-archive-charcoal transition-all w-full sm:w-auto uppercase shadow-xl text-center"
+              className="px-12 py-6 bg-archive-clay text-white font-black text-base tracking-[0.3em] hover:bg-white hover:text-archive-charcoal transition-all w-full sm:w-auto uppercase shadow-xl text-center"
             >
               Exhibitor Enquiry
             </a>
             <Link
               to="/buyer-registration?country=sl"
-              className="px-12 py-6 border border-white/20 text-white font-black text-[15px] tracking-[0.3em] hover:bg-white hover:text-archive-charcoal hover:border-white transition-all w-full sm:w-auto uppercase text-center"
+              className="px-12 py-6 border border-white/20 text-white font-black text-base tracking-[0.3em] hover:bg-white hover:text-archive-charcoal hover:border-white transition-all w-full sm:w-auto uppercase text-center"
             >
               Buyer Registration
             </Link>

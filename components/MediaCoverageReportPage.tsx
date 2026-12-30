@@ -46,7 +46,7 @@ const MediaCoverageReportPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-24">
         <div className="flex flex-col gap-12">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               COVERAGE <br />
               <span className="text-white">REPORTS</span>
             </h1>

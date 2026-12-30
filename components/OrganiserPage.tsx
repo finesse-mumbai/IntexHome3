@@ -23,7 +23,7 @@ const OrganiserPage: React.FC = () => {
                 loading="lazy" decoding="async" />
             </div>
             <div className="space-y-6 text-center md:text-left">
-              <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.9] text-archive-charcoal max-w-2xl uppercase">
+              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal max-w-2xl uppercase">
                 Worldex India Exhibition & <span>Promotion Pvt. Ltd.</span>
               </h1>
             </div>
@@ -50,19 +50,19 @@ const OrganiserPage: React.FC = () => {
             </div>
           </div>
           <div className="lg:col-span-8 space-y-6">
-            <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/85">
+            <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/85">
               Worldex India Exhibition & Promotion Pvt. Ltd. is a vertically integrated international trade promotion company, established in 2004, with headquarters in Mumbai and a branch office in New Delhi. For more than 21 years, Worldex India has been building bridges between businesses, markets and opportunities—connecting global suppliers with buyers and helping Indian enterprises access international markets.
             </p>
-            <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/80">
+            <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/80">
               Our business goes beyond organising exhibitions. We conceptualise, develop and deliver international B2B trade shows, conferences, summits, seminars, buyer-seller meets, business-matching programmes and inbound and outbound trade missions across India, South Asia and international markets. We also represent international trade bodies and exhibition organisers, working closely with governments, export councils, chambers of commerce, federations and industry associations to create meaningful business platforms.
             </p>
-            <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/80">
+            <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/80">
               With an integrated in-house ecosystem covering exhibition management, sales and marketing, PR and publicity, content development, market research, creative and design, digital marketing, website and mobile-app development, logistics, production and exhibition services, Worldex India provides end-to-end solutions from concept to execution.
             </p>
-            <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/80">
+            <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/80">
               Our capabilities also extend into trade publications, e-commerce and digital business platforms, enabling businesses to remain connected beyond the physical exhibition floor. Through technology-led initiatives and business-matching solutions, we continue to build new ways for companies to discover partners, generate leads and expand their international networks.
             </p>
-            <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/80">
+            <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/80">
               Over the years, Worldex India has built strong relationships with leading international organisations and trade bodies, including Hong Kong Trade Development Council (HKTDC), Taiwan Textile Federation (TTF) and China Council for the Promotion of International Trade (CCPIT), among others. These partnerships, combined with our regional network and industry relationships, enable us to open doors to new markets and create opportunities that extend well beyond the exhibition itself.
             </p>
 
@@ -70,7 +70,7 @@ const OrganiserPage: React.FC = () => {
               <h3 className="text-xl md:text-2xl font-black uppercase text-archive-clay tracking-tight leading-snug">
                 WE DON'T JUST ORGANISE EVENTS. <span className="text-white">WE CREATE MARKET ACCESS.</span>
               </h3>
-              <p className="text-[15px] md:text-[16px] font-medium leading-relaxed text-white/80">
+              <p className="text-base md:text-[16px] font-medium leading-relaxed text-white/80">
                 From bringing international suppliers into high-growth South Asian markets to taking Indian businesses into emerging and developed global markets, Worldex India exists to create genuine connections, generate business opportunities and turn international trade potential into real-world partnerships.
               </p>
             </div>

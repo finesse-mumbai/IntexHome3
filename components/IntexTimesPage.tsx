@@ -195,7 +195,7 @@ const IntexTimesPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="flex flex-col gap-10">
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               INTEX <br />
               <span className="text-white">TIMES</span>
             </h1>
@@ -216,7 +216,7 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={ev}
                     onClick={() => setActiveEvent(ev)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${activeEvent === ev
+                    className={`px-6 py-3 text-sm font-black tracking-widest border rounded-xl transition-all uppercase ${activeEvent === ev
                         ? 'bg-archive-charcoal text-white border-archive-charcoal'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
                       }`}
@@ -237,7 +237,7 @@ const IntexTimesPage: React.FC = () => {
                   <button
                     key={yr}
                     onClick={() => setActiveYear(yr)}
-                    className={`px-6 py-3 text-[13px] font-black tracking-widest border rounded-xl transition-all uppercase ${activeYear === yr
+                    className={`px-6 py-3 text-sm font-black tracking-widest border rounded-xl transition-all uppercase ${activeYear === yr
                         ? 'bg-archive-clay border-archive-clay text-white'
                         : 'bg-white/60 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'
                       }`}
@@ -303,10 +303,10 @@ const IntexTimesPage: React.FC = () => {
                     <div className="shrink-0 p-5 pt-3.5 flex flex-col justify-between gap-3.5 group-hover:text-white transition-colors duration-500">
                       <div className="space-y-1.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <span className="text-[11px] font-black tracking-[0.18em] text-archive-clay uppercase">
+                          <span className="text-xs font-black tracking-[0.18em] text-archive-clay uppercase">
                             {bulletin.event} · {bulletin.year}
                           </span>
-                          <span className="text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
+                          <span className="text-xs font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
                             {bulletin.type}
                           </span>
                         </div>
@@ -320,7 +320,7 @@ const IntexTimesPage: React.FC = () => {
                           href={bulletin.pdfLink}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 py-3 px-4 rounded-xl bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2 text-[11px] font-black tracking-[0.2em] uppercase"
+                          className="flex-1 py-3 px-4 rounded-xl bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2 text-xs font-black tracking-[0.2em] uppercase"
                         >
                           <span>VIEW PDF</span>
                           <ExternalLink size={13} />

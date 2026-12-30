@@ -46,7 +46,7 @@ export default function BlogSustainableCottonPage() {
           {/* Hero Section */}
           <div className="mb-12">
 
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           Global Cotton Demand Evolution: <span className="text-[#F27B35]">Why Certified Sustainable Cotton is Reshaping Sourcing Strategies</span>
         </h1>
 
@@ -150,7 +150,7 @@ export default function BlogSustainableCottonPage() {
           </p>
           <Link
             to="/buyer-registration"
-            className="inline-block px-10 py-4 bg-[#F27B35] text-white font-bold rounded-full hover:bg-orange-600 transition-all transform hover:scale-105 active:scale-95 text-[15px]"
+            className="inline-block px-10 py-4 bg-[#F27B35] text-white font-bold rounded-full hover:bg-orange-600 transition-all transform hover:scale-105 active:scale-95 text-base"
           >
             Register as a Visitor
           </Link>

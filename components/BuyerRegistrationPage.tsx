@@ -675,7 +675,7 @@ export const BuyerRegistrationPage: React.FC = () => {
             <div>
               {isIndonesiaSelected && (
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="px-3 py-1 rounded-full bg-archive-clay text-white text-[11px] font-black tracking-widest uppercase shadow-sm">
+                  <span className="px-3 py-1 rounded-full bg-archive-clay text-white text-xs font-black tracking-widest uppercase shadow-sm">
                     ASEAN Flagship Edition
                   </span>
                   <span className="text-xs font-bold text-archive-charcoal/70">
@@ -683,7 +683,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   </span>
                 </div>
               )}
-              <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal tracking-tight uppercase leading-none">
+              <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal tracking-tight uppercase leading-none">
                 {isIndonesiaSelected ? 'Intex Indonesia · Pre-Buyer Registration' : 'Pre-Buyer Registration'}
               </h1>
               <p className="mt-3 text-sm md:text-base text-archive-charcoal/70 max-w-2xl font-medium leading-relaxed">
@@ -711,7 +711,7 @@ export const BuyerRegistrationPage: React.FC = () => {
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-white rounded-3xl p-8 border border-archive-charcoal/10 shadow-xl space-y-6">
               <div className="border-b border-archive-charcoal/10 pb-5">
-                <span className="text-[11px] font-black tracking-widest text-archive-clay uppercase block mb-1">
+                <span className="text-xs font-black tracking-widest text-archive-clay uppercase block mb-1">
                   Visitor Information
                 </span>
                 <h3 className="text-xl font-black text-archive-charcoal uppercase tracking-tight">
@@ -765,7 +765,7 @@ export const BuyerRegistrationPage: React.FC = () => {
 
               {/* Direct Support Contacts */}
               <div className="pt-4 border-t border-archive-charcoal/10 space-y-3">
-                <span className="text-[11px] font-black tracking-widest text-archive-charcoal/60 uppercase block">
+                <span className="text-xs font-black tracking-widest text-archive-charcoal/60 uppercase block">
                   Registration Queries / Helpline
                 </span>
 
@@ -783,10 +783,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                     </div>
                     <div>
                       <span className="text-xs font-black text-archive-charcoal block group-hover:text-emerald-700">Ashwini Vichare</span>
-                      <span className="text-[11px] text-archive-charcoal/60">+91 8779520639</span>
+                      <span className="text-xs text-archive-charcoal/60">+91 8779520639</span>
                     </div>
                   </div>
-                  <span className="text-[11px] font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
+                  <span className="text-xs font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
                 </a>
 
                 <a
@@ -801,10 +801,10 @@ export const BuyerRegistrationPage: React.FC = () => {
                     </div>
                     <div>
                       <span className="text-xs font-black text-archive-charcoal block group-hover:text-emerald-700">Zahir Merchant</span>
-                      <span className="text-[11px] text-archive-charcoal/60">+91 7506028359</span>
+                      <span className="text-xs text-archive-charcoal/60">+91 7506028359</span>
                     </div>
                   </div>
-                  <span className="text-[11px] font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
+                  <span className="text-xs font-bold text-emerald-600 uppercase tracking-wide">WhatsApp</span>
                 </a>
               </div>
             </div>
@@ -864,7 +864,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       />
                     </div>
                     <span className="text-xs font-bold text-archive-clay mt-2">18-19-20 June 2026</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">ICCB, Dhaka</span>
+                    <span className="text-xs text-archive-charcoal/60 mt-0.5">ICCB, Dhaka</span>
                   </label>
 
                   <label
@@ -885,7 +885,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       />
                     </div>
                     <span className="text-xs font-bold text-archive-clay mt-2">5-6-7 August 2026</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">BMICH, Colombo</span>
+                    <span className="text-xs text-archive-charcoal/60 mt-0.5">BMICH, Colombo</span>
                   </label>
 
                   <label
@@ -897,7 +897,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-1.5">
                         <span className="font-black text-sm text-archive-charcoal uppercase">Indonesia</span>
-                        <span className="px-1.5 py-0.5 text-[9px] font-black uppercase rounded bg-archive-clay text-white">ASEAN</span>
+                        <span className="px-1.5 py-0.5 text-xs font-black uppercase rounded bg-archive-clay text-white">ASEAN</span>
                       </div>
                       <input
                         type="radio"
@@ -909,7 +909,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       />
                     </div>
                     <span className="text-xs font-bold text-archive-clay mt-2">11-12-13 November 2027</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">JICC, Jakarta</span>
+                    <span className="text-xs text-archive-charcoal/60 mt-0.5">JICC, Jakarta</span>
                   </label>
 
                   <label
@@ -930,7 +930,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       />
                     </div>
                     <span className="text-xs font-bold text-archive-clay mt-2">Venue Announcing Soon</span>
-                    <span className="text-[11px] text-archive-charcoal/60 mt-0.5">Dates to be announced</span>
+                    <span className="text-xs text-archive-charcoal/60 mt-0.5">Dates to be announced</span>
                   </label>
                 </div>
 
@@ -974,7 +974,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.name ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.name && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.name}</span>}
+                    {errors.name && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.name}</span>}
                   </div>
 
                   <div>
@@ -990,7 +990,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.organisation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.organisation && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.organisation}</span>}
+                    {errors.organisation && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.organisation}</span>}
                   </div>
 
                   <div>
@@ -1006,7 +1006,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.primary_email ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.primary_email && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.primary_email}</span>}
+                    {errors.primary_email && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.primary_email}</span>}
                   </div>
 
                   <div>
@@ -1036,7 +1036,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.designation ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.designation && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.designation}</span>}
+                    {errors.designation && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.designation}</span>}
                   </div>
 
                   <div>
@@ -1052,7 +1052,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.department ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.department && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.department}</span>}
+                    {errors.department && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.department}</span>}
                   </div>
 
                   <div className="md:col-span-2">
@@ -1068,7 +1068,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.brand_handle ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.brand_handle && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.brand_handle}</span>}
+                    {errors.brand_handle && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.brand_handle}</span>}
                   </div>
 
                   <div className="md:col-span-2">
@@ -1084,7 +1084,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.address ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.address && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.address}</span>}
+                    {errors.address && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.address}</span>}
                   </div>
 
                   <div>
@@ -1105,7 +1105,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                         </option>
                       ))}
                     </select>
-                    {errors.country && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.country}</span>}
+                    {errors.country && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.country}</span>}
                   </div>
 
                   <div>
@@ -1121,7 +1121,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.state ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.state && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.state}</span>}
+                    {errors.state && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.state}</span>}
                   </div>
 
                   <div>
@@ -1137,7 +1137,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.city ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.city && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.city}</span>}
+                    {errors.city && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.city}</span>}
                   </div>
 
                   <div>
@@ -1153,7 +1153,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                       className={`w-full h-11 px-4 rounded-xl border ${errors.pincode ? 'border-red-500 bg-red-50/30' : 'border-gray-200 bg-gray-50'
                         } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                     />
-                    {errors.pincode && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.pincode}</span>}
+                    {errors.pincode && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.pincode}</span>}
                   </div>
 
                   {/* Telephone with Country Code */}
@@ -1175,7 +1175,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                           } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                       />
                     </div>
-                    {errors.telephone && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.telephone}</span>}
+                    {errors.telephone && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.telephone}</span>}
                   </div>
 
                   {/* Mobile with Country Code */}
@@ -1197,7 +1197,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                           } text-sm focus:outline-none focus:border-archive-clay focus:bg-white transition-all`}
                       />
                     </div>
-                    {errors.mobile && <span className="text-[11px] font-bold text-red-500 mt-1 block">{errors.mobile}</span>}
+                    {errors.mobile && <span className="text-xs font-bold text-red-500 mt-1 block">{errors.mobile}</span>}
                   </div>
 
                   <div className="md:col-span-2">
@@ -1268,7 +1268,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   {accordions.natureBusiness ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                 </div>
 
-                {errors.nob && <span className="text-[11px] font-bold text-red-500 block">{errors.nob}</span>}
+                {errors.nob && <span className="text-xs font-bold text-red-500 block">{errors.nob}</span>}
 
                 {accordions.natureBusiness && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 pt-2">
@@ -1314,7 +1314,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   {accordions.garments ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                 </div>
 
-                {errors.garment_ind && <span className="text-[11px] font-bold text-red-500 block">{errors.garment_ind}</span>}
+                {errors.garment_ind && <span className="text-xs font-bold text-red-500 block">{errors.garment_ind}</span>}
 
                 {accordions.garments && (
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5 pt-2">
@@ -1352,7 +1352,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   <span className="text-xs font-bold text-red-500">* Select applicable</span>
                 </div>
 
-                {errors.products && <span className="text-[11px] font-bold text-red-500 block">{errors.products}</span>}
+                {errors.products && <span className="text-xs font-bold text-red-500 block">{errors.products}</span>}
 
                 {/* Sub-Accordion 1: Yarns */}
                 <div className="border border-gray-200 rounded-2xl overflow-hidden">
@@ -1544,7 +1544,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   <label className="text-xs font-black uppercase text-archive-charcoal/80 block mb-2">
                     What sourcing channels do you currently use? *
                   </label>
-                  {errors.source_channel && <span className="text-[11px] font-bold text-red-500 block mb-2">{errors.source_channel}</span>}
+                  {errors.source_channel && <span className="text-xs font-bold text-red-500 block mb-2">{errors.source_channel}</span>}
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                     {SOURCING_CHANNELS.map(ch => {
                       const isChecked = formData.source_channel.includes(ch);
@@ -1574,7 +1574,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   <label className="text-xs font-black uppercase text-archive-charcoal/80 block mb-2">
                     Your target import markets are? *
                   </label>
-                  {errors.target_markets && <span className="text-[11px] font-bold text-red-500 block mb-2">{errors.target_markets}</span>}
+                  {errors.target_markets && <span className="text-xs font-bold text-red-500 block mb-2">{errors.target_markets}</span>}
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2">
                     {TARGET_MARKETS.map(tm => {
                       const isChecked = formData.target_markets.includes(tm);
@@ -1741,7 +1741,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => toggleAccordion('termsDetails')}
-                    className="text-[11px] font-bold text-archive-clay flex items-center gap-1 hover:underline ml-7"
+                    className="text-xs font-bold text-archive-clay flex items-center gap-1 hover:underline ml-7"
                   >
                     <span>View Privacy & Data Usage Details</span>
                     {accordions.termsDetails ? <ChevronUp size={12} /> : <ChevronDown size={12} />}
@@ -1751,7 +1751,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                     <motion.div
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: 'auto' }}
-                      className="text-[11px] text-archive-charcoal/70 leading-relaxed space-y-1.5 ml-7 pt-2 border-t border-gray-200"
+                      className="text-xs text-archive-charcoal/70 leading-relaxed space-y-1.5 ml-7 pt-2 border-t border-gray-200"
                     >
                       <p>
                         I agree that the above information may be used by Worldex India Exhibition & Promotion Pvt. Ltd. for incorporation in their databases for business matching & trade promotional activities.
@@ -1763,7 +1763,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                   )}
                 </div>
 
-                {errors.agree && <span className="text-[11px] font-bold text-red-500 block">{errors.agree}</span>}
+                {errors.agree && <span className="text-xs font-bold text-red-500 block">{errors.agree}</span>}
 
                 <div className="flex flex-col sm:flex-row items-center justify-end gap-4 pt-4">
                   <button

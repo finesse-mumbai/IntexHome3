@@ -333,7 +333,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                   </span>
                 </div>
 
-                <h1 className="text-4xl md:text-6xl font-black text-archive-charcoal uppercase tracking-tight leading-[0.95]">
+                <h1 className="font-sora text-4xl md:text-6xl font-bold text-archive-charcoal uppercase tracking-tight leading-[1.08]">
                   {event.title}
                 </h1>
 

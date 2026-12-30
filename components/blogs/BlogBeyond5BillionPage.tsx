@@ -25,7 +25,7 @@ export default function BlogBeyond5BillionPage() {
             <span>12 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Beyond the $5 Billion Milestone:{" "}
             <span className="text-archive-clay">
               How Sri Lanka&apos;s Apparel Industry is Shaping the Next Global Sourcing Revolution
@@ -42,7 +42,7 @@ export default function BlogBeyond5BillionPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p className="text-lg text-archive-charcoal font-medium">
               <strong>There is something remarkably different about Sri Lanka&apos;s apparel industry.</strong>
             </p>

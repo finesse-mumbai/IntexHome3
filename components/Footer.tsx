@@ -225,7 +225,7 @@ const Footer: React.FC = () => {
                 className="group flex w-full items-center justify-between rounded-2xl border border-white/15 bg-white/[0.03] px-7 py-5 text-left transition-all duration-400 hover:border-archive-clay/60 hover:bg-archive-clay/[0.08]"
               >
                 <div className="flex flex-col gap-1.5">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.22em] text-archive-clay/90">
+                  <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.22em] text-archive-clay/90">
                     <span className="h-[2px] w-4 bg-archive-clay transition-all duration-300 group-hover:w-7" />
                     Back to Top
                   </span>

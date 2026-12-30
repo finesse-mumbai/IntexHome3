@@ -22,14 +22,14 @@ const IntexAseanPage: React.FC = () => {
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Left Column: Title, Event Specs & CTA Buttons */}
               <div className="lg:col-span-7 space-y-8">
-                <h1 className="text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight leading-[0.92] text-archive-charcoal">
+                <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
                   Intex Indonesia <span className="text-archive-clay">2027</span>
                 </h1>
 
                 {/* Event Specifications */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2 max-w-lg">
                   <div className="space-y-1">
-                    <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                    <span className="text-xs font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
                       <Calendar size={13} className="text-archive-clay" /> Event Date
                     </span>
                     <p className="text-lg sm:text-xl font-black text-slate-900 pt-0.5 leading-snug">
@@ -39,7 +39,7 @@ const IntexAseanPage: React.FC = () => {
                   </div>
 
                   <div className="space-y-1">
-                    <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                    <span className="text-xs font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
                       <Globe size={13} className="text-archive-clay" /> Sourcing Hub
                     </span>
                     <p className="text-lg sm:text-xl font-black text-slate-900 pt-0.5 leading-snug">

@@ -97,7 +97,7 @@ export default function BlogTopExportersPage() {
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
           <div className="mb-12">
 
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           Top 10 Garment Exporters in Bangladesh: <span className="text-[#F27B35]">Industry Leaders Powering Global Apparel</span>
         </h1>
 

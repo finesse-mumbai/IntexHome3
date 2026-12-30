@@ -44,7 +44,7 @@ export default function BlogCottonToMmfPage() {
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
           <div className="mb-12">
 
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-8 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-8 blog-hero-content">
           From Cotton to MMF: How Bangladesh’s Garment Exports Are Entering a <span className="text-[#F27B35]">New Growth Era</span>
         </h1>
 

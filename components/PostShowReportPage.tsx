@@ -74,7 +74,7 @@ const PostShowReportPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <div className="flex flex-col gap-10">
           <div>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               POST SHOW <br className="hidden lg:inline" />
               <span className="text-white">REPORTS</span>
             </h1>
@@ -83,13 +83,13 @@ const PostShowReportPage: React.FC = () => {
           {/* Country & Year Filters */}
           <div className="flex flex-col lg:flex-row gap-8 border-y border-archive-charcoal/10 py-8">
             <div className="space-y-3">
-              <span className="text-[13px] font-black tracking-widest opacity-40 uppercase block">Country Edition</span>
+              <span className="text-sm font-black tracking-widest opacity-40 uppercase block">Country Edition</span>
               <div className="flex flex-wrap gap-1.5 rounded-2xl border border-archive-charcoal/10 bg-white/80 p-1.5 shadow-sm">
                 {COUNTRIES.map((country) => (
                   <button
                     key={country}
                     onClick={() => handleCountryChange(country)}
-                    className={`px-5 md:px-6 py-2.5 rounded-xl text-[13px] md:text-[14px] font-black tracking-widest transition-all uppercase ${filterCountry === country ? 'bg-archive-clay text-white shadow-sm' : 'text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-archive-cream/40'}`}
+                    className={`px-5 md:px-6 py-2.5 rounded-xl text-sm md:text-[14px] font-black tracking-widest transition-all uppercase ${filterCountry === country ? 'bg-archive-clay text-white shadow-sm' : 'text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-archive-cream/40'}`}
                   >
                     {country}
                   </button>
@@ -98,13 +98,13 @@ const PostShowReportPage: React.FC = () => {
             </div>
 
             <div className="space-y-3">
-              <span className="text-[13px] font-black tracking-widest opacity-40 uppercase block">Year</span>
+              <span className="text-sm font-black tracking-widest opacity-40 uppercase block">Year</span>
               <div className="flex flex-wrap gap-1.5 rounded-2xl border border-archive-charcoal/10 bg-white/80 p-1.5 shadow-sm">
                 {years.map((yr) => (
                   <button
                     key={yr}
                     onClick={() => setFilterYear(yr)}
-                    className={`px-4 md:px-5 py-2.5 rounded-xl text-[13px] md:text-[14px] font-black tracking-widest transition-all uppercase ${filterYear === yr ? 'bg-archive-charcoal text-white shadow-sm' : 'text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-archive-cream/40'}`}
+                    className={`px-4 md:px-5 py-2.5 rounded-xl text-sm md:text-[14px] font-black tracking-widest transition-all uppercase ${filterYear === yr ? 'bg-archive-charcoal text-white shadow-sm' : 'text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-archive-cream/40'}`}
                   >
                     {yr}
                   </button>
@@ -164,7 +164,7 @@ const PostShowReportPage: React.FC = () => {
                     <div className="bg-archive-charcoal/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-[12px] font-mono font-black group-hover:bg-archive-clay transition-colors shadow-sm">
                       {report.year}
                     </div>
-                    <div className="bg-archive-clay/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-[11px] font-black tracking-widest uppercase shadow-sm">
+                    <div className="bg-archive-clay/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-xs font-black tracking-widest uppercase shadow-sm">
                       {report.country}
                     </div>
                   </div>

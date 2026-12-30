@@ -145,7 +145,7 @@ const PhotoGalleryPage: React.FC = () => {
       <section className="relative z-10 mx-auto mb-12 max-w-[1440px] px-6 md:px-12">
         <div className="flex flex-col gap-10">
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-8xl font-black uppercase tracking-tighter leading-[0.85] text-white">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-white">
               PHOTO{' '}
               <span className="text-archive-clay">GALLERY</span>
             </h1>
@@ -185,7 +185,7 @@ const PhotoGalleryPage: React.FC = () => {
                   </div>
 
                   <div className="space-y-3">
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-[0.2em] text-white/50">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-[0.2em] text-white/50">
                       <Calendar size={12} className="text-archive-clay" />
                       Select Edition Year
                     </span>
@@ -297,7 +297,7 @@ const PhotoGalleryPage: React.FC = () => {
                   <h2 className="text-2xl font-black uppercase leading-tight">
                     Intex {selectedAsset.event}
                   </h2>
-                  <div className="space-y-3 text-[13px] font-bold uppercase tracking-wider text-white/70">
+                  <div className="space-y-3 text-sm font-bold uppercase tracking-wider text-white/70">
                     <p className="flex items-center gap-2">
                       <Calendar size={14} className="text-archive-clay" /> Year: {selectedAsset.year}
                     </p>
@@ -327,7 +327,7 @@ const PhotoGalleryPage: React.FC = () => {
                   </div>
                   <button
                     onClick={() => setSelectedAsset(null)}
-                    className="rounded-xl bg-archive-charcoal px-5 py-2.5 text-[13px] font-black uppercase tracking-widest text-white transition-colors hover:bg-archive-clay"
+                    className="rounded-xl bg-archive-charcoal px-5 py-2.5 text-sm font-black uppercase tracking-widest text-white transition-colors hover:bg-archive-clay"
                   >
                     Close
                   </button>
@@ -450,7 +450,7 @@ const EditionGallery: React.FC<{
             <div className="absolute inset-x-0 bottom-0 translate-y-3 p-4 text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
               <div className="flex items-end justify-between gap-4">
                 <div className="space-y-1">
-                  <span className="text-[11px] font-black uppercase tracking-widest text-archive-clay">
+                  <span className="text-xs font-black uppercase tracking-widest text-archive-clay">
                     {edition.event} · {edition.year}
                   </span>
                   <p className="text-xs font-black uppercase tracking-tight text-white/90">Click to expand</p>

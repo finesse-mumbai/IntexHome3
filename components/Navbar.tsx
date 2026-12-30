@@ -295,7 +295,7 @@ const Navbar: React.FC = () => {
                                   href={child.link}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="text-[13px] font-bold tracking-normal hover:text-archive-clay transition-all flex items-center justify-between group/sub py-1"
+                                  className="text-sm font-bold tracking-normal hover:text-archive-clay transition-all flex items-center justify-between group/sub py-1"
                                 >
                                   <span className="flex items-center gap-3">
                                     {ChildIcon && (
@@ -311,7 +311,7 @@ const Navbar: React.FC = () => {
                                 <Link
                                   key={child.label}
                                   to={child.link}
-                                  className="text-[13px] font-bold tracking-normal hover:text-archive-clay transition-all flex items-center justify-between group/sub py-1"
+                                  className="text-sm font-bold tracking-normal hover:text-archive-clay transition-all flex items-center justify-between group/sub py-1"
                                 >
                                   <span className="flex items-center gap-3">
                                     {ChildIcon && (

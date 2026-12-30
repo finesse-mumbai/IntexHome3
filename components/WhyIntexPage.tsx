@@ -113,7 +113,7 @@ const WhyIntexPage: React.FC = () => {
       <section className="max-w-[1440px] mx-auto mb-32">
         <div className="flex">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Why <br />
               <span className="text-white">Intex South Asia</span>
             </h1>
@@ -137,13 +137,13 @@ const WhyIntexPage: React.FC = () => {
 
           {/* Three Markets Breakdown */}
           <div className="space-y-6">
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">Bangladesh brings scale.</strong> With US$38.8 billion in garment exports, RMG accounting for 81.5% of national exports, and a textile manufacturing market of approximately US$48.6 billion, the country is targeting US$100 billion in apparel exports by 2030. Its next growth phase is already moving beyond cotton, with rising demand for MMF, functional textiles, sustainable materials and higher-value products.
             </p>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">Sri Lanka brings precision and premium manufacturing.</strong> Its textile and apparel exports reached approximately US$5.02 billion in 2025, growing 5.42% year-on-year, as the industry continues to build its reputation for quality, sustainability, innovation and high-value apparel. With an ambition to reach US$8 billion in apparel exports by 2030, the need for advanced materials, specialised inputs and manufacturing solutions is accelerating.
             </p>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               <strong className="text-archive-charcoal font-bold text-base md:text-[17px]">India brings depth and diversity.</strong> With a domestic textile and apparel market valued at approximately US$194 billion in 2025–26, growing at around 5% annually, and nearly 80% of market activity driven by domestic consumption, India represents both a manufacturing powerhouse and a massive consumption opportunity. Textile and apparel exports, reached approximately US$35.8 billion in 2025–26, while the industry is targeting US$350 billion by 2030.
             </p>
           </div>
@@ -154,10 +154,10 @@ const WhyIntexPage: React.FC = () => {
               THREE MARKETS. THREE DIFFERENT STRENGTHS. <br className="hidden md:inline" />
               <span className="text-archive-clay">ONE EXTRAORDINARY SOURCING OPPORTUNITY.</span>
             </h3>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               What makes South Asia particularly powerful is not simply the size of these individual markets, but the complementary nature of their textile ecosystems. From Bangladesh’s export-driven apparel manufacturing and Sri Lanka’s premium production capabilities to India’s vast fibre-to-fashion value chain, the region offers global suppliers multiple routes into the same rapidly evolving industry.
             </p>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               For international suppliers, this means access to markets where production is expanding, sourcing strategies are diversifying, technology is advancing and demand for better materials and higher-value solutions is accelerating.
             </p>
           </div>
@@ -167,10 +167,10 @@ const WhyIntexPage: React.FC = () => {
             <h3 className="text-xl md:text-3xl font-black tracking-tight text-archive-charcoal uppercase leading-tight">
               AND THAT IS WHERE <span className="text-archive-clay">INTEX SOUTH ASIA COMES IN.</span>
             </h3>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               Intex connects this demand directly with the global supply community—bringing international manufacturers and suppliers of fibres, yarns, fabrics, denim, MMF, trims, accessories, sustainable materials, functional textiles, performance solutions and next-generation textile technologies face-to-face with manufacturers, exporters, sourcing houses, brands, buying offices and industry decision-makers.
             </p>
-            <p className="text-[15px] md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
+            <p className="text-base md:text-base leading-relaxed text-archive-charcoal/80 font-medium">
               With 19 successful editions and 75,000+ qualified trade buyers, Intex has evolved into more than an exhibition. It is a strategic sourcing corridor into three of South Asia’s most important textile and apparel markets.
             </p>
             <p className="text-base md:text-lg leading-relaxed text-archive-charcoal font-semibold italic bg-white/50 py-4 px-6 rounded-lg shadow-sm">
@@ -283,7 +283,7 @@ const WhyIntexPage: React.FC = () => {
                       </h3>
 
                       {/* Tagline / Subtitle */}
-                      <p className="text-[11px] font-bold text-white/90 uppercase tracking-widest">
+                      <p className="text-xs font-bold text-white/90 uppercase tracking-widest">
                         {region.tagline}
                       </p>
                     </div>

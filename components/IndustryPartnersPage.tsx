@@ -56,7 +56,7 @@ export default function IndustryPartnersPage() {
       <section className="mx-auto mb-20 max-w-[1440px] px-6 md:px-12">
         <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-[0.85] text-archive-charcoal">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight leading-[1.08] text-archive-charcoal">
               INDUSTRY <br className="hidden lg:inline" />
               <span className="text-white">PARTNERS</span>
             </h1>
@@ -110,7 +110,7 @@ export default function IndustryPartnersPage() {
         {!filteredPartners.length && (
           <div className="flex flex-col items-center justify-center border border-dashed border-archive-charcoal/20 py-40 text-center">
             <Search size={40} className="mb-6 text-archive-clay/20" />
-            <span className="text-[15px] font-black uppercase tracking-[0.5em] text-archive-charcoal/30">NO PARTNERS INDEXED.</span>
+            <span className="text-base font-black uppercase tracking-[0.5em] text-archive-charcoal/30">NO PARTNERS INDEXED.</span>
           </div>
         )}
       </section>
@@ -143,12 +143,12 @@ const PartnerCard: React.FC<{ partner: Partner; idx: number }> = ({ partner, idx
       </div>
       <div className="space-y-4 pt-3">
         <div className="space-y-2">
-          <h3 className="text-[15px] font-semibold leading-tight tracking-tight text-archive-charcoal transition-colors group-hover:text-white">
+          <h3 className="text-base font-semibold leading-tight tracking-tight text-archive-charcoal transition-colors group-hover:text-white">
             {titleCaseName}
           </h3>
         </div>
         <div className="flex items-center justify-between border-t border-archive-charcoal/5 pt-4 group-hover:border-white/10">
-          <span className="text-[15px] font-black uppercase tracking-widest text-archive-charcoal/60 group-hover:text-archive-clay">Visit Website</span>
+          <span className="text-base font-black uppercase tracking-widest text-archive-charcoal/60 group-hover:text-archive-clay">Visit Website</span>
           {href && (
             <ArrowUpRight size={14} className="text-archive-clay" />
           )}

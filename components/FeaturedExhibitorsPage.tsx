@@ -121,7 +121,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                   Global Textile Suppliers &amp; Mills
                 </span>
               </div>
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.88] text-archive-charcoal uppercase">
+              <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
                 Featured <br className="hidden sm:inline" />
                 <span className="text-white">Exhibitors</span>
               </h1>
@@ -149,7 +149,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                       {meta.label}
                     </span>
                     <span
-                      className={`mt-1 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
+                      className={`mt-1 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
                         }`}
                     >
                       <CalendarDays size={12} />
@@ -237,7 +237,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
 
                       <div className="flex items-center gap-1.5 pt-2 border-t border-archive-charcoal/10 group-hover:border-white/10">
                         <MapPin size={13} className="text-archive-clay shrink-0" />
-                        <span className="text-[11px] font-black uppercase tracking-[0.18em] text-archive-charcoal/60 group-hover:text-white/75 transition-colors">
+                        <span className="text-xs font-black uppercase tracking-[0.18em] text-archive-charcoal/60 group-hover:text-white/75 transition-colors">
                           {ex.country}
                         </span>
                       </div>

@@ -25,7 +25,7 @@ export default function BlogIntexInmacSourcingManufacturingPage() {
             <span>8 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Intex–InMac Sri Lanka 2026:{" "}
             <span className="text-archive-clay">
               When Global Sourcing Meets the Future of Manufacturing
@@ -42,7 +42,7 @@ export default function BlogIntexInmacSourcingManufacturingPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p className="text-lg text-archive-charcoal font-medium">
               <strong>Three days. 276 exhibitors. 440 booths. 7,889 trade visitors. 18+ visiting countries and regions.</strong>
             </p>

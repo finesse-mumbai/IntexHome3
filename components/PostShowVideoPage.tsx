@@ -61,7 +61,7 @@ const PostShowVideoPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <div className="flex flex-col gap-12">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               POST SHOW <br />
               <span className="text-white">VIDEOS</span>
             </h1>
@@ -69,13 +69,13 @@ const PostShowVideoPage: React.FC = () => {
 
           <div className="flex flex-col lg:flex-row gap-12 border-y border-archive-charcoal/10 py-10">
             <div className="space-y-3">
-              <span className="text-[13px] font-black tracking-widest uppercase opacity-40 block">Country Edition</span>
+              <span className="text-sm font-black tracking-widest uppercase opacity-40 block">Country Edition</span>
               <div className="flex flex-wrap gap-2">
                 {events.map(ev => (
                   <button
                     key={ev}
                     onClick={() => handleEventChange(ev)}
-                    className={`px-7 py-3 rounded-xl text-[13px] md:text-[14px] font-black tracking-widest border transition-all ${activeEvent === ev ? 'bg-archive-charcoal text-white border-archive-charcoal shadow-sm' : 'bg-white/70 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'}`}
+                    className={`px-7 py-3 rounded-xl text-sm md:text-[14px] font-black tracking-widest border transition-all ${activeEvent === ev ? 'bg-archive-charcoal text-white border-archive-charcoal shadow-sm' : 'bg-white/70 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'}`}
                   >
                     {ev}
                   </button>
@@ -84,13 +84,13 @@ const PostShowVideoPage: React.FC = () => {
             </div>
 
             <div className="space-y-3">
-              <span className="text-[13px] font-black tracking-widest uppercase opacity-40 block">Year</span>
+              <span className="text-sm font-black tracking-widest uppercase opacity-40 block">Year</span>
               <div className="flex flex-wrap gap-2">
                 {years.map(yr => (
                   <button
                     key={yr}
                     onClick={() => setActiveYear(yr)}
-                    className={`px-6 py-3 rounded-xl text-[13px] md:text-[14px] font-black tracking-widest border transition-all ${activeYear === yr ? 'bg-archive-clay border-archive-clay text-white shadow-sm' : 'bg-white/70 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'}`}
+                    className={`px-6 py-3 rounded-xl text-sm md:text-[14px] font-black tracking-widest border transition-all ${activeYear === yr ? 'bg-archive-clay border-archive-clay text-white shadow-sm' : 'bg-white/70 border-archive-charcoal/10 text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-white'}`}
                   >
                     {yr}
                   </button>
@@ -151,7 +151,7 @@ const PostShowVideoPage: React.FC = () => {
                         <span className="text-[14px] font-black text-archive-charcoal/65 group-hover:text-white/80 transition-colors">{video.year}</span>
                       </div>
                     </div>
-                    <div className="flex items-center gap-2 text-[13px] font-black tracking-widest text-archive-clay transition-all">
+                    <div className="flex items-center gap-2 text-sm font-black tracking-widest text-archive-clay transition-all">
                       WATCH <ArrowUpRight size={15} className="uppercase" />
                     </div>
                   </div>

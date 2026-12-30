@@ -265,14 +265,14 @@ const WhatPeopleAreSaying: React.FC = () => {
                   {/* Bottom Title Strip */}
                   <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4">
                     <div className="space-y-1">
-                      <span className="inline-block text-[11px] font-black tracking-wider text-archive-clay">
+                      <span className="inline-block text-xs font-black tracking-wider text-archive-clay">
                         {video.subtitle}
                       </span>
                       <p className="text-sm sm:text-base font-black tracking-wide text-white">
                         Intex {activeRegion} Testimonial Film
                       </p>
                     </div>
-                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[11px] font-black tracking-wider text-white">
+                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs font-black tracking-wider text-white">
                       Watch Video
                     </span>
                   </div>
@@ -324,7 +324,7 @@ const WhatPeopleAreSaying: React.FC = () => {
                 </div>
 
                 {/* Quote Text */}
-                <p className="text-sm sm:text-[15px] leading-[1.8] text-archive-charcoal/85 text-justify">
+                <p className="text-sm sm:text-base leading-[1.8] text-archive-charcoal/85 text-justify">
                   &ldquo;{current.para}&rdquo;
                 </p>
               </motion.div>

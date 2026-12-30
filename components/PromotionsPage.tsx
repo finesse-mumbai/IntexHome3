@@ -44,7 +44,7 @@ const PromotionsPage: React.FC = () => {
               <span>Back to Home</span>
             </button>
 
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter uppercase leading-[0.9] text-archive-charcoal">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
               INTEX <span className="text-archive-clay">PROMOTIONS</span>
             </h1>
           </div>
@@ -84,7 +84,7 @@ const PromotionsPage: React.FC = () => {
                 <h2 className="text-sm sm:text-base font-black uppercase tracking-wider text-white truncate">
                   Social Media Promotions 2027
                 </h2>
-                <span className="text-[10px] font-mono uppercase tracking-widest text-white/50">
+                <span className="text-xs font-mono uppercase tracking-widest text-white/50">
                   Official PDF Document
                 </span>
               </div>
@@ -95,7 +95,7 @@ const PromotionsPage: React.FC = () => {
               <div className="flex bg-white/5 p-1 rounded-xl border border-white/10">
                 <button
                   onClick={() => setPdfFitMode('FitH')}
-                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
+                  className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'FitH'
                       ? 'bg-white text-archive-charcoal'
                       : 'text-white/60 hover:text-white'
                     }`}
@@ -104,7 +104,7 @@ const PromotionsPage: React.FC = () => {
                 </button>
                 <button
                   onClick={() => setPdfFitMode('Fit')}
-                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
+                  className={`px-3 py-1.5 text-xs font-bold uppercase tracking-wider rounded-lg transition-all ${pdfFitMode === 'Fit'
                       ? 'bg-white text-archive-charcoal'
                       : 'text-white/60 hover:text-white'
                     }`}
@@ -115,7 +115,7 @@ const PromotionsPage: React.FC = () => {
 
               <button
                 onClick={() => setIsPdfFullscreen(true)}
-                className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 title="Expand Fullscreen"
               >
                 <Maximize2 size={13} />
@@ -126,7 +126,7 @@ const PromotionsPage: React.FC = () => {
                 href={PROMOTIONS_PDF_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 title="Open in New Tab"
               >
                 <ExternalLink size={13} />
@@ -136,7 +136,7 @@ const PromotionsPage: React.FC = () => {
               <a
                 href={PROMOTIONS_PDF_URL}
                 download="social-media-promotions-2027.pdf"
-                className="px-3.5 py-2 rounded-xl bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow"
+                className="px-3.5 py-2 rounded-xl bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow"
               >
                 <Download size={13} />
                 <span>Download</span>
@@ -176,14 +176,14 @@ const PromotionsPage: React.FC = () => {
                 <a
                   href={PROMOTIONS_PDF_URL}
                   download="social-media-promotions-2027.pdf"
-                  className="px-3.5 py-2 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                  className="px-3.5 py-2 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 >
                   <Download size={13} />
                   <span>Download</span>
                 </a>
                 <button
                   onClick={() => setIsPdfFullscreen(false)}
-                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
+                  className="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-black uppercase tracking-widest transition-all flex items-center gap-1.5"
                 >
                   <Minimize2 size={13} />
                   <span>Close</span>

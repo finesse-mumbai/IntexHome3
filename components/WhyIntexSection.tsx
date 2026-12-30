@@ -113,7 +113,7 @@ const WhyIntexSection: React.FC = () => {
           <div className="lg:col-span-5 space-y-5">
             <div className="flex items-center gap-4">
               <div className="w-12 h-[1px] bg-archive-clay"></div>
-              <span className="text-[15px] font-black tracking-[0.5em] text-archive-clay uppercase">Why Intex South Asia</span>
+              <span className="text-base font-black tracking-[0.5em] text-archive-clay uppercase">Why Intex South Asia</span>
             </div>
             <h2 className="text-4xl md:text-6xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
               A Pan-South Asian Textile<br />
@@ -121,10 +121,10 @@ const WhyIntexSection: React.FC = () => {
             </h2>
           </div>
           <div className="lg:col-span-7 lg:pt-10 space-y-5">
-            <p className="text-[15px] font-medium leading-relaxed text-archive-charcoal/70 tracking-wide">
+            <p className="text-base font-medium leading-relaxed text-archive-charcoal/70 tracking-wide">
               Intex South Asia is more than an exhibition — it is a strategic textile sourcing corridor connecting Bangladesh, Sri Lanka, and India: three of the world's most influential apparel and textile manufacturing markets.
             </p>
-            <p className="text-[15px] font-medium leading-relaxed text-archive-charcoal/70 tracking-wide">
+            <p className="text-base font-medium leading-relaxed text-archive-charcoal/70 tracking-wide">
               19 successful editions. 75,000+ qualified trade buyers. A unified sourcing platform across one of the world's largest textile ecosystems.
             </p>
           </div>
@@ -234,7 +234,7 @@ const WhyIntexSection: React.FC = () => {
                       </h3>
 
                       {/* Tagline / Subtitle */}
-                      <p className="text-[11px] font-bold text-white/90 uppercase tracking-widest">
+                      <p className="text-xs font-bold text-white/90 uppercase tracking-widest">
                         {region.tagline}
                       </p>
                     </div>
@@ -252,7 +252,7 @@ const WhyIntexSection: React.FC = () => {
                         {region.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="font-bold uppercase tracking-wider px-2.5 py-1 text-[10px] bg-slate-100 text-slate-600 rounded"
+                            className="font-bold uppercase tracking-wider px-2.5 py-1 text-xs bg-slate-100 text-slate-600 rounded"
                           >
                             {tag}
                           </span>

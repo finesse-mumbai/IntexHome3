@@ -432,13 +432,13 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => (
     <SpeakerAvatar speaker={speaker} />
     <div className="min-w-0">
       {speaker.moderator && (
-        <span className="inline-flex items-center gap-1 text-[11px] font-black tracking-[0.2em] uppercase text-archive-clay mb-1">
+        <span className="inline-flex items-center gap-1 text-xs font-black tracking-[0.2em] uppercase text-archive-clay mb-1">
           <Mic size={12} /> {speaker.moderatorLabel ?? "Moderator"}
         </span>
       )}
       <p className="font-black text-slate-900 leading-tight">{speaker.name}</p>
       <p className="text-[14px] text-slate-600 leading-snug mt-1">{speaker.role}</p>
-      {speaker.org && <p className="text-[13px] text-slate-500 font-semibold leading-snug mt-0.5">{speaker.org}</p>}
+      {speaker.org && <p className="text-sm text-slate-500 font-semibold leading-snug mt-0.5">{speaker.org}</p>}
     </div>
   </div>
 );
@@ -471,7 +471,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
         >
           {session.badge && (
             <div className="absolute inset-0 flex items-center px-6 md:px-8">
-              <span className="text-[10px] md:text-xs font-bold uppercase tracking-widest text-white bg-black/40 px-3 py-1.5 rounded-full border border-white/20 backdrop-blur-sm">
+              <span className="text-xs md:text-xs font-bold uppercase tracking-widest text-white bg-black/40 px-3 py-1.5 rounded-full border border-white/20 backdrop-blur-sm">
                 {session.badge}
               </span>
             </div>
@@ -484,7 +484,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
         </span>
         <div className="flex-1 min-w-0">
           {session.label && (
-            <p className="text-[13px] font-black tracking-[0.3em] uppercase text-archive-clay mb-2">{session.label}</p>
+            <p className="text-sm font-black tracking-[0.3em] uppercase text-archive-clay mb-2">{session.label}</p>
           )}
           <h4 className="text-xl md:text-3xl font-black text-slate-900 leading-tight tracking-tight">{session.title}</h4>
 
@@ -506,11 +506,11 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
 
           {session.schedule && session.schedule.length > 0 && (
             <div className="mt-7">
-              <p className="text-[13px] font-black tracking-[0.2em] uppercase text-slate-500 mb-4">Programme Schedule</p>
+              <p className="text-sm font-black tracking-[0.2em] uppercase text-slate-500 mb-4">Programme Schedule</p>
               <div className="space-y-2 max-w-4xl">
                 {session.schedule.map((item) => (
                   <div key={item.time} className="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-5 p-3 bg-archive-cream">
-                    <span className="text-[13px] md:text-[14px] font-black text-white bg-archive-clay px-3 py-1.5 sm:min-w-[170px] text-center shrink-0 self-start">
+                    <span className="text-sm md:text-[14px] font-black text-white bg-archive-clay px-3 py-1.5 sm:min-w-[170px] text-center shrink-0 self-start">
                       {item.time}
                     </span>
                     <div className="pt-0.5">
@@ -527,8 +527,8 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
 
           {session.contact && (
             <div className="mt-6 inline-flex flex-col bg-white border border-slate-200 px-5 py-3.5">
-              <span className="text-[11px] font-black tracking-[0.15em] uppercase text-slate-500 mb-1.5">{session.contact.label}</span>
-              <span className="inline-flex items-center gap-2 text-[15px] font-semibold text-slate-800">
+              <span className="text-xs font-black tracking-[0.15em] uppercase text-slate-500 mb-1.5">{session.contact.label}</span>
+              <span className="inline-flex items-center gap-2 text-base font-semibold text-slate-800">
                 <Phone size={15} className="text-archive-clay" />
                 {session.contact.name} –{" "}
                 <a href={`tel:${session.contact.phone.replace(/[^+\d]/g, "")}`} className="font-black hover:text-archive-clay transition-colors">
@@ -553,7 +553,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
 
           {session.speakers && session.speakers.length > 0 && (
             <div className="mt-7">
-              <p className="text-[13px] font-black tracking-[0.2em] uppercase text-slate-500 mb-4">
+              <p className="text-sm font-black tracking-[0.2em] uppercase text-slate-500 mb-4">
                 Speakers{session.speakers.some((s) => s.moderator) ? " & Moderator" : ""}
               </p>
               <SpeakerGrid speakers={session.speakers} />
@@ -596,7 +596,7 @@ const IbfYearWiseTopics: React.FC = () => {
                     <button
                       key={e.id}
                       onClick={() => setActiveId(e.id)}
-                      className={`px-4 py-2.5 text-[13px] font-black tracking-[0.15em] uppercase border transition-colors whitespace-nowrap ${
+                      className={`px-4 py-2.5 text-sm font-black tracking-[0.15em] uppercase border transition-colors whitespace-nowrap ${
                         active
                           ? "bg-archive-clay text-white border-archive-clay"
                           : "bg-white text-slate-700 border-slate-300 hover:border-archive-clay hover:text-archive-clay"
@@ -616,7 +616,7 @@ const IbfYearWiseTopics: React.FC = () => {
         <div className="mt-6 bg-white shadow-xl">
           <div className="bg-archive-charcoal px-6 md:px-10 py-8 text-white flex flex-col md:flex-row md:items-end md:justify-between gap-4">
             <div>
-              <p className="text-[13px] font-black tracking-[0.35em] uppercase text-archive-clay">
+              <p className="text-sm font-black tracking-[0.35em] uppercase text-archive-clay">
                 IBF Seminar Series{edition.upcoming ? " · Upcoming" : ""}
               </p>
               <h3 className="text-3xl md:text-5xl font-black tracking-tight uppercase mt-2">
@@ -653,7 +653,7 @@ const IbfYearWiseTopics: React.FC = () => {
 
           {edition.speakers && edition.speakers.length > 0 && (
             <div className="px-6 md:px-10 pb-10">
-              <p className="text-[13px] font-black tracking-[0.2em] uppercase text-slate-500 mb-4">
+              <p className="text-sm font-black tracking-[0.2em] uppercase text-slate-500 mb-4">
                 {edition.speakersTitle ?? "Speakers"}
               </p>
               <SpeakerGrid speakers={edition.speakers} />
@@ -683,7 +683,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
               Interactive Business Forum
             </span>
-            <h1 className="text-4xl md:text-7xl font-semibold tracking-tighter leading-[0.9] text-white uppercase max-w-4xl">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08] text-white uppercase max-w-4xl">
               IBF Seminar Series
             </h1>
           </div>
@@ -742,7 +742,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
               <button
                 key={country}
                 onClick={() => setSelectedCountry(country)}
-                className={`px-6 py-2.5 text-[13px] font-black tracking-[0.15em] uppercase border transition-colors ${
+                className={`px-6 py-2.5 text-sm font-black tracking-[0.15em] uppercase border transition-colors ${
                   selectedCountry === country
                     ? "bg-archive-charcoal text-white border-archive-charcoal"
                     : "bg-white text-slate-700 border-slate-300 hover:border-archive-charcoal"
@@ -807,7 +807,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
                     <Quote size={18} className="text-archive-clay mb-2" />
                     <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
                     <p className="mt-3 font-black text-[14px] text-slate-900">{testimonial.name}</p>
-                    <p className="text-[13px] text-slate-500 font-bold">{testimonial.designation}</p>
+                    <p className="text-sm text-slate-500 font-bold">{testimonial.designation}</p>
                   </div>
                 </div>
               ))}
@@ -837,7 +837,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
                     <Quote size={18} className="text-archive-clay mb-2" />
                     <p className="text-[14px] text-slate-700 leading-relaxed">{testimonial.quote}</p>
                     <p className="mt-3 font-black text-[14px] text-slate-900">{testimonial.name}</p>
-                    <p className="text-[13px] text-slate-500 font-bold">{testimonial.designation}</p>
+                    <p className="text-sm text-slate-500 font-bold">{testimonial.designation}</p>
                   </div>
                 </div>
               ))}
@@ -909,7 +909,7 @@ const IbfGlimpsesSection: React.FC = () => {
 
           <div className="flex flex-wrap gap-6">
             <div className="space-y-2">
-              <span className="text-[11px] font-black tracking-[0.25em] text-slate-500 uppercase block">
+              <span className="text-xs font-black tracking-[0.25em] text-slate-500 uppercase block">
                 Country
               </span>
               <div className="flex flex-wrap gap-2">
@@ -930,7 +930,7 @@ const IbfGlimpsesSection: React.FC = () => {
             </div>
 
             <div className="space-y-2">
-              <span className="text-[11px] font-black tracking-[0.25em] text-slate-500 uppercase block">
+              <span className="text-xs font-black tracking-[0.25em] text-slate-500 uppercase block">
                 Year
               </span>
               <div className="flex flex-wrap gap-2">

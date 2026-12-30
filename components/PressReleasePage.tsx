@@ -35,7 +35,7 @@ const ReleaseCard: React.FC<ReleaseCardProps> = ({
     </div>
 
     {/* Editorial Body */}
-    <div className="p-6 sm:p-10 md:p-12 space-y-5 text-[15px] sm:text-base leading-[1.85] text-archive-charcoal/85 text-justify">
+    <div className="p-6 sm:p-10 md:p-12 space-y-5 text-base sm:text-base leading-[1.85] text-archive-charcoal/85 text-justify">
       <h2 className="text-xl sm:text-2xl md:text-[26px] font-black tracking-tight text-archive-charcoal leading-snug text-left">
         {headline}
       </h2>
@@ -128,7 +128,7 @@ const PressReleasePage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-12">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-archive-charcoal/10 pb-10">
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               PRESS <br />
               <span className="text-white">RELEASE</span>
             </h1>
@@ -137,7 +137,7 @@ const PressReleasePage: React.FC = () => {
           {/* Theme-Matched Country & Year Switcher */}
           <div className="flex flex-wrap items-center gap-4">
             <div className="flex items-center gap-1.5 bg-white/70 p-1.5 rounded-2xl border border-archive-charcoal/10">
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-[11px] font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-xs font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
                 <MapPin size={13} className="text-archive-clay" />
                 Country
               </span>
@@ -157,7 +157,7 @@ const PressReleasePage: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-1.5 bg-white/70 p-1.5 rounded-2xl border border-archive-charcoal/10">
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-[11px] font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-xs font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
                 <Calendar size={13} className="text-archive-clay" />
                 Year
               </span>

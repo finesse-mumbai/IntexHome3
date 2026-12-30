@@ -238,7 +238,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
 
         {/* PAGE TITLE */}
         <div className="space-y-8">
-          <h1 className="text-3xl sm:text-5xl md:text-7xl font-black uppercase tracking-tighter text-archive-charcoal leading-[0.9]">
+          <h1 className="font-sora text-3xl sm:text-5xl md:text-7xl font-bold uppercase tracking-tight text-archive-charcoal leading-[1.08]">
             VIP Opening <span className="text-archive-clay">Ceremony</span>
           </h1>
 
@@ -246,7 +246,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 py-6 border-y border-archive-charcoal/10">
             {/* Country Filter */}
             <div className="space-y-2.5">
-              <span className="text-[11px] font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
+              <span className="text-xs font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
                 Country Edition
               </span>
               <div className="flex flex-wrap gap-1.5 bg-white p-1.5 rounded-xl border border-archive-charcoal/10 shadow-sm">
@@ -267,7 +267,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
 
             {/* Year Filter */}
             <div className="space-y-2.5">
-              <span className="text-[11px] font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
+              <span className="text-xs font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
                 Year
               </span>
               <div className="flex flex-wrap gap-1.5 bg-white p-1.5 rounded-xl border border-archive-charcoal/10 shadow-sm">
@@ -302,7 +302,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
               <section key={section.country} className="space-y-10">
                 {/* Country Section Banner */}
                 <div className="bg-archive-charcoal text-white rounded-2xl px-6 sm:px-10 py-6 sm:py-7 flex items-center gap-4 shadow-lg">
-                  <span className="px-3 py-1 bg-archive-clay text-white text-[11px] font-black uppercase tracking-widest rounded-md">
+                  <span className="px-3 py-1 bg-archive-clay text-white text-xs font-black uppercase tracking-widest rounded-md">
                     {section.country === 'Sri Lanka' ? 'SL' : 'BD'}
                   </span>
                   <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight">
@@ -345,7 +345,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                               decoding="async" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             <div className="absolute inset-x-0 bottom-0 p-4 flex items-end justify-between text-white opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                              <span className="text-[11px] font-black uppercase tracking-widest">
+                              <span className="text-xs font-black uppercase tracking-widest">
                                 Intex {photo.country} · {photo.year}
                               </span>
                               <span className="w-8 h-8 rounded-lg bg-white/20 backdrop-blur-sm flex items-center justify-center">

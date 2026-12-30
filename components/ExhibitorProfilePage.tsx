@@ -112,7 +112,7 @@ const ExhibitorProfilePage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-32">
         <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               Exhibitor <br className="hidden lg:inline" />
               <span className="text-white">Profiles</span>
             </h1>
@@ -199,7 +199,7 @@ const ExhibitorProfilePage: React.FC = () => {
                 onClick={() => {
                   window.open(APPLICATION_FORM_PDF, '_blank', 'noopener,noreferrer');
                 }}
-                className="px-8 py-5 bg-archive-clay text-white font-black text-[13px] tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase shadow-lg"
+                className="px-8 py-5 bg-archive-clay text-white font-black text-sm tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase shadow-lg"
               >
                 BOOTH APPLICATION FORM (PDF)
               </button>
@@ -208,7 +208,7 @@ const ExhibitorProfilePage: React.FC = () => {
                   navigate('/#enquiry-form');
                   window.scrollTo(0, 0);
                 }}
-                className="px-8 py-5 border border-white/30 text-white font-black text-[13px] tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase"
+                className="px-8 py-5 border border-white/30 text-white font-black text-sm tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase"
               >
                 EXHIBITOR ENQUIRY
               </button>

@@ -25,7 +25,7 @@ export default function BlogIntexInmacDualPowerhousesPage() {
             <span>5 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Intex and InMac Sri Lanka 2026:{" "}
             <span className="text-archive-clay">
               Dual Powerhouses to Drive US$8 Billion Apparel Goal
@@ -42,7 +42,7 @@ export default function BlogIntexInmacDualPowerhousesPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p className="text-lg text-archive-charcoal font-medium">
               <strong>Colombo, Sri Lanka:</strong> As Sri Lanka&apos;s apparel industry targets an ambitious US$8 billion in exports by 2030, the region&apos;s premier trade platforms return to accelerate this growth.
             </p>

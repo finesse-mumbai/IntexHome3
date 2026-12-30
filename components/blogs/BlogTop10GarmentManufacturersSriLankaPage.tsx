@@ -25,7 +25,7 @@ export default function BlogTop10GarmentManufacturersSriLankaPage() {
             <span>15 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             Top 10 Garment Manufacturers in Sri Lanka:{" "}
             <span className="text-archive-clay">Leaders Driving the Industry Forward</span>
           </h1>
@@ -40,7 +40,7 @@ export default function BlogTop10GarmentManufacturersSriLankaPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-6 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-6 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <h2 className="text-xl sm:text-2xl font-black text-archive-charcoal text-left">
               An Insider&apos;s Look at the Manufacturers Building an Industry
             </h2>

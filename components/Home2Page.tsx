@@ -101,13 +101,13 @@ const Home2Page: React.FC = () => {
               <div className="flex flex-col gap-3 sm:flex-row md:flex-col">
                 <a
                   href="/buyer-registration"
-                  className="inline-flex items-center justify-between gap-5 bg-archive-clay px-7 py-5 text-[15px] font-black uppercase tracking-[0.28em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                  className="inline-flex items-center justify-between gap-5 bg-archive-clay px-7 py-5 text-base font-black uppercase tracking-[0.28em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                 >
                   Buyer Registration <ArrowUpRight size={16} />
                 </a>
                 <a
                   href="#enquiry-form"
-                  className="inline-flex items-center justify-between gap-5 bg-white/10 px-7 py-5 text-[15px] font-black uppercase tracking-[0.28em] text-white backdrop-blur-md transition-colors hover:bg-white hover:text-[#111111]"
+                  className="inline-flex items-center justify-between gap-5 bg-white/10 px-7 py-5 text-base font-black uppercase tracking-[0.28em] text-white backdrop-blur-md transition-colors hover:bg-white hover:text-[#111111]"
                 >
                   Exhibitor Enquiry <ArrowUpRight size={16} />
                 </a>

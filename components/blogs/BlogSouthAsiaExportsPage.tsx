@@ -78,7 +78,7 @@ export default function BlogSouthAsiaExportsPage() {
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
           {/* Hero Section */}
           <div>
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6 blog-hero-content">
           $45B Exports. World-Class Manufacturing. Rising Demand: <span className="text-[#F27B35]">South Asia Is Where You Need to Be</span>
         </h1>
 

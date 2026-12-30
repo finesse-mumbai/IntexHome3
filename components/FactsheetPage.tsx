@@ -357,7 +357,7 @@ const FactsheetPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 border-b border-archive-charcoal/10 pb-12">
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-8xl font-black tracking-tighter leading-[0.85] text-archive-charcoal uppercase">
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               FACT <br />
               <span className="text-white">SHEETS</span>
             </h1>
@@ -455,7 +455,7 @@ const FactsheetPage: React.FC = () => {
                       <div className="flex items-start gap-3">
                         <Calendar size={18} className="text-archive-clay mt-0.5 shrink-0" />
                         <div>
-                          <span className="text-[11px] font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Dates</span>
+                          <span className="text-xs font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Dates</span>
                           <span className="text-[14px] font-black tracking-[0.035em] uppercase">{item.date}</span>
                         </div>
                       </div>
@@ -463,8 +463,8 @@ const FactsheetPage: React.FC = () => {
                       <div className="flex items-start gap-3">
                         <MapPin size={18} className="text-archive-clay mt-0.5 shrink-0" />
                         <div>
-                          <span className="text-[11px] font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Venue</span>
-                          <span className="text-[13px] font-bold tracking-[0.035em] leading-snug uppercase block">{item.venueFull}</span>
+                          <span className="text-xs font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Venue</span>
+                          <span className="text-sm font-bold tracking-[0.035em] leading-snug uppercase block">{item.venueFull}</span>
                         </div>
                       </div>
                     </div>
@@ -520,7 +520,7 @@ const FactsheetPage: React.FC = () => {
                               <th className="py-3.5 px-6">Opening Hours</th>
                             </tr>
                           </thead>
-                          <tbody className="divide-y divide-archive-charcoal/10 text-[13px] font-bold text-archive-charcoal/80">
+                          <tbody className="divide-y divide-archive-charcoal/10 text-sm font-bold text-archive-charcoal/80">
                             {item.timings.map((t, tIdx) => (
                               <tr key={tIdx} className={tIdx % 2 === 0 ? 'bg-white' : 'bg-archive-cream/30'}>
                                 <td className="py-3.5 px-6 border-r border-archive-charcoal/10 font-black tracking-[0.035em] uppercase">{t.date}</td>
@@ -621,7 +621,7 @@ const FactsheetPage: React.FC = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {item.formatRules.map((rule, rIdx) => (
                         <div key={rIdx} className="p-4 bg-archive-charcoal text-white rounded-sm space-y-1">
-                          <div className="flex items-center gap-2 text-archive-clay font-black text-[11px] tracking-[0.14em] uppercase">
+                          <div className="flex items-center gap-2 text-archive-clay font-black text-xs tracking-[0.14em] uppercase">
                             <ShieldCheck size={14} /> Rule #{rIdx + 1}
                           </div>
                           <p className="text-[12px] font-bold tracking-[0.035em] text-white/90 leading-snug">
@@ -638,7 +638,7 @@ const FactsheetPage: React.FC = () => {
                     <div className="p-6 bg-archive-cream/40 border border-archive-charcoal/10 space-y-4">
                       <div className="flex items-center gap-3 pb-3 border-b border-archive-charcoal/10">
                         <Building2 size={18} className="text-archive-clay" />
-                        <h4 className="text-[13px] font-black tracking-[0.14em] text-archive-charcoal uppercase">
+                        <h4 className="text-sm font-black tracking-[0.14em] text-archive-charcoal uppercase">
                           For Booth Participation
                         </h4>
                       </div>
@@ -658,7 +658,7 @@ const FactsheetPage: React.FC = () => {
                     <div className="p-6 bg-archive-cream/40 border border-archive-charcoal/10 space-y-4">
                       <div className="flex items-center gap-3 pb-3 border-b border-archive-charcoal/10">
                         <Mail size={18} className="text-archive-clay" />
-                        <h4 className="text-[13px] font-black tracking-[0.14em] text-archive-charcoal uppercase">
+                        <h4 className="text-sm font-black tracking-[0.14em] text-archive-charcoal uppercase">
                           For Show Information
                         </h4>
                       </div>

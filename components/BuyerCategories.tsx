@@ -60,12 +60,12 @@ const BuyerCategories: React.FC = () => {
             <div className="relative z-10 space-y-6 max-w-2xl">
               <div className="flex items-center gap-3">
                 <div className="w-8 h-[1px] bg-archive-clay"></div>
-                <span className="text-[15px] font-black tracking-[0.5em] text-archive-clay uppercase">Direct Access Portal</span>
+                <span className="text-base font-black tracking-[0.5em] text-archive-clay uppercase">Direct Access Portal</span>
               </div>
               <h3 className="text-xl md:text-3xl font-black text-archive-cream leading-[0.9] uppercase">
                 Join the <span className="text-archive-clay">Textile Network.</span>
               </h3>
-              <p className="text-[15px] font-bold tracking-widest text-archive-cream/40 uppercase">
+              <p className="text-base font-bold tracking-widest text-archive-cream/40 uppercase">
                 Register as a buyer or enquire for exhibition space to secure your position in the 2025 South Asian matrix.
               </p>
             </div>
@@ -75,24 +75,24 @@ const BuyerCategories: React.FC = () => {
                 to="/buyer-registration"
                 className="flex items-center justify-between px-6 py-5 bg-archive-clay text-archive-cream group/btn hover:bg-white hover:text-archive-charcoal transition-all duration-500 min-w-[200px]"
               >
-                <span className="text-[15px] font-black tracking-[0.3em] uppercase">Buyer Registration</span>
+                <span className="text-base font-black tracking-[0.3em] uppercase">Buyer Registration</span>
                 <UserPlus size={16} className="transition-transform group-hover/btn:translate-x-1" />
               </Link>
               <a
                 href="#enquiry-form"
                 className="flex items-center justify-between px-6 py-5 border border-white/20 text-white group/btn hover:border-archive-clay hover:text-archive-clay transition-all duration-500 min-w-[200px]"
               >
-                <span className="text-[15px] font-black tracking-[0.3em] uppercase">Exhibitor Enquiry</span>
+                <span className="text-base font-black tracking-[0.3em] uppercase">Exhibitor Enquiry</span>
                 <ClipboardList size={16} className="transition-transform group-hover/btn:translate-x-1" />
               </a>
               <button className="flex items-center justify-between px-6 py-5 border border-archive-clay/40 bg-white/5 text-archive-clay group/btn hover:bg-archive-clay hover:text-white transition-all duration-500 min-w-[200px]">
-                <span className="text-[15px] font-black tracking-[0.3em] uppercase">View All Profile</span>
+                <span className="text-base font-black tracking-[0.3em] uppercase">View All Profile</span>
                 <ArrowRight size={16} className="transition-transform group-hover/btn:translate-x-1" />
               </button>
             </div>
 
             {/* Technical Detail */}
-            <div className="absolute top-8 left-8 lg:left-auto lg:right-8 text-[15px] font-black tracking-widest text-white/20">
+            <div className="absolute top-8 left-8 lg:left-auto lg:right-8 text-base font-black tracking-widest text-white/20">
               Portal Ref // INTEX 2025
             </div>
           </motion.div>

@@ -885,10 +885,10 @@ const VideoTestimonials: React.FC = () => {
                     />
                     <div className="w-full px-4 py-3 bg-white/5 border border-dashed border-white/20 rounded-lg text-xs font-mono text-white/60 flex items-center justify-between">
                       <span className="truncate">{fileName || 'Choose MP4/MOV video file...'}</span>
-                      <span className="px-2.5 py-1 bg-white/10 rounded text-[11px] font-bold text-white uppercase">Browse</span>
+                      <span className="px-2.5 py-1 bg-white/10 rounded text-xs font-bold text-white uppercase">Browse</span>
                     </div>
                   </div>
-                  <p className="text-[11px] text-white/40 font-mono">Or leave empty to use default local verified testimonial file.</p>
+                  <p className="text-xs text-white/40 font-mono">Or leave empty to use default local verified testimonial file.</p>
                 </div>
 
                 <div className="pt-2 flex items-center justify-end gap-3">

@@ -44,7 +44,7 @@ export default function BlogZaraHmSourcingPage() {
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
           <div className="mb-12">
 
-        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-8 blog-hero-content">
+        <h1 className="font-sora text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-8 blog-hero-content">
           Where Do Zara & H&M Source Their Clothes in 2026—and Why Is Bangladesh Becoming the <span className="text-[#F27B35]">World’s Go-To Apparel Hub?</span>
         </h1>
 

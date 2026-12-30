@@ -25,7 +25,7 @@ export default function BlogTextileGenesisPage() {
             <span>10 min read</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-archive-charcoal leading-tight mb-8">
+          <h1 className="font-sora text-3xl md:text-5xl font-bold text-archive-charcoal leading-tight mb-8">
             TextileGenesis Joins Intex Bangladesh 2026 as Official Traceability
             Partner:{" "}
             <span className="text-archive-clay">
@@ -43,7 +43,7 @@ export default function BlogTextileGenesisPage() {
             />
           </div>
 
-          <div className="intex-blog-body space-y-5 text-[15px] sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
+          <div className="intex-blog-body space-y-5 text-base sm:text-base text-archive-charcoal/85 leading-[1.85] text-justify">
             <p>
               As Bangladesh continues to strengthen its position as one of the
               world&apos;s leading apparel manufacturing and sourcing destinations, the

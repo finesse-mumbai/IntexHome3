@@ -157,7 +157,7 @@ const ExhibitorProfile: React.FC = () => {
                           navigate(`/#event/${ex.id}`);
                           window.scrollTo(0, 0);
                         }}
-                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-[13px] font-black tracking-wider transition-all flex items-center justify-center gap-2 rounded group/btn shadow-md"
+                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-sm font-black tracking-wider transition-all flex items-center justify-center gap-2 rounded group/btn shadow-md"
                       >
                         <span>View Details</span>
                         <ArrowUpRight size={14} className="text-archive-clay group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-all" />
@@ -243,14 +243,14 @@ const ExhibitorProfile: React.FC = () => {
 
                             <div className="flex items-center gap-6 pt-1 text-xs font-medium text-white/70">
                               <div>
-                                <span className="text-white/40 block text-[11px] tracking-wide font-bold">Venue</span>
+                                <span className="text-white/40 block text-xs tracking-wide font-bold">Venue</span>
                                 <span className="font-bold text-white flex items-center gap-1">
                                   <MapPin size={12} className="text-archive-clay" /> {ex.location}
                                 </span>
                               </div>
                               <div className="w-[1px] h-6 bg-white/15" />
                               <div>
-                                <span className="text-white/40 block text-[11px] tracking-wide font-bold">Date</span>
+                                <span className="text-white/40 block text-xs tracking-wide font-bold">Date</span>
                                 <span className="font-bold text-archive-clay">{ex.date}</span>
                               </div>
                             </div>
@@ -298,7 +298,7 @@ const ExhibitorProfile: React.FC = () => {
                   {/* Action Links */}
                   <div className="pt-4 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-6 border-t border-white/10">
                     <div className="space-y-0.5">
-                      <span className="text-[11px] font-mono font-bold text-white/40 tracking-wider">
+                      <span className="text-xs font-mono font-bold text-white/40 tracking-wider">
                         Opportunities
                       </span>
                       <p className="text-sm font-bold text-white tracking-wide">

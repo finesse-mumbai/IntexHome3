@@ -93,7 +93,7 @@ const ResourceModule: React.FC<{ resource: any; index: number }> = ({ resource, 
 
       <div className="relative z-10 pt-8 mt-12">
         <div className={`flex w-full items-center justify-center gap-4 py-3 px-8 rounded-full transition-all duration-500 ${isDarkBg ? 'bg-white/10 text-white hover:bg-white hover:text-archive-charcoal' : 'bg-white text-archive-charcoal hover:bg-archive-charcoal hover:text-white border border-archive-charcoal/10'}`}>
-          <span className="text-[13px] font-black tracking-wider">View Details</span>
+          <span className="text-sm font-black tracking-wider">View Details</span>
           <ArrowUpRight size={14} strokeWidth={2.5} />
         </div>
       </div>
