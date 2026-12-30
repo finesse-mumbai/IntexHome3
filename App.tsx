@@ -74,6 +74,7 @@ const IntexAseanPage = lazy(() => import('./components/IntexAseanPage'));
 const VipOpeningCeremonyPage = lazy(() => import('./components/VipOpeningCeremonyPage'));
 const B2BNetworkingPage = lazy(() => import('./components/B2BNetworkingPage'));
 const BuyerRegistrationPage = lazy(() => import('./components/BuyerRegistrationPage'));
+const VenuePage = lazy(() => import('./components/VenuePage'));
 
 /** Old online-form URLs now send visitors to the PDF form. */
 const ApplicationFormRedirect: React.FC = () => {
@@ -142,6 +143,9 @@ const App: React.FC = () => {
     }
     if (currentPath === '#hotels-travel') {
       return <HotelsTravelPage />;
+    }
+    if (currentPath === '#venue' || currentPath === '#venues') {
+      return <VenuePage />;
     }
     if (currentPath === '#buyers-profile') {
       return <BuyerProfilePage />;

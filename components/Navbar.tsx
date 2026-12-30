@@ -35,6 +35,7 @@ import {
   FileText,
   FileCheck,
   BookOpen,
+  MapPin,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { APPLICATION_FORM_PDF } from '../constants/applicationForm';
@@ -47,6 +48,7 @@ const NAV_ITEMS = [
       // { label: "Show Profile", link: "/show-profile", icon: Info },
       { label: "Why Intex South Asia", link: "/why-intex", icon: HelpCircle },
       { label: "Intex ASEAN", link: "/intex-asean", icon: Globe },
+      { label: "Venue", link: "/venue", icon: MapPin },
       { label: "About Organiser", link: "/organiser", icon: Building2 },
       { label: "IBF Seminar Series", link: "/ibf-seminar-series", icon: Presentation },
       { label: "Industry Partners", link: "/industry-partners", icon: Users },
