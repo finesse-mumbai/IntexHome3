@@ -207,7 +207,7 @@ const IntexTimesPage: React.FC = () => {
           {/* Country & Year Filters */}
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 border-y border-archive-charcoal/10 py-10">
             <div className="space-y-3">
-              <span className="inline-flex items-center gap-2 text-xs font-black tracking-[0.2em] uppercase text-archive-charcoal/50">
+              <span className="inline-flex items-center gap-2 text-sm font-black tracking-[0.2em] uppercase text-archive-charcoal/50">
                 <MapPin size={13} className="text-archive-clay" />
                 Country
               </span>
@@ -228,7 +228,7 @@ const IntexTimesPage: React.FC = () => {
             </div>
 
             <div className="space-y-3">
-              <span className="inline-flex items-center gap-2 text-xs font-black tracking-[0.2em] uppercase text-archive-charcoal/50">
+              <span className="inline-flex items-center gap-2 text-sm font-black tracking-[0.2em] uppercase text-archive-charcoal/50">
                 <Calendar size={13} className="text-archive-clay" />
                 Year
               </span>
@@ -303,10 +303,10 @@ const IntexTimesPage: React.FC = () => {
                     <div className="shrink-0 p-5 pt-3.5 flex flex-col justify-between gap-3.5 group-hover:text-white transition-colors duration-500">
                       <div className="space-y-1.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <span className="text-xs font-black tracking-[0.18em] text-archive-clay uppercase">
+                          <span className="text-sm font-black tracking-[0.18em] text-archive-clay uppercase">
                             {bulletin.event} · {bulletin.year}
                           </span>
-                          <span className="text-xs font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
+                          <span className="text-sm font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
                             {bulletin.type}
                           </span>
                         </div>
@@ -320,7 +320,7 @@ const IntexTimesPage: React.FC = () => {
                           href={bulletin.pdfLink}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 py-3 px-4 rounded-xl bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2 text-xs font-black tracking-[0.2em] uppercase"
+                          className="flex-1 py-3 px-4 rounded-xl bg-archive-charcoal text-white group-hover:bg-archive-clay transition-all flex items-center justify-center gap-2 text-sm font-black tracking-[0.2em] uppercase"
                         >
                           <span>VIEW PDF</span>
                           <ExternalLink size={13} />

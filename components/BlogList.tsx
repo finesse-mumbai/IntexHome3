@@ -60,7 +60,7 @@ const BlogCard: React.FC<BlogCardProps> = ({ blog, index }) => {
         <div>
           <Link
             to={blog.link}
-            className="inline-flex items-center gap-2.5 px-6 py-3 bg-archive-charcoal group-hover:bg-archive-clay text-white text-xs font-black uppercase tracking-[0.2em] rounded-xl transition-all"
+            className="inline-flex items-center gap-2.5 px-6 py-3 bg-archive-charcoal group-hover:bg-archive-clay text-white text-sm font-black uppercase tracking-[0.2em] rounded-xl transition-all"
           >
             <span>Read Full</span>
             <ArrowRight size={14} />

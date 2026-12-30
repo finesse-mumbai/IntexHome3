@@ -328,7 +328,7 @@ const App: React.FC = () => {
                 <h3 className="text-xl font-black leading-tight text-archive-charcoal">
                   The Premier International Textile Sourcing Shows of South Asia.
                 </h3>
-                <div className="space-y-4 text-xs sm:text-sm md:text-base font-medium text-archive-charcoal leading-relaxed max-w-2xl">
+                <div className="space-y-4 text-sm md:text-base font-medium text-archive-charcoal leading-relaxed max-w-2xl">
                   <p className="text-justify">
                     Since its inception in 2015, Intex has grown into South Asia’s most influential international B2B textile and apparel sourcing platform, with a strong footprint across Sri Lanka, Bangladesh, and India. Designed to connect global suppliers with serious buyers, Intex has consistently enabled high-value sourcing, strategic partnerships, and seamless cross-border trade across the region. Recognized as a trusted industry platform, Intex brings together textile manufacturers, garment producers, sourcing heads, retailers, and global brands under one roof. The show presents a comprehensive showcase of the textile value chain—from yarns, fabrics, denim, trims, and accessories to emerging segments such as MMF (man-made fibres), performance textiles, sportswear, knitwear, and sustainable materials, reflecting the evolving demands of the global market.
                   </p>

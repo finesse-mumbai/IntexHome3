@@ -229,7 +229,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
         <div className="flex items-center justify-between pb-6 border-b border-archive-charcoal/10">
           <button
             onClick={() => navigateTo('#schedule')}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-white border border-archive-charcoal/10 text-archive-charcoal hover:bg-archive-clay hover:text-white hover:border-archive-clay text-xs font-bold uppercase tracking-wider transition-all shadow-sm group"
+            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-white border border-archive-charcoal/10 text-archive-charcoal hover:bg-archive-clay hover:text-white hover:border-archive-clay text-sm font-bold uppercase tracking-wider transition-all shadow-sm group"
           >
             <ArrowLeft size={15} className="group-hover:-translate-x-0.5 transition-transform" />
             <span>Back to Events &amp; Program</span>
@@ -246,7 +246,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 py-6 border-y border-archive-charcoal/10">
             {/* Country Filter */}
             <div className="space-y-2.5">
-              <span className="text-xs font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
+              <span className="text-sm font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
                 Country Edition
               </span>
               <div className="flex flex-wrap gap-1.5 bg-white p-1.5 rounded-xl border border-archive-charcoal/10 shadow-sm">
@@ -254,7 +254,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                   <button
                     key={country}
                     onClick={() => handleCountryChange(country)}
-                    className={`px-5 py-2.5 rounded-lg text-xs font-black uppercase tracking-widest transition-all ${selectedCountry === country
+                    className={`px-5 py-2.5 rounded-lg text-sm font-black uppercase tracking-widest transition-all ${selectedCountry === country
                         ? 'bg-archive-clay text-white shadow'
                         : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-archive-cream/60'
                       }`}
@@ -267,7 +267,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
 
             {/* Year Filter */}
             <div className="space-y-2.5">
-              <span className="text-xs font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
+              <span className="text-sm font-black uppercase tracking-[0.25em] text-archive-charcoal/45 block">
                 Year
               </span>
               <div className="flex flex-wrap gap-1.5 bg-white p-1.5 rounded-xl border border-archive-charcoal/10 shadow-sm">
@@ -275,7 +275,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                   <button
                     key={yr}
                     onClick={() => setSelectedYear(yr)}
-                    className={`px-4 py-2.5 rounded-lg text-xs font-black uppercase tracking-widest transition-all ${selectedYear === yr
+                    className={`px-4 py-2.5 rounded-lg text-sm font-black uppercase tracking-widest transition-all ${selectedYear === yr
                         ? 'bg-archive-charcoal text-white shadow'
                         : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-archive-cream/60'
                       }`}
@@ -302,7 +302,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
               <section key={section.country} className="space-y-10">
                 {/* Country Section Banner */}
                 <div className="bg-archive-charcoal text-white rounded-2xl px-6 sm:px-10 py-6 sm:py-7 flex items-center gap-4 shadow-lg">
-                  <span className="px-3 py-1 bg-archive-clay text-white text-xs font-black uppercase tracking-widest rounded-md">
+                  <span className="px-3 py-1 bg-archive-clay text-white text-sm font-black uppercase tracking-widest rounded-md">
                     {section.country === 'Sri Lanka' ? 'SL' : 'BD'}
                   </span>
                   <h2 className="text-2xl sm:text-3xl md:text-3xl font-black uppercase tracking-tight">
@@ -319,7 +319,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                           <span className="text-2xl sm:text-3xl font-black tracking-tight text-archive-charcoal">
                             {yearGroup.year}
                           </span>
-                          <span className="text-xs font-bold uppercase tracking-widest text-archive-charcoal/50">
+                          <span className="text-sm font-bold uppercase tracking-widest text-archive-charcoal/50">
                             Intex {section.country} · VIP Opening Ceremony
                           </span>
                         </div>
@@ -345,7 +345,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                               decoding="async" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             <div className="absolute inset-x-0 bottom-0 p-4 flex items-end justify-between text-white opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                              <span className="text-xs font-black uppercase tracking-widest">
+                              <span className="text-sm font-black uppercase tracking-widest">
                                 Intex {photo.country} · {photo.year}
                               </span>
                               <span className="w-8 h-8 rounded-lg bg-white/20 backdrop-blur-sm flex items-center justify-center">
@@ -381,11 +381,11 @@ const VipOpeningCeremonyPage: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center gap-3 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full">
-                <span className="text-xs font-black uppercase tracking-widest text-archive-clay">
+                <span className="text-sm font-black uppercase tracking-widest text-archive-clay">
                   Intex {activePhoto.country}
                 </span>
                 <span className="text-white/30">•</span>
-                <span className="text-xs font-bold uppercase tracking-widest">
+                <span className="text-sm font-bold uppercase tracking-widest">
                   {activePhoto.year}
                 </span>
               </div>

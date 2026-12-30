@@ -8,14 +8,14 @@ export default function BlogIBFPage() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <Link
           to="/blogs"
-          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
         >
           <ArrowLeft size={15} />
           Back to Blogs
         </Link>
 
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
-          <div className="flex flex-wrap items-center gap-3 text-xs font-bold tracking-wider text-archive-charcoal/55 uppercase mb-5">
+          <div className="flex flex-wrap items-center gap-3 text-sm font-bold tracking-wider text-archive-charcoal/55 uppercase mb-5">
             <span className="px-3.5 py-1 rounded-full bg-archive-clay/10 text-archive-clay font-black">
               Bangladesh · IBF
             </span>

@@ -177,7 +177,7 @@ const PhotoGalleryPage: React.FC = () => {
                           {country.title}
                         </h2>
                       </div>
-                      <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-white/60 pl-4">
+                      <p className="flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-white/60 pl-4">
                         <MapPin size={13} className="text-archive-clay" />
                         {country.venue}
                       </p>
@@ -185,7 +185,7 @@ const PhotoGalleryPage: React.FC = () => {
                   </div>
 
                   <div className="space-y-3">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-[0.2em] text-white/50">
+                    <span className="inline-flex items-center gap-1.5 text-sm font-black uppercase tracking-[0.2em] text-white/50">
                       <Calendar size={12} className="text-archive-clay" />
                       Select Edition Year
                     </span>
@@ -197,7 +197,7 @@ const PhotoGalleryPage: React.FC = () => {
                             key={`${country.event}-${year}`}
                             type="button"
                             onClick={() => handleSelectEdition(country.event, year)}
-                            className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wider border transition-all duration-200 ${isActive
+                            className={`px-5 py-2.5 rounded-xl text-sm font-black tracking-wider border transition-all duration-200 ${isActive
                               ? 'bg-archive-clay border-archive-clay text-white shadow-lg scale-[1.03]'
                               : 'bg-white/10 border-white/10 text-white/80 hover:bg-white/20 hover:text-white'
                               }`}
@@ -314,13 +314,13 @@ const PhotoGalleryPage: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <button
                       onClick={handlePrevImage}
-                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
+                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-sm font-black uppercase tracking-wider transition-colors"
                     >
                       Prev
                     </button>
                     <button
                       onClick={handleNextImage}
-                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-wider transition-colors"
+                      className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-sm font-black uppercase tracking-wider transition-colors"
                     >
                       Next
                     </button>
@@ -403,7 +403,7 @@ const EditionGallery: React.FC<{
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
               Intex {edition.event} <span className="text-archive-clay">{edition.year}</span>
             </h2>
-            <p className="flex items-center gap-2 text-xs md:text-sm font-medium text-white/65">
+            <p className="flex items-center gap-2 text-sm font-medium text-white/65">
               <MapPin size={14} className="text-archive-clay" /> {edition.location}
             </p>
           </div>
@@ -412,7 +412,7 @@ const EditionGallery: React.FC<{
             <button
               type="button"
               onClick={() => setExpanded(!expanded)}
-              className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all self-start md:self-auto"
+              className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-sm font-black uppercase tracking-widest transition-all self-start md:self-auto"
             >
               {expanded ? 'Show Less' : 'View Full Gallery'}
             </button>
@@ -450,10 +450,10 @@ const EditionGallery: React.FC<{
             <div className="absolute inset-x-0 bottom-0 translate-y-3 p-4 text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
               <div className="flex items-end justify-between gap-4">
                 <div className="space-y-1">
-                  <span className="text-xs font-black uppercase tracking-widest text-archive-clay">
+                  <span className="text-sm font-black uppercase tracking-widest text-archive-clay">
                     {edition.event} · {edition.year}
                   </span>
-                  <p className="text-xs font-black uppercase tracking-tight text-white/90">Click to expand</p>
+                  <p className="text-sm font-black uppercase tracking-tight text-white/90">Click to expand</p>
                 </div>
                 <span className="flex h-8 w-8 rounded-xl items-center justify-center bg-white/20 backdrop-blur">
                   <Maximize2 size={13} />
@@ -469,7 +469,7 @@ const EditionGallery: React.FC<{
           <button
             type="button"
             onClick={() => setExpanded(true)}
-            className="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-xs font-black uppercase tracking-widest transition-all"
+            className="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-sm font-black uppercase tracking-widest transition-all"
           >
             View More Photos — {edition.event} {edition.year}
           </button>

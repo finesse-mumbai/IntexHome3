@@ -253,7 +253,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
               navigate('/#exhibitions');
               window.scrollTo(0, 0);
             }}
-            className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.15em] text-archive-charcoal hover:text-archive-clay transition-colors group"
+            className="inline-flex items-center gap-2.5 text-sm font-bold uppercase tracking-[0.15em] text-archive-charcoal hover:text-archive-clay transition-colors group"
           >
             <ArrowLeft size={16} className="group-hover:-translate-x-1.5 transition-transform text-archive-clay stroke-[2.5]" />
             <span>Back to All Exhibitions</span>
@@ -296,7 +296,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                 <button
                   onClick={toggleMute}
                   aria-label={isMuted ? "Unmute highlight video" : "Mute highlight video"}
-                  className="absolute bottom-5 right-5 h-11 px-4 rounded-full bg-black/75 hover:bg-archive-clay text-white backdrop-blur-md flex items-center gap-2.5 transition-all text-xs font-bold tracking-wider uppercase shadow-xl group-hover:scale-105"
+                  className="absolute bottom-5 right-5 h-11 px-4 rounded-full bg-black/75 hover:bg-archive-clay text-white backdrop-blur-md flex items-center gap-2.5 transition-all text-sm font-bold tracking-wider uppercase shadow-xl group-hover:scale-105"
                 >
                   {isMuted ? (
                     <>
@@ -322,13 +322,13 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                 <div className="flex items-center gap-3">
                   {event.edition && (
                     <>
-                      <span className="px-3 py-1 bg-archive-clay/10 text-archive-clay text-xs font-bold tracking-wider uppercase rounded">
+                      <span className="px-3 py-1 bg-archive-clay/10 text-archive-clay text-sm font-bold tracking-wider uppercase rounded">
                         {event.edition}
                       </span>
-                      <span className="text-archive-charcoal/40 text-xs">•</span>
+                      <span className="text-archive-charcoal/40 text-sm">•</span>
                     </>
                   )}
-                  <span className="text-xs font-bold tracking-wider uppercase text-archive-charcoal">
+                  <span className="text-sm font-bold tracking-wider uppercase text-archive-charcoal">
                     {event.region}
                   </span>
                 </div>
@@ -346,7 +346,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
               <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3.5 justify-center">
                 <button
                   onClick={handleExhibitorClick}
-                  className="w-full py-4 px-8 bg-archive-clay hover:bg-archive-charcoal text-white transition-all duration-300 font-bold text-xs uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
+                  className="w-full py-4 px-8 bg-archive-clay hover:bg-archive-charcoal text-white transition-all duration-300 font-bold text-sm uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
                 >
                   <span>EXHIBITOR ENQUIRY</span>
                   <div className="w-7 h-7 bg-white/20 group-hover:bg-archive-clay rounded-lg flex items-center justify-center transition-colors">
@@ -356,7 +356,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
 
                 <button
                   onClick={handleBuyerClick}
-                  className="w-full py-4 px-8 bg-archive-charcoal hover:bg-archive-clay text-white transition-all duration-300 font-bold text-xs uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
+                  className="w-full py-4 px-8 bg-archive-charcoal hover:bg-archive-clay text-white transition-all duration-300 font-bold text-sm uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
                 >
                   <span>BUYER REGISTRATION</span>
                   <div className="w-7 h-7 bg-white/10 group-hover:bg-archive-charcoal rounded-lg flex items-center justify-center transition-colors">
@@ -373,7 +373,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                   <Calendar size={20} className="text-archive-clay stroke-[2.5]" />
                 </div>
                 <div className="space-y-0.5">
-                  <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Dates</span>
+                  <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Dates</span>
                   <p className="text-base font-semibold text-archive-charcoal">{event.date}</p>
                 </div>
               </div>
@@ -383,7 +383,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                   <MapPin size={20} className="text-archive-clay stroke-[2.5]" />
                 </div>
                 <div className="space-y-0.5">
-                  <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Location</span>
+                  <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Location</span>
                   <p className="text-base font-semibold text-archive-charcoal">{event.location}</p>
                 </div>
               </div>
@@ -393,7 +393,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                   <Building2 size={20} className="text-archive-clay stroke-[2.5]" />
                 </div>
                 <div className="space-y-0.5">
-                  <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Official Venue</span>
+                  <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Official Venue</span>
                   <p className="text-base font-semibold text-archive-charcoal">{event.venue}</p>
                 </div>
               </div>
@@ -407,35 +407,35 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
         <section className="max-w-[1440px] mx-auto px-6 md:px-12 mb-20">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Exhibitors</span>
+              <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Exhibitors</span>
               <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
                 {event.stats.exhibitors}
               </div>
-              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Global textile suppliers & mills</p>
+              <p className="text-sm text-archive-charcoal font-medium">Global textile suppliers & mills</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Trade Buyers</span>
+              <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Trade Buyers</span>
               <div className="text-3xl md:text-4xl font-black text-archive-clay tracking-tight">
                 {event.stats.buyers}
               </div>
-              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Apparel exporters & buying houses</p>
+              <p className="text-sm text-archive-charcoal font-medium">Apparel exporters & buying houses</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Countries</span>
+              <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Countries</span>
               <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
                 {event.stats.countries}
               </div>
-              <p className="text-xs md:text-sm text-archive-charcoal font-medium">International sourcing delegations</p>
+              <p className="text-sm text-archive-charcoal font-medium">International sourcing delegations</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 shadow-xs space-y-2">
-              <span className="text-xs uppercase font-bold tracking-wider text-archive-charcoal block">Categories</span>
+              <span className="text-sm uppercase font-bold tracking-wider text-archive-charcoal block">Categories</span>
               <div className="text-3xl md:text-4xl font-black text-archive-charcoal tracking-tight">
                 {event.stats.categories}
               </div>
-              <p className="text-xs md:text-sm text-archive-charcoal font-medium">Core textile & yarn exhibits</p>
+              <p className="text-sm text-archive-charcoal font-medium">Core textile & yarn exhibits</p>
             </div>
           </div>
         </section>
@@ -461,7 +461,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
 
               {event.keyTakeaway && (
                 <div className="p-6 rounded-2xl bg-[#FAF8F5] border-l-4 border-archive-clay space-y-2.5 shadow-xs">
-                  <div className="flex items-center gap-2 text-xs uppercase font-bold text-archive-clay tracking-wider">
+                  <div className="flex items-center gap-2 text-sm uppercase font-bold text-archive-clay tracking-wider">
                     <Sparkles size={15} className="stroke-[2.5]" />
                     <span>Key Market Thesis</span>
                   </div>
@@ -506,7 +506,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
           <div className="bg-white rounded-2xl md:rounded-3xl p-8 md:p-12 shadow-sm flex flex-col justify-between space-y-8 relative overflow-hidden group transition-all">
             <div className="space-y-6">
               <div>
-                <span className="inline-block px-4 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay font-bold text-xs uppercase tracking-wider">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay font-bold text-sm uppercase tracking-wider">
                   For Exhibitors
                 </span>
               </div>
@@ -530,7 +530,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
             <div className="pt-6 border-t border-archive-charcoal/10">
               <button
                 onClick={handleExhibitorClick}
-                className="w-full py-4 px-6 bg-[#FAF8F5] hover:bg-archive-clay hover:text-white text-archive-charcoal rounded-xl text-xs font-bold uppercase tracking-[0.2em] transition-all flex items-center justify-center gap-2 group/btn"
+                className="w-full py-4 px-6 bg-[#FAF8F5] hover:bg-archive-clay hover:text-white text-archive-charcoal rounded-xl text-sm font-bold uppercase tracking-[0.2em] transition-all flex items-center justify-center gap-2 group/btn"
               >
                 <span>Reserve Booth Space</span>
                 <ChevronRight size={16} className="group-hover/btn:translate-x-1 transition-transform stroke-[2.5]" />
@@ -542,7 +542,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
           <div className="bg-white rounded-2xl md:rounded-3xl p-8 md:p-12 shadow-sm flex flex-col justify-between space-y-8 relative overflow-hidden group transition-all">
             <div className="space-y-6">
               <div>
-                <span className="inline-block px-4 py-1.5 rounded-full bg-archive-charcoal/10 text-archive-charcoal font-bold text-xs uppercase tracking-wider">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-archive-charcoal/10 text-archive-charcoal font-bold text-sm uppercase tracking-wider">
                   For Trade Buyers
                 </span>
               </div>
@@ -566,7 +566,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
             <div className="pt-6 border-t border-archive-charcoal/10">
               <button
                 onClick={handleBuyerClick}
-                className="w-full py-4 px-6 bg-archive-charcoal hover:bg-archive-clay text-white rounded-xl text-xs font-bold uppercase tracking-[0.2em] transition-all flex items-center justify-center gap-2 group/btn"
+                className="w-full py-4 px-6 bg-archive-charcoal hover:bg-archive-clay text-white rounded-xl text-sm font-bold uppercase tracking-[0.2em] transition-all flex items-center justify-center gap-2 group/btn"
               >
                 <span>Pre-Register as Buyer</span>
                 <ChevronRight size={16} className="group-hover/btn:translate-x-1 transition-transform stroke-[2.5]" />

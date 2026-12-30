@@ -8,14 +8,14 @@ export default function BlogBeyond5BillionPage() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <Link
           to="/blogs"
-          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
         >
           <ArrowLeft size={15} />
           Back to Blogs
         </Link>
 
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
-          <div className="flex flex-wrap items-center gap-3 text-xs font-bold tracking-wider text-archive-charcoal/55 uppercase mb-5">
+          <div className="flex flex-wrap items-center gap-3 text-sm font-bold tracking-wider text-archive-charcoal/55 uppercase mb-5">
             <span className="px-3.5 py-1 rounded-full bg-archive-clay/10 text-archive-clay font-black">
               Sri Lanka · Industry Insight
             </span>
@@ -190,7 +190,7 @@ export default function BlogBeyond5BillionPage() {
               </p>
               <Link
                 to="/#buyer-registration?country=sl"
-                className="inline-block px-8 py-4 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-black uppercase tracking-[0.2em] rounded-xl transition-all"
+                className="inline-block px-8 py-4 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-sm font-black uppercase tracking-[0.2em] rounded-xl transition-all"
               >
                 Register as a Visitor
               </Link>

@@ -197,7 +197,7 @@ const WhatPeopleAreSaying: React.FC = () => {
           <div className="space-y-3">
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-archive-clay" />
-              <span className="text-xs font-black tracking-[0.2em] text-archive-clay">
+              <span className="text-sm font-black tracking-[0.2em] text-archive-clay">
                 Dignitaries &amp; Industry Leaders
               </span>
             </div>
@@ -213,7 +213,7 @@ const WhatPeopleAreSaying: React.FC = () => {
                 key={region}
                 type="button"
                 onClick={() => handleRegionChange(region)}
-                className={`px-6 py-2.5 rounded-xl text-xs font-black tracking-wider transition-all ${activeRegion === region
+                className={`px-6 py-2.5 rounded-xl text-sm font-black tracking-wider transition-all ${activeRegion === region
                   ? 'bg-archive-charcoal text-white'
                   : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
                   }`}
@@ -265,14 +265,14 @@ const WhatPeopleAreSaying: React.FC = () => {
                   {/* Bottom Title Strip */}
                   <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4">
                     <div className="space-y-1">
-                      <span className="inline-block text-xs font-black tracking-wider text-archive-clay">
+                      <span className="inline-block text-sm font-black tracking-wider text-archive-clay">
                         {video.subtitle}
                       </span>
                       <p className="text-sm sm:text-base font-black tracking-wide text-white">
                         Intex {activeRegion} Testimonial Film
                       </p>
                     </div>
-                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs font-black tracking-wider text-white">
+                    <span className="hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-sm font-black tracking-wider text-white">
                       Watch Video
                     </span>
                   </div>
@@ -317,7 +317,7 @@ const WhatPeopleAreSaying: React.FC = () => {
                     <h3 className="text-lg sm:text-xl font-black text-archive-charcoal leading-snug">
                       {current.name}
                     </h3>
-                    <p className="text-xs sm:text-sm font-bold text-archive-clay leading-snug">
+                    <p className="text-sm font-bold text-archive-clay leading-snug">
                       {current.designation}
                     </p>
                   </div>

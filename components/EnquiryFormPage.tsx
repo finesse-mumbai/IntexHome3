@@ -482,13 +482,13 @@ const EnquiryFormPage: React.FC = () => {
         {/* Banner to the official Booth Application Form (PDF) */}
         <div className="bg-archive-charcoal text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl border border-white/10">
           <div className="space-y-1">
-            <span className="text-xs font-black uppercase tracking-widest text-archive-clay">
+            <span className="text-sm font-black uppercase tracking-widest text-archive-clay">
               Official Contract & Space Reservation
             </span>
             <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight">
               Ready to apply for booth space?
             </h3>
-            <p className="text-xs sm:text-sm text-white/70 max-w-xl">
+            <p className="text-sm text-white/70 max-w-xl">
               Download the official Exhibitor Space Application & Contract Form (PDF), fill it in and email it to intexfair@worldexindia.com.
             </p>
           </div>
@@ -496,7 +496,7 @@ const EnquiryFormPage: React.FC = () => {
             href={APPLICATION_FORM_PDF}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-4 bg-archive-clay hover:bg-white hover:text-archive-charcoal text-white text-xs font-black tracking-widest uppercase rounded-xl transition-all shrink-0 text-center shadow-lg"
+            className="px-8 py-4 bg-archive-clay hover:bg-white hover:text-archive-charcoal text-white text-sm font-black tracking-widest uppercase rounded-xl transition-all shrink-0 text-center shadow-lg"
           >
             Download Application Form (PDF)
           </a>
@@ -578,12 +578,12 @@ const EnquiryFormPage: React.FC = () => {
                           />
                         </div>
                         {loc.dates && (
-                          <span className="text-xs text-archive-clay font-medium">
+                          <span className="text-sm text-archive-clay font-medium">
                             [{loc.dates}]
                           </span>
                         )}
                         {loc.venue && (
-                          <span className="text-xs text-archive-charcoal/60 mt-1">
+                          <span className="text-sm text-archive-charcoal/60 mt-1">
                             {loc.venue}
                           </span>
                         )}
@@ -592,7 +592,7 @@ const EnquiryFormPage: React.FC = () => {
                   })}
                 </div>
                 {errors.exhibit_country && (
-                  <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                  <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                     <AlertCircle size={14} /> {errors.exhibit_country}
                   </p>
                 )}
@@ -616,7 +616,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.fname)}
                   />
                   {errors.fname && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.fname}
                     </p>
                   )}
@@ -636,7 +636,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.designation)}
                   />
                   {errors.designation && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.designation}
                     </p>
                   )}
@@ -705,7 +705,7 @@ const EnquiryFormPage: React.FC = () => {
                       className={inputStyle(!!errors.mobile)}
                     />
                     {errors.mobile && (
-                      <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                      <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                         <AlertCircle size={14} /> {errors.mobile}
                       </p>
                     )}
@@ -728,7 +728,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.primary_email)}
                   />
                   {errors.primary_email && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.primary_email}
                     </p>
                   )}
@@ -784,7 +784,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.organisation)}
                   />
                   {errors.organisation && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.organisation}
                     </p>
                   )}
@@ -801,7 +801,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.address)}
                   />
                   {errors.address && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.address}
                     </p>
                   )}
@@ -819,7 +819,7 @@ const EnquiryFormPage: React.FC = () => {
                       className={inputStyle(!!errors.city)}
                     />
                     {errors.city && (
-                      <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                      <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                         <AlertCircle size={14} /> {errors.city}
                       </p>
                     )}
@@ -849,7 +849,7 @@ const EnquiryFormPage: React.FC = () => {
                       className={inputStyle(!!errors.country)}
                     />
                     {errors.country && (
-                      <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                      <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                         <AlertCircle size={14} /> {errors.country}
                       </p>
                     )}
@@ -865,7 +865,7 @@ const EnquiryFormPage: React.FC = () => {
                       className={inputStyle(!!errors.pincode)}
                     />
                     {errors.pincode && (
-                      <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                      <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                         <AlertCircle size={14} /> {errors.pincode}
                       </p>
                     )}
@@ -883,7 +883,7 @@ const EnquiryFormPage: React.FC = () => {
                     className={inputStyle(!!errors.nob)}
                   />
                   {errors.nob && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.nob}
                     </p>
                   )}
@@ -967,7 +967,7 @@ const EnquiryFormPage: React.FC = () => {
                   </span>
                 </label>
                 {errors.agree && (
-                  <p className="text-xs text-red-500 font-medium flex items-center gap-1 pl-7">
+                  <p className="text-sm text-red-500 font-medium flex items-center gap-1 pl-7">
                     <AlertCircle size={14} /> {errors.agree}
                   </p>
                 )}

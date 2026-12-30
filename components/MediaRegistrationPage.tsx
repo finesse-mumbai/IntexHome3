@@ -363,7 +363,7 @@ const MediaRegistrationPage: React.FC = () => {
                           className="w-4 h-4 accent-archive-clay rounded cursor-pointer mt-1"
                         />
                       </div>
-                      <span className="text-xs text-archive-clay">
+                      <span className="text-sm text-archive-clay">
                         [{loc.dates}]
                       </span>
                     </label>
@@ -395,7 +395,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.fname)}
                   />
                   {errors.fname && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.fname}
                     </p>
                   )}
@@ -415,7 +415,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.designation)}
                   />
                   {errors.designation && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.designation}
                     </p>
                   )}
@@ -435,7 +435,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.organisation)}
                   />
                   {errors.organisation && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.organisation}
                     </p>
                   )}
@@ -466,7 +466,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.city)}
                   />
                   {errors.city && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.city}
                     </p>
                   )}
@@ -486,7 +486,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.country)}
                   />
                   {errors.country && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.country}
                     </p>
                   )}
@@ -561,7 +561,7 @@ const MediaRegistrationPage: React.FC = () => {
                       className={inputStyle(!!errors.mobile)}
                     />
                     {errors.mobile && (
-                      <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                      <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                         <AlertCircle size={14} /> {errors.mobile}
                       </p>
                     )}
@@ -584,7 +584,7 @@ const MediaRegistrationPage: React.FC = () => {
                     className={inputStyle(!!errors.primary_email)}
                   />
                   {errors.primary_email && (
-                    <p className="text-xs text-red-500 font-medium flex items-center gap-1">
+                    <p className="text-sm text-red-500 font-medium flex items-center gap-1">
                       <AlertCircle size={14} /> {errors.primary_email}
                     </p>
                   )}
@@ -696,7 +696,7 @@ const MediaRegistrationPage: React.FC = () => {
                   </span>
                 </label>
                 {errors.agree && (
-                  <p className="text-xs text-red-500 font-medium flex items-center gap-1 pl-7">
+                  <p className="text-sm text-red-500 font-medium flex items-center gap-1 pl-7">
                     <AlertCircle size={14} /> {errors.agree}
                   </p>
                 )}

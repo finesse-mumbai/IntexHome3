@@ -79,7 +79,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
       <div className="space-y-3.5">
         <div className="flex items-center justify-end gap-2">
           {ev.featured ? (
-            <span className="flex items-center gap-1.5 whitespace-nowrap px-2.5 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-xs font-black tracking-wide transition-colors">
+            <span className="flex items-center gap-1.5 whitespace-nowrap px-3 py-1 rounded-full bg-archive-charcoal group-hover:bg-archive-clay text-white text-[13px] font-bold tracking-wide transition-colors">
               <span className="relative flex w-1.5 h-1.5">
                 <span className="absolute inset-0 rounded-full bg-archive-clay group-hover:bg-white animate-ping" />
                 <span className="relative w-1.5 h-1.5 rounded-full bg-archive-clay group-hover:bg-white" />
@@ -100,19 +100,19 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
       </div>
 
       <div className="space-y-4">
-        <div className={`space-y-2 text-xs ${dark ? 'text-white/75' : 'text-archive-charcoal/80'} group-hover:text-white/80 font-medium transition-colors`}>
+        <div className={`space-y-2.5 text-sm ${dark ? 'text-white/85' : 'text-archive-charcoal/90'} group-hover:text-white/90 font-medium transition-colors`}>
           <div className="flex items-center gap-2">
-            <Calendar size={14} className="text-archive-clay shrink-0" />
+            <Calendar size={16} className="text-archive-clay shrink-0" />
             <span>{ev.date}</span>
           </div>
           {ev.venue && (
             <div className="flex items-center gap-2">
-              <MapPin size={14} className="text-archive-clay shrink-0" />
+              <MapPin size={16} className="text-archive-clay shrink-0" />
               <span>{ev.venue}</span>
             </div>
           )}
           {days !== null && (
-            <div className={`pt-1 text-xs font-black tracking-wide ${dark ? 'text-white/80' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
+            <div className={`pt-1 text-sm font-bold tracking-wide ${dark ? 'text-white/90' : 'text-archive-charcoal'} group-hover:text-archive-clay transition-colors`}>
               Starts in <span className="tabular-nums">{days}</span> days
             </div>
           )}
@@ -124,7 +124,7 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
             e.stopPropagation();
             onOpen(ev.route);
           }}
-          className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold tracking-wide transition-colors ${ev.featured
+          className={`w-full py-2.5 px-4 rounded-xl text-sm font-bold tracking-wide transition-colors ${ev.featured
             ? 'bg-archive-clay text-white group-hover:bg-white group-hover:text-archive-charcoal'
             : dark
               ? 'bg-white text-archive-charcoal group-hover:bg-archive-clay group-hover:text-white'

@@ -59,7 +59,7 @@ const B2BNetworkingPage: React.FC = () => {
         <div className="flex items-center justify-between pb-6 border-b border-archive-charcoal/10">
           <button
             onClick={() => navigateTo('#schedule')}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-white border border-archive-charcoal/10 text-archive-charcoal hover:bg-archive-clay hover:text-white hover:border-archive-clay text-xs font-bold uppercase tracking-wider transition-all shadow-sm group"
+            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-white border border-archive-charcoal/10 text-archive-charcoal hover:bg-archive-clay hover:text-white hover:border-archive-clay text-sm font-bold uppercase tracking-wider transition-all shadow-sm group"
           >
             <ArrowLeft size={15} className="group-hover:-translate-x-0.5 transition-transform" />
             <span>Back to Events & Program</span>
@@ -84,7 +84,7 @@ const B2BNetworkingPage: React.FC = () => {
                     setActiveCategoryId(category.id);
                     setActivePhotoIndex(null);
                   }}
-                  className={`px-5 py-3 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all text-left ${isActive
+                  className={`px-5 py-3 rounded-xl text-sm font-black uppercase tracking-wider transition-all text-left ${isActive
                     ? 'bg-archive-charcoal text-white shadow-sm'
                     : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-archive-cream/50'
                     }`}

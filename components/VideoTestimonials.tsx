@@ -495,7 +495,7 @@ const VideoCard: React.FC<VideoCardProps> = ({ item, idx, onSelect, modalOpen })
             {toTitleCase(item.name)}
           </h4>
           {item.company && (
-            <p className="text-xs font-mono text-white/60 truncate mt-1">
+            <p className="text-sm font-mono text-white/60 truncate mt-1">
               {item.company}
             </p>
           )}
@@ -652,7 +652,7 @@ const VideoTestimonials: React.FC = () => {
                     key={tab.key}
                     type="button"
                     onClick={() => setSelectedFilter(tab.key)}
-                    className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black tracking-wide transition-all ${isActive
+                    className={`px-5 py-2.5 rounded-xl text-sm font-black tracking-wide transition-all ${isActive
                       ? 'bg-archive-clay text-white shadow-md'
                       : 'text-white/65 hover:text-white hover:bg-white/5'
                       }`}
@@ -808,7 +808,7 @@ const VideoTestimonials: React.FC = () => {
             >
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div className="space-y-1">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-mono text-archive-clay uppercase font-bold">
+                  <div className="inline-flex items-center gap-1.5 text-sm font-mono text-archive-clay uppercase font-bold">
                     <Video size={14} /> Add Video Testimonial
                   </div>
                   <h3 className="text-xl font-black uppercase text-white tracking-tight">
@@ -825,7 +825,7 @@ const VideoTestimonials: React.FC = () => {
 
               <form onSubmit={handleAddSubmit} className="space-y-5">
                 <div className="space-y-2">
-                  <label className="text-xs font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
+                  <label className="text-sm font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
                     <User size={13} className="text-archive-clay" /> Speaker / Representative Name
                   </label>
                   <input
@@ -839,7 +839,7 @@ const VideoTestimonials: React.FC = () => {
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
+                  <label className="text-sm font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
                     <Building2 size={13} className="text-archive-clay" /> Company / Organization
                   </label>
                   <input
@@ -853,7 +853,7 @@ const VideoTestimonials: React.FC = () => {
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
+                  <label className="text-sm font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
                     <MapPin size={13} className="text-archive-clay" /> Intex Edition
                   </label>
                   <select
@@ -867,7 +867,7 @@ const VideoTestimonials: React.FC = () => {
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
+                  <label className="text-sm font-mono font-bold uppercase tracking-wider text-white/70 flex items-center gap-1.5">
                     <Upload size={13} className="text-archive-clay" /> Video File or Local Path
                   </label>
                   <div className="relative">
@@ -883,25 +883,25 @@ const VideoTestimonials: React.FC = () => {
                       }}
                       className="absolute inset-0 opacity-0 cursor-pointer w-full h-full z-10"
                     />
-                    <div className="w-full px-4 py-3 bg-white/5 border border-dashed border-white/20 rounded-lg text-xs font-mono text-white/60 flex items-center justify-between">
+                    <div className="w-full px-4 py-3 bg-white/5 border border-dashed border-white/20 rounded-lg text-sm font-mono text-white/60 flex items-center justify-between">
                       <span className="truncate">{fileName || 'Choose MP4/MOV video file...'}</span>
-                      <span className="px-2.5 py-1 bg-white/10 rounded text-xs font-bold text-white uppercase">Browse</span>
+                      <span className="px-2.5 py-1 bg-white/10 rounded text-sm font-bold text-white uppercase">Browse</span>
                     </div>
                   </div>
-                  <p className="text-xs text-white/40 font-mono">Or leave empty to use default local verified testimonial file.</p>
+                  <p className="text-sm text-white/40 font-mono">Or leave empty to use default local verified testimonial file.</p>
                 </div>
 
                 <div className="pt-2 flex items-center justify-end gap-3">
                   <button
                     type="button"
                     onClick={() => setIsAddModalOpen(false)}
-                    className="px-5 py-3 rounded-lg text-xs font-mono uppercase text-white/60 hover:text-white hover:bg-white/10 transition-colors"
+                    className="px-5 py-3 rounded-lg text-sm font-mono uppercase text-white/60 hover:text-white hover:bg-white/10 transition-colors"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
-                    className="px-6 py-3 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal font-bold text-xs uppercase tracking-wider transition-all shadow-lg shadow-archive-clay/20"
+                    className="px-6 py-3 rounded-lg bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal font-bold text-sm uppercase tracking-wider transition-all shadow-lg shadow-archive-clay/20"
                   >
                     Add Testimonial
                   </button>

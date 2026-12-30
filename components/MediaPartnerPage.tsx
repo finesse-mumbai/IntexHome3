@@ -114,7 +114,7 @@ const MediaImageSlider: React.FC = () => {
 
       {/* Slide Badge */}
       <div className="absolute top-6 left-6 z-10">
-        <span className="px-3 py-1.5 bg-black/70 backdrop-blur-md text-xs font-mono font-black text-white tracking-widest uppercase border border-white/20">
+        <span className="px-3 py-1.5 bg-black/70 backdrop-blur-md text-sm font-mono font-black text-white tracking-widest uppercase border border-white/20">
           0{currentIndex + 1} // 0{MEDIA_SLIDER_IMAGES.length}
         </span>
       </div>
@@ -124,7 +124,7 @@ const MediaImageSlider: React.FC = () => {
         <h4 className="text-xl md:text-2xl font-black text-white uppercase tracking-tight leading-tight">
           {current.title}
         </h4>
-        <p className="text-xs font-mono font-bold text-archive-clay uppercase tracking-widest">
+        <p className="text-sm font-mono font-bold text-archive-clay uppercase tracking-widest">
           {current.caption}
         </p>
       </div>

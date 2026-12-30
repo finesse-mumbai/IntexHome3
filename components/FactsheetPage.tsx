@@ -455,7 +455,7 @@ const FactsheetPage: React.FC = () => {
                       <div className="flex items-start gap-3">
                         <Calendar size={18} className="text-archive-clay mt-0.5 shrink-0" />
                         <div>
-                          <span className="text-xs font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Dates</span>
+                          <span className="text-sm font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Dates</span>
                           <span className="text-[14px] font-black tracking-[0.035em] uppercase">{item.date}</span>
                         </div>
                       </div>
@@ -463,7 +463,7 @@ const FactsheetPage: React.FC = () => {
                       <div className="flex items-start gap-3">
                         <MapPin size={18} className="text-archive-clay mt-0.5 shrink-0" />
                         <div>
-                          <span className="text-xs font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Venue</span>
+                          <span className="text-sm font-black tracking-[0.14em] text-archive-charcoal/50 block uppercase">Venue</span>
                           <span className="text-sm font-bold tracking-[0.035em] leading-snug uppercase block">{item.venueFull}</span>
                         </div>
                       </div>
@@ -621,7 +621,7 @@ const FactsheetPage: React.FC = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {item.formatRules.map((rule, rIdx) => (
                         <div key={rIdx} className="p-4 bg-archive-charcoal text-white rounded-sm space-y-1">
-                          <div className="flex items-center gap-2 text-archive-clay font-black text-xs tracking-[0.14em] uppercase">
+                          <div className="flex items-center gap-2 text-archive-clay font-black text-sm tracking-[0.14em] uppercase">
                             <ShieldCheck size={14} /> Rule #{rIdx + 1}
                           </div>
                           <p className="text-[12px] font-bold tracking-[0.035em] text-white/90 leading-snug">

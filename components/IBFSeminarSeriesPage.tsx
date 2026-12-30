@@ -432,7 +432,7 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => (
     <SpeakerAvatar speaker={speaker} />
     <div className="min-w-0">
       {speaker.moderator && (
-        <span className="inline-flex items-center gap-1 text-xs font-black tracking-[0.2em] uppercase text-archive-clay mb-1">
+        <span className="inline-flex items-center gap-1 text-sm font-black tracking-[0.2em] uppercase text-archive-clay mb-1">
           <Mic size={12} /> {speaker.moderatorLabel ?? "Moderator"}
         </span>
       )}
@@ -471,7 +471,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
         >
           {session.badge && (
             <div className="absolute inset-0 flex items-center px-6 md:px-8">
-              <span className="text-xs md:text-xs font-bold uppercase tracking-widest text-white bg-black/40 px-3 py-1.5 rounded-full border border-white/20 backdrop-blur-sm">
+              <span className="text-sm font-bold uppercase tracking-widest text-white bg-black/40 px-3 py-1.5 rounded-full border border-white/20 backdrop-blur-sm">
                 {session.badge}
               </span>
             </div>
@@ -527,7 +527,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
 
           {session.contact && (
             <div className="mt-6 inline-flex flex-col bg-white border border-slate-200 px-5 py-3.5">
-              <span className="text-xs font-black tracking-[0.15em] uppercase text-slate-500 mb-1.5">{session.contact.label}</span>
+              <span className="text-sm font-black tracking-[0.15em] uppercase text-slate-500 mb-1.5">{session.contact.label}</span>
               <span className="inline-flex items-center gap-2 text-base font-semibold text-slate-800">
                 <Phone size={15} className="text-archive-clay" />
                 {session.contact.name} –{" "}
@@ -909,7 +909,7 @@ const IbfGlimpsesSection: React.FC = () => {
 
           <div className="flex flex-wrap gap-6">
             <div className="space-y-2">
-              <span className="text-xs font-black tracking-[0.25em] text-slate-500 uppercase block">
+              <span className="text-sm font-black tracking-[0.25em] text-slate-500 uppercase block">
                 Country
               </span>
               <div className="flex flex-wrap gap-2">
@@ -930,7 +930,7 @@ const IbfGlimpsesSection: React.FC = () => {
             </div>
 
             <div className="space-y-2">
-              <span className="text-xs font-black tracking-[0.25em] text-slate-500 uppercase block">
+              <span className="text-sm font-black tracking-[0.25em] text-slate-500 uppercase block">
                 Year
               </span>
               <div className="flex flex-wrap gap-2">

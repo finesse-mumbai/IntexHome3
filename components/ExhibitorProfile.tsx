@@ -230,7 +230,7 @@ const ExhibitorProfile: React.FC = () => {
                       {/* Content Overlay */}
                       <div className="absolute inset-0 p-8 flex flex-col justify-between">
                         <div className="flex items-center justify-end">
-                          <span className="text-xs font-mono text-white/50 tracking-wider">
+                          <span className="text-sm font-mono text-white/50 tracking-wider">
                             01 // New Show
                           </span>
                         </div>
@@ -241,16 +241,16 @@ const ExhibitorProfile: React.FC = () => {
                               {ex.title}
                             </h4>
 
-                            <div className="flex items-center gap-6 pt-1 text-xs font-medium text-white/70">
+                            <div className="flex items-center gap-6 pt-1 text-sm font-medium text-white/70">
                               <div>
-                                <span className="text-white/40 block text-xs tracking-wide font-bold">Venue</span>
+                                <span className="text-white/40 block text-sm tracking-wide font-bold">Venue</span>
                                 <span className="font-bold text-white flex items-center gap-1">
                                   <MapPin size={12} className="text-archive-clay" /> {ex.location}
                                 </span>
                               </div>
                               <div className="w-[1px] h-6 bg-white/15" />
                               <div>
-                                <span className="text-white/40 block text-xs tracking-wide font-bold">Date</span>
+                                <span className="text-white/40 block text-sm tracking-wide font-bold">Date</span>
                                 <span className="font-bold text-archive-clay">{ex.date}</span>
                               </div>
                             </div>
@@ -261,7 +261,7 @@ const ExhibitorProfile: React.FC = () => {
                               navigate(`/#event/${ex.id}`);
                               window.scrollTo(0, 0);
                             }}
-                            className="w-full py-3.5 px-6 bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white transition-all duration-300 font-bold text-xs tracking-wider rounded flex items-center justify-between group/btn"
+                            className="w-full py-3.5 px-6 bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white transition-all duration-300 font-bold text-sm tracking-wider rounded flex items-center justify-between group/btn"
                           >
                             <span>View Details</span>
                             <ArrowUpRight size={16} className="group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
@@ -275,7 +275,7 @@ const ExhibitorProfile: React.FC = () => {
                 {/* Right Column: Clean Premium Expansion Overview */}
                 <div className="lg:col-span-7 flex flex-col justify-between space-y-8 py-2">
                   <div className="space-y-6">
-                    <span className="text-xs font-mono font-bold text-archive-clay tracking-[0.2em] block">
+                    <span className="text-sm font-mono font-bold text-archive-clay tracking-[0.2em] block">
                       The ASEAN Opportunity
                     </span>
 
@@ -285,7 +285,7 @@ const ExhibitorProfile: React.FC = () => {
                       <span className="text-white/60">MANUFACTURING LANDSCAPE</span>
                     </h4>
 
-                    <div className="space-y-4 text-xs sm:text-sm md:text-base font-normal text-white/75 leading-relaxed max-w-2xl">
+                    <div className="space-y-4 text-sm md:text-base font-normal text-white/75 leading-relaxed max-w-2xl">
                       <p>
                         Southeast Asia is emerging as one of the world’s most dynamic textile and apparel manufacturing regions, driven by expanding production capabilities, evolving sourcing strategies and growing consumer demand. At the heart of this landscape is Indonesia—the largest economy in ASEAN and the region’s most populous nation—with a substantial textile manufacturing base and an increasingly important role in global supply chains.
                       </p>
@@ -298,7 +298,7 @@ const ExhibitorProfile: React.FC = () => {
                   {/* Action Links */}
                   <div className="pt-4 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-6 border-t border-white/10">
                     <div className="space-y-0.5">
-                      <span className="text-xs font-mono font-bold text-white/40 tracking-wider">
+                      <span className="text-sm font-mono font-bold text-white/40 tracking-wider">
                         Opportunities
                       </span>
                       <p className="text-sm font-bold text-white tracking-wide">

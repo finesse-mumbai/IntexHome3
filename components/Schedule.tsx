@@ -169,7 +169,7 @@ const Schedule: React.FC = () => {
               {/* LEFT SIDE OF BOX: Event Details & Action Buttons (40%) */}
               <div className="lg:col-span-4 p-7 sm:p-9 lg:p-10 flex flex-col justify-between space-y-6">
                 {/* Location Line */}
-                <div className="flex flex-wrap items-center gap-3 text-xs">
+                <div className="flex flex-wrap items-center gap-3 text-sm">
                   <span className="font-semibold text-archive-charcoal/70">{event.location}</span>
                 </div>
 
@@ -204,7 +204,7 @@ const Schedule: React.FC = () => {
                       else if (event.id === 'u2') navigateTo('#ibf-seminar-series');
                       else navigateTo('#b2b-meetings-networking');
                     }}
-                    className="px-6 py-3 bg-archive-charcoal hover:bg-archive-clay text-white text-xs font-bold tracking-wide rounded-xl transition-colors flex items-center gap-2 group/btn shadow-sm"
+                    className="px-6 py-3 bg-archive-charcoal hover:bg-archive-clay text-white text-sm font-bold tracking-wide rounded-xl transition-colors flex items-center gap-2 group/btn shadow-sm"
                   >
                     <span>View Detail</span>
                     <ArrowUpRight size={14} className="text-white/70 group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
@@ -229,13 +229,13 @@ const Schedule: React.FC = () => {
             <h4 className="text-lg sm:text-xl font-bold tracking-wide">
               Branding Opportunities
             </h4>
-            <p className="text-xs sm:text-sm text-white/60 leading-relaxed">
+            <p className="text-sm text-white/60 leading-relaxed">
               Elevate your brand presence across South Asia's textile corridors. Partner with us for the 2026 Seminar Series and Networking Sessions.
             </p>
           </div>
           <button
             onClick={() => navigateTo('#branding-opportunities')}
-            className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-xs font-bold tracking-wide rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
+            className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-sm font-bold tracking-wide rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
           >
             Enquire Now
           </button>

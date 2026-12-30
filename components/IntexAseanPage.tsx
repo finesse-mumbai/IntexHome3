@@ -29,23 +29,23 @@ const IntexAseanPage: React.FC = () => {
                 {/* Event Specifications */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2 max-w-lg">
                   <div className="space-y-1">
-                    <span className="text-xs font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                    <span className="text-sm font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
                       <Calendar size={13} className="text-archive-clay" /> Event Date
                     </span>
                     <p className="text-lg sm:text-xl font-black text-slate-900 pt-0.5 leading-snug">
                       11-12-13 November, 2027
                     </p>
-                    <p className="text-xs text-slate-500 font-medium">Jakarta International Convention Center (JICC)</p>
+                    <p className="text-sm text-slate-500 font-medium">Jakarta International Convention Center (JICC)</p>
                   </div>
 
                   <div className="space-y-1">
-                    <span className="text-xs font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
+                    <span className="text-sm font-mono font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5">
                       <Globe size={13} className="text-archive-clay" /> Sourcing Hub
                     </span>
                     <p className="text-lg sm:text-xl font-black text-slate-900 pt-0.5 leading-snug">
                       Jakarta, Indonesia
                     </p>
-                    <p className="text-xs text-slate-500 font-medium">ASEAN's Largest Economy</p>
+                    <p className="text-sm text-slate-500 font-medium">ASEAN's Largest Economy</p>
                   </div>
                 </div>
 
@@ -56,7 +56,7 @@ const IntexAseanPage: React.FC = () => {
                       navigate('/#enquiry-form?event=indonesia');
                       window.scrollTo(0, 0);
                     }}
-                    className="flex-1 py-4 px-6 bg-archive-clay hover:bg-archive-charcoal text-white transition-all duration-300 font-bold text-xs uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
+                    className="flex-1 py-4 px-6 bg-archive-clay hover:bg-archive-charcoal text-white transition-all duration-300 font-bold text-sm uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
                   >
                     <span>EXHIBITOR ENQUIRY</span>
                     <div className="w-7 h-7 bg-white/20 group-hover:bg-archive-clay rounded-lg flex items-center justify-center transition-colors">
@@ -66,7 +66,7 @@ const IntexAseanPage: React.FC = () => {
 
                   <Link
                     to="/buyer-registration?country=id"
-                    className="flex-1 py-4 px-6 bg-archive-charcoal hover:bg-archive-clay text-white transition-all duration-300 font-bold text-xs uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
+                    className="flex-1 py-4 px-6 bg-archive-charcoal hover:bg-archive-clay text-white transition-all duration-300 font-bold text-sm uppercase tracking-[0.2em] rounded-xl flex items-center justify-between group shadow-sm hover:shadow-lg"
                   >
                     <span>BUYER REGISTRATION</span>
                     <div className="w-7 h-7 bg-white/10 group-hover:bg-archive-charcoal rounded-lg flex items-center justify-center transition-colors">
@@ -103,7 +103,7 @@ const IntexAseanPage: React.FC = () => {
               <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-4xl font-normal">
                 Intex ASEAN is where the connections built across South Asia begin a new chapter in Southeast Asia—bringing global textile supply closer to Indonesia’s manufacturing demand and opening new possibilities across the region.
               </p>
-              <div className="pt-2 text-xs sm:text-sm font-mono font-bold tracking-widest text-archive-clay uppercase">
+              <div className="pt-2 text-sm font-mono font-bold tracking-widest text-archive-clay uppercase">
                 INTEX ASEAN — CONNECTING MARKETS. STRENGTHENING SUPPLY CHAINS. EXPANDING POSSIBILITIES.
               </div>
             </div>
@@ -162,7 +162,7 @@ const IntexAseanPage: React.FC = () => {
                 ].map((item) => (
                   <div
                     key={item}
-                    className="p-3.5 rounded-xl bg-[#FAF8F5] text-xs font-bold text-slate-800 flex items-center gap-3"
+                    className="p-3.5 rounded-xl bg-[#FAF8F5] text-sm font-bold text-slate-800 flex items-center gap-3"
                   >
                     <span className="w-2 h-2 rounded-full bg-archive-clay flex-shrink-0" />
                     <span>{item}</span>

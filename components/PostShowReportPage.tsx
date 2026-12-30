@@ -164,7 +164,7 @@ const PostShowReportPage: React.FC = () => {
                     <div className="bg-archive-charcoal/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-[12px] font-mono font-black group-hover:bg-archive-clay transition-colors shadow-sm">
                       {report.year}
                     </div>
-                    <div className="bg-archive-clay/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-xs font-black tracking-widest uppercase shadow-sm">
+                    <div className="bg-archive-clay/95 backdrop-blur-sm text-white px-3.5 py-1 rounded-full text-sm font-black tracking-widest uppercase shadow-sm">
                       {report.country}
                     </div>
                   </div>

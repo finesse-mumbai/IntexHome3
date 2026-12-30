@@ -8,7 +8,7 @@ export default function BlogGlobalCottonDemandSurgePage() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <Link
           to="/blogs"
-          className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-archive-clay hover:text-archive-charcoal transition-colors mb-8"
         >
           <ArrowLeft size={15} />
           Back to Blogs
@@ -16,7 +16,7 @@ export default function BlogGlobalCottonDemandSurgePage() {
 
         <article className="bg-white rounded-3xl border border-archive-charcoal/10 p-6 sm:p-10 md:p-16">
           <div className="mb-6">
-            <span className="inline-block px-3.5 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay text-xs font-black uppercase tracking-widest">
+            <span className="inline-block px-3.5 py-1.5 rounded-full bg-archive-clay/10 text-archive-clay text-sm font-black uppercase tracking-widest">
               Bangladesh
             </span>
           </div>

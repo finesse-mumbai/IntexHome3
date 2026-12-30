@@ -234,7 +234,7 @@ const WhyIntexSection: React.FC = () => {
                       </h3>
 
                       {/* Tagline / Subtitle */}
-                      <p className="text-xs font-bold text-white/90 uppercase tracking-widest">
+                      <p className="text-sm font-bold text-white/90 uppercase tracking-widest">
                         {region.tagline}
                       </p>
                     </div>
@@ -252,7 +252,7 @@ const WhyIntexSection: React.FC = () => {
                         {region.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="font-bold uppercase tracking-wider px-2.5 py-1 text-xs bg-slate-100 text-slate-600 rounded"
+                            className="font-bold uppercase tracking-wider px-2.5 py-1 text-sm bg-slate-100 text-slate-600 rounded"
                           >
                             {tag}
                           </span>
@@ -261,7 +261,7 @@ const WhyIntexSection: React.FC = () => {
 
                       {/* Export Stat Footer */}
                       <div className="pt-4 flex items-center justify-between">
-                        <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+                        <span className="text-sm font-bold text-slate-400 uppercase tracking-wider">
                           {region.stat.label}
                         </span>
                         <span className="text-lg font-black text-[#EE7539]">

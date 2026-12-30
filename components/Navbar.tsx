@@ -353,7 +353,7 @@ const Navbar: React.FC = () => {
                     href="https://portal.intexfair.com/login.php"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-6 py-2 rounded-full bg-archive-clay text-white font-bold text-xs tracking-wide hover:bg-archive-charcoal transition-all duration-300 shadow-md group/btn"
+                    className="flex items-center gap-2 px-6 py-2 rounded-full bg-archive-clay text-white font-bold text-sm tracking-wide hover:bg-archive-charcoal transition-all duration-300 shadow-md group/btn"
                   >
                     <span>Login</span>
                     <ArrowRight className="w-3 h-3 group-hover/btn:translate-x-1 transition-transform duration-200" />
@@ -409,7 +409,7 @@ const Navbar: React.FC = () => {
             >
               <div className="flex flex-col gap-6 w-full">
                 <div className="flex justify-between items-center pb-3 border-b border-archive-charcoal/10">
-                  <span className="text-xs font-black tracking-widest uppercase text-archive-clay">
+                  <span className="text-sm font-black tracking-widest uppercase text-archive-clay">
                     Intex Navigation
                   </span>
                   <button
@@ -429,7 +429,7 @@ const Navbar: React.FC = () => {
                         className="group flex items-center justify-between text-2xl font-black text-archive-charcoal hover:text-archive-clay transition-colors"
                       >
                         <span className="flex items-center gap-3">
-                          <span className="text-xs font-mono opacity-40">0{idx + 1}</span>
+                          <span className="text-sm font-mono opacity-40">0{idx + 1}</span>
                           <RollingText text={item.label} />
                         </span>
                         <ArrowRight size={18} className="opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -447,7 +447,7 @@ const Navbar: React.FC = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={() => setIsMenuOpen(false)}
-                                className="text-xs font-semibold text-archive-charcoal/80 hover:text-archive-clay transition-colors flex items-center gap-2 py-1"
+                                className="text-sm font-semibold text-archive-charcoal/80 hover:text-archive-clay transition-colors flex items-center gap-2 py-1"
                               >
                                 {SubIcon && <SubIcon size={14} className="text-archive-clay/80 shrink-0" />}
                                 <span>{sub.label}</span>
@@ -457,7 +457,7 @@ const Navbar: React.FC = () => {
                                 key={sub.label}
                                 to={sub.link}
                                 onClick={() => setIsMenuOpen(false)}
-                                className="text-xs font-semibold text-archive-charcoal/80 hover:text-archive-clay transition-colors flex items-center gap-2 py-1"
+                                className="text-sm font-semibold text-archive-charcoal/80 hover:text-archive-clay transition-colors flex items-center gap-2 py-1"
                               >
                                 {SubIcon && <SubIcon size={14} className="text-archive-clay/80 shrink-0" />}
                                 <span>{sub.label}</span>
@@ -471,7 +471,7 @@ const Navbar: React.FC = () => {
                 </div>
 
                 {/* Footer details inside menu */}
-                <div className="mt-4 pt-4 border-t border-archive-charcoal/10 flex flex-col gap-2 text-xs font-bold text-archive-charcoal/60">
+                <div className="mt-4 pt-4 border-t border-archive-charcoal/10 flex flex-col gap-2 text-sm font-bold text-archive-charcoal/60">
                   <div className="flex items-center gap-2">
                     <Mail size={14} className="text-archive-clay" />
                     <span>intex@worldexindia.com</span>

@@ -283,7 +283,7 @@ const WhyIntexPage: React.FC = () => {
                       </h3>
 
                       {/* Tagline / Subtitle */}
-                      <p className="text-xs font-bold text-white/90 uppercase tracking-widest">
+                      <p className="text-sm font-bold text-white/90 uppercase tracking-widest">
                         {region.tagline}
                       </p>
                     </div>

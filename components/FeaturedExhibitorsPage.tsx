@@ -117,7 +117,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <span className="w-8 h-[3px] bg-archive-clay rounded-full" />
-                <span className="text-xs font-black uppercase tracking-[0.28em] text-archive-clay">
+                <span className="text-sm font-black uppercase tracking-[0.28em] text-archive-clay">
                   Global Textile Suppliers &amp; Mills
                 </span>
               </div>
@@ -149,7 +149,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                       {meta.label}
                     </span>
                     <span
-                      className={`mt-1 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
+                      className={`mt-1 flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
                         }`}
                     >
                       <CalendarDays size={12} />
@@ -163,7 +163,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
 
           {/* Active Edition Info + Search Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="inline-flex items-center gap-2.5 text-xs font-black uppercase tracking-[0.2em] text-archive-charcoal/70">
+            <div className="inline-flex items-center gap-2.5 text-sm font-black uppercase tracking-[0.2em] text-archive-charcoal/70">
               <MapPin size={15} className="text-archive-clay shrink-0" />
               <span>
                 {currentMeta.label} · {currentMeta.venue}
@@ -237,7 +237,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
 
                       <div className="flex items-center gap-1.5 pt-2 border-t border-archive-charcoal/10 group-hover:border-white/10">
                         <MapPin size={13} className="text-archive-clay shrink-0" />
-                        <span className="text-xs font-black uppercase tracking-[0.18em] text-archive-charcoal/60 group-hover:text-white/75 transition-colors">
+                        <span className="text-sm font-black uppercase tracking-[0.18em] text-archive-charcoal/60 group-hover:text-white/75 transition-colors">
                           {ex.country}
                         </span>
                       </div>
@@ -254,7 +254,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="mt-4 px-5 py-2 rounded-xl bg-archive-charcoal text-white text-xs font-black uppercase tracking-widest hover:bg-archive-clay transition-colors"
+                  className="mt-4 px-5 py-2 rounded-xl bg-archive-charcoal text-white text-sm font-black uppercase tracking-widest hover:bg-archive-clay transition-colors"
                 >
                   Reset Search
                 </button>

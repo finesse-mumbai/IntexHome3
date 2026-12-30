@@ -17,7 +17,7 @@ const PrivacyPolicyPage: React.FC = () => {
           <button
             type="button"
             onClick={() => navigate('/')}
-            className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-archive-charcoal/60 hover:text-archive-clay transition-colors"
+            className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-archive-charcoal/60 hover:text-archive-clay transition-colors"
           >
             <ArrowLeft size={14} />
             <span>Back to Home</span>

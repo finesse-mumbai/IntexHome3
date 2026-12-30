@@ -23,12 +23,12 @@ const ReleaseCard: React.FC<ReleaseCardProps> = ({
     <div className="bg-archive-charcoal text-white px-6 sm:px-10 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-white/10">
       <div className="flex items-center gap-3">
         <span className="w-6 h-[2px] bg-archive-clay rounded-full" />
-        <span className="text-xs font-black uppercase tracking-[0.2em] text-archive-clay">
+        <span className="text-sm font-black uppercase tracking-[0.2em] text-archive-clay">
           {badge}
         </span>
       </div>
       {date && (
-        <span className="text-xs font-bold tracking-wider text-white/75">
+        <span className="text-sm font-bold tracking-wider text-white/75">
           {date}
         </span>
       )}
@@ -52,7 +52,7 @@ const ToggleBtn: React.FC<{ expanded: boolean; onClick: () => void }> = ({
     <button
       type="button"
       onClick={onClick}
-      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-archive-clay/10 hover:bg-archive-clay text-archive-clay hover:text-white text-xs font-black uppercase tracking-[0.18em] transition-all"
+      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-archive-clay/10 hover:bg-archive-clay text-archive-clay hover:text-white text-sm font-black uppercase tracking-[0.18em] transition-all"
     >
       <span>{expanded ? 'Read Less' : 'Read More'}</span>
       {expanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
@@ -137,7 +137,7 @@ const PressReleasePage: React.FC = () => {
           {/* Theme-Matched Country & Year Switcher */}
           <div className="flex flex-wrap items-center gap-4">
             <div className="flex items-center gap-1.5 bg-white/70 p-1.5 rounded-2xl border border-archive-charcoal/10">
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-xs font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-sm font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
                 <MapPin size={13} className="text-archive-clay" />
                 Country
               </span>
@@ -146,7 +146,7 @@ const PressReleasePage: React.FC = () => {
                   key={country}
                   type="button"
                   onClick={() => setSelectedCountry(country)}
-                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${selectedCountry === country
+                  className={`px-6 py-2.5 rounded-xl text-sm font-black uppercase tracking-[0.16em] transition-all ${selectedCountry === country
                       ? 'bg-archive-charcoal text-white'
                       : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
                     }`}
@@ -157,7 +157,7 @@ const PressReleasePage: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-1.5 bg-white/70 p-1.5 rounded-2xl border border-archive-charcoal/10">
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-xs font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 text-sm font-black uppercase tracking-[0.16em] text-archive-charcoal/50">
                 <Calendar size={13} className="text-archive-clay" />
                 Year
               </span>
@@ -166,7 +166,7 @@ const PressReleasePage: React.FC = () => {
                   key={yr}
                   type="button"
                   onClick={() => setSelectedYear(yr)}
-                  className={`px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.16em] transition-all ${selectedYear === yr
+                  className={`px-6 py-2.5 rounded-xl text-sm font-black uppercase tracking-[0.16em] transition-all ${selectedYear === yr
                       ? 'bg-archive-clay text-white'
                       : 'text-archive-charcoal/65 hover:text-archive-charcoal hover:bg-black/5'
                     }`}
@@ -417,7 +417,7 @@ const PressReleasePage: React.FC = () => {
                         With another successful edition concluded, <strong>Intex Bangladesh</strong> has once again reinforced its position as one of South Asia&apos;s most influential international B2B textile sourcing platforms, providing the industry with a powerful gateway to sourcing opportunities, market intelligence, strategic partnerships and future-ready business growth.
                       </p>
                       <div className="rounded-2xl bg-archive-cream/40 border border-archive-charcoal/10 p-5 text-sm space-y-1">
-                        <p className="font-black text-archive-charcoal uppercase tracking-wider text-xs">
+                        <p className="font-black text-archive-charcoal uppercase tracking-wider text-sm">
                           For media enquiries:
                         </p>
                         <p className="font-bold text-archive-charcoal">

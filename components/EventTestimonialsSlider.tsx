@@ -185,7 +185,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
           <div className="space-y-2">
             <div className="flex items-center gap-3">
               <div className="w-8 h-[3px] bg-archive-clay rounded" />
-              <span className="text-xs md:text-sm font-bold text-archive-clay tracking-[0.2em] uppercase">
+              <span className="text-sm font-bold text-archive-clay tracking-[0.2em] uppercase">
                 Industry Voice {eventTitle ? `// ${eventTitle}` : ''}
               </span>
             </div>
@@ -201,7 +201,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                 <button
                   key={cat}
                   onClick={() => setFilterCategory(cat)}
-                  className={`px-4 py-2 text-xs font-black tracking-widest uppercase border transition-all ${filterCategory === cat
+                  className={`px-4 py-2 text-sm font-black tracking-widest uppercase border transition-all ${filterCategory === cat
                     ? 'bg-archive-clay border-archive-clay text-white'
                     : 'bg-white border-archive-charcoal/15 text-archive-charcoal/60 hover:text-archive-charcoal hover:border-archive-charcoal/40'
                     }`}
@@ -298,7 +298,7 @@ const EventTestimonialsSlider: React.FC<EventTestimonialsSliderProps> = ({ regio
                     <div className="w-1.5 h-1.5 bg-archive-clay rotate-45 shrink-0" />
                     <span>{item.showName} | {item.year}</span>
                   </div>
-                  <span className="text-xs font-black tracking-widest uppercase text-archive-charcoal/40">
+                  <span className="text-sm font-black tracking-widest uppercase text-archive-charcoal/40">
                     {item.category}
                   </span>
                 </div>
