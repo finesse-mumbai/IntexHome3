@@ -66,7 +66,7 @@ const ExhibitorProfile: React.FC = () => {
   return (
     <section className="relative bg-archive-cream py-24 md:py-32 overflow-hidden border-b border-archive-charcoal/10 group space-y-24" id="exhibitions">
 
-      <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-24">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-8 md:space-y-10">
 
         {/* Section Main Header */}
         <div className="space-y-6">
@@ -174,7 +174,7 @@ const ExhibitorProfile: React.FC = () => {
         </div>
 
         {/* REGION 2: INTEX ASEAN (EXPANSION FEATURE SPOTLIGHT - CLEAN & PREMIUM) */}
-        <div className="space-y-8 pt-8">
+        <div className="space-y-8 pt-14 md:pt-16">
           {/* Subheader - Connected & Full Box Width */}
           <div className="w-full border-b-2 border-archive-charcoal/15 pb-4">
             <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight leading-none lg:leading-[0.85] text-archive-charcoal">
