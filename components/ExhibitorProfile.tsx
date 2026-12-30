@@ -70,7 +70,7 @@ const ExhibitorProfile: React.FC = () => {
 
         {/* Section Main Header */}
         <div className="space-y-6">
-          <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
+          <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Upcoming <br /><span className="text-archive-clay">Exhibitions</span>
           </h2>
         </div>

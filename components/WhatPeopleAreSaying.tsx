@@ -201,7 +201,7 @@ const WhatPeopleAreSaying: React.FC = () => {
                 Dignitaries &amp; Industry Leaders
               </span>
             </div>
-            <h2 className="text-3xl md:text-5xl font-black tracking-tight leading-[0.95] text-archive-charcoal">
+            <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               What People Are{' '}
               <span className="text-archive-clay">Saying</span>
             </h2>

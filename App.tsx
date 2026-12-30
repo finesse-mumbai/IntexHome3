@@ -320,7 +320,7 @@ const App: React.FC = () => {
             <div className="lg:col-span-6 flex flex-col justify-between space-y-8">
               <div className="space-y-2">
                 <span className="text-[14px] font-black tracking-[0.2em] text-archive-clay">About Us</span>
-                <h2 className="text-2xl md:text-4xl font-black tracking-tighter leading-[0.9] text-archive-charcoal">
+                <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
                   Intex South Asia
                 </h2>
               </div>
@@ -328,8 +328,8 @@ const App: React.FC = () => {
                 <h3 className="text-xl font-black leading-tight text-archive-charcoal">
                   The Premier International Textile Sourcing Shows of South Asia.
                 </h3>
-                <div className="space-y-4">
-                  <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
+                <div className="space-y-4 text-xs sm:text-sm md:text-base font-normal text-archive-charcoal/80 leading-relaxed max-w-2xl">
+                  <p className="text-justify">
                     Since its inception in 2015, Intex has grown into South Asia’s most influential international B2B textile and apparel sourcing platform, with a strong footprint across Sri Lanka, Bangladesh, and India. Designed to connect global suppliers with serious buyers, Intex has consistently enabled high-value sourcing, strategic partnerships, and seamless cross-border trade across the region. Recognized as a trusted industry platform, Intex brings together textile manufacturers, garment producers, sourcing heads, retailers, and global brands under one roof. The show presents a comprehensive showcase of the textile value chain—from yarns, fabrics, denim, trims, and accessories to emerging segments such as MMF (man-made fibres), performance textiles, sportswear, knitwear, and sustainable materials, reflecting the evolving demands of the global market.
                   </p>
                   <AnimatePresence>
@@ -341,10 +341,10 @@ const App: React.FC = () => {
                         transition={{ duration: 0.5, ease: "easeInOut" }}
                         className="overflow-hidden space-y-4"
                       >
-                        <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
+                        <p className="text-justify">
                           Over the years, Intex has facilitated thousands of successful B2B engagements, strengthening regional supply chains and supporting the consistent growth of the apparel and textile industry. With a focused approach to quality exhibitors, verified buyers, and meaningful networking, it has established itself as a preferred destination for sourcing and collaboration.
                         </p>
-                        <p className="text-archive-charcoal text-[14px] leading-relaxed tracking-wide font-medium opacity-80 text-justify">
+                        <p className="text-justify">
                           As South Asia continues to play a pivotal role in global textile manufacturing, Intex stands at the forefront—bridging markets, build trust, and shaping the future of textile and apparel sourcing.
                         </p>
                       </motion.div>

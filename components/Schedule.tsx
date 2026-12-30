@@ -154,7 +154,7 @@ const Schedule: React.FC = () => {
 
         {/* FULL WIDTH SECTION HEADER */}
         <div className="pb-6 border-b border-archive-charcoal/15">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-archive-charcoal tracking-tight leading-[0.95]">
+          <h2 className="font-sora text-[32px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
             Events & <span className="text-archive-clay">Program</span>
           </h2>
         </div>
