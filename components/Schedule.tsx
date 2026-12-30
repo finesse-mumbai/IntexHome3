@@ -221,21 +221,21 @@ const Schedule: React.FC = () => {
         </div>
 
         {/* FULL WIDTH BRANDING OPPORTUNITIES BANNER */}
-        <div className="p-8 sm:p-10 bg-archive-charcoal rounded-3xl text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl border border-white/5">
-          <div className="space-y-2 max-w-2xl">
-            <span className="text-[12px] font-mono tracking-wider text-archive-clay block">
+        <div className="p-8 sm:p-10 md:p-12 bg-archive-charcoal rounded-3xl text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-8 shadow-xl border border-white/10">
+          <div className="space-y-3 max-w-3xl">
+            <span className="text-sm sm:text-base font-bold tracking-wider text-archive-clay block">
               Sponsorship & Partnerships
             </span>
-            <h4 className="text-lg sm:text-xl font-bold tracking-wide">
+            <h4 className="font-sora text-2xl sm:text-3xl font-bold tracking-tight text-white leading-tight">
               Branding Opportunities
             </h4>
-            <p className="text-sm text-white/60 leading-relaxed">
+            <p className="text-base sm:text-lg text-white/95 font-normal leading-relaxed">
               Elevate your brand presence across South Asia's textile corridors. Partner with us for the 2026 Seminar Series and Networking Sessions.
             </p>
           </div>
           <button
             onClick={() => navigateTo('#branding-opportunities')}
-            className="px-8 py-3.5 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-sm font-bold tracking-wide rounded-xl transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
+            className="px-8 py-4 bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal text-sm sm:text-base font-bold tracking-wide rounded-full transition-colors shrink-0 shadow-lg shadow-archive-clay/20"
           >
             Enquire Now
           </button>

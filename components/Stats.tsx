@@ -25,9 +25,9 @@ const Stats: React.FC = () => {
                 index === statsData.length - 1 ? 'col-span-2 sm:col-span-1' : ''
               }`}
             >
-              <stat.icon size={32} strokeWidth={1} className="mb-6 text-archive-clay opacity-60 group-hover:opacity-100" />
-              <h3 className="text-3xl md:text-4xl xl:text-5xl font-black leading-none text-archive-charcoal group-hover:text-archive-cream mb-4">{stat.value}</h3>
-              <p className="text-sm md:text-[14px] font-black tracking-wider leading-snug text-archive-charcoal group-hover:text-archive-clay">{stat.label}</p>
+              <stat.icon size={34} strokeWidth={1.5} className="mb-5 text-archive-clay opacity-85 group-hover:opacity-100 transition-opacity" />
+              <h3 className="text-3xl md:text-4xl xl:text-5xl font-black leading-none text-archive-charcoal group-hover:text-archive-cream mb-3.5">{stat.value}</h3>
+              <p className="font-sora text-base sm:text-lg md:text-[19px] font-bold tracking-wide leading-snug text-archive-charcoal group-hover:text-archive-clay">{stat.label}</p>
             </motion.div>
           ))}
         </div>
