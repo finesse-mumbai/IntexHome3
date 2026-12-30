@@ -22,7 +22,7 @@ const OrganiserPage: React.FC = () => {
               </span>
             </div>
 
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-[54px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-[54px] font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
               Worldex India Exhibition &amp;{' '}
               <span className="text-archive-clay">Promotion Pvt. Ltd.</span>
             </h1>
@@ -87,7 +87,7 @@ const OrganiserPage: React.FC = () => {
           {/* Right Column: Verbatim Overview Paragraphs */}
           <div className="lg:col-span-8 space-y-5">
             <p className="text-base md:text-[17px] font-medium leading-[1.85] text-archive-charcoal text-justify">
-              Worldex India Exhibition &amp; Promotion Pvt. Ltd. is a vertically integrated international trade promotion company, established in 2004, with headquarters in Mumbai and a branch office in New Delhi. For more than 21 years, Worldex India has been building bridges between businesses, markets and opportunities—connecting global suppliers with buyers and helping Indian enterprises access international markets.
+              <strong className="font-extrabold text-archive-charcoal">Worldex India Exhibition &amp; Promotion Pvt. Ltd.</strong> is a vertically integrated international trade promotion company, established in 2004, with headquarters in Mumbai and a branch office in New Delhi. For more than 21 years, Worldex India has been building bridges between businesses, markets and opportunities—connecting global suppliers with buyers and helping Indian enterprises access international markets.
             </p>
             <p className="text-base md:text-[17px] font-medium leading-[1.85] text-archive-charcoal/90 text-justify">
               Our business goes beyond organising exhibitions. We conceptualise, develop and deliver international B2B trade shows, conferences, summits, seminars, buyer-seller meets, business-matching programmes and inbound and outbound trade missions across India, South Asia and international markets. We also represent international trade bodies and exhibition organisers, working closely with governments, export councils, chambers of commerce, federations and industry associations to create meaningful business platforms.
