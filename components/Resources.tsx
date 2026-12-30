@@ -20,8 +20,8 @@ const Resources: React.FC = () => {
         <span className="text-[12vw] font-black text-archive-charcoal opacity-[0.02] rotate-90 leading-none uppercase tracking-tighter">COLLATERALS</span>
       </div>
 
-      <div className="max-w-[1440px] mx-auto px-12 relative z-10">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-24 gap-8">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-12 gap-6">
           <div className="space-y-6">
             <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Download <span className="text-archive-clay">Collaterals</span>
@@ -66,13 +66,13 @@ const ResourceModule: React.FC<{ resource: any; index: number }> = ({ resource, 
       whileInView={{ opacity: 1 }}
       transition={{ delay: index * 0.1 }}
       viewport={{ once: true }}
-      className={`group relative min-h-[450px] p-12 flex flex-col justify-between rounded-3xl border border-archive-charcoal/10 overflow-hidden cursor-pointer transition-all duration-700 ${bgClass} ${isDarkBg ? 'text-white' : 'text-archive-charcoal hover:brightness-95 shadow-sm'}`}
+      className={`group relative min-h-[380px] sm:min-h-[420px] p-7 sm:p-9 lg:p-10 flex flex-col justify-between rounded-3xl border border-archive-charcoal/10 overflow-hidden cursor-pointer transition-all duration-700 ${bgClass} ${isDarkBg ? 'text-white' : 'text-archive-charcoal hover:brightness-95 shadow-sm'}`}
     >
       {/* Background Gradient */}
       <div className={`absolute inset-0 bg-gradient-to-t ${isDarkBg ? 'from-black/40' : 'from-archive-charcoal/5'} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700`}></div>
 
       {/* Center Icon & Title */}
-      <div className="relative z-10 space-y-10">
+      <div className="relative z-10 space-y-8">
         <div className={`relative w-16 h-16 border ${isDarkBg ? 'border-white/20 bg-white/10' : 'border-archive-charcoal/10 bg-white'} flex items-center justify-center transition-all duration-500 group-hover:border-archive-clay group-hover:bg-archive-clay group-hover:text-white`}>
           {IconComponent && <IconComponent size={24} strokeWidth={1.5} className={isDarkBg ? 'text-white group-hover:text-white' : 'text-archive-clay group-hover:text-white'} />}
 
@@ -82,19 +82,19 @@ const ResourceModule: React.FC<{ resource: any; index: number }> = ({ resource, 
         </div>
 
         <div className="space-y-4">
-          <h3 className={`text-xl font-black tracking-tighter leading-[0.95] transition-colors duration-500 ${isTitleOrange ? 'text-archive-clay' : (isDarkBg ? 'text-white group-hover:text-white/80' : 'text-archive-charcoal group-hover:text-archive-clay')}`}>
+          <h3 className={`font-sora text-xl sm:text-2xl font-bold tracking-tight leading-snug transition-colors duration-500 ${isTitleOrange ? 'text-archive-clay' : (isDarkBg ? 'text-white group-hover:text-white/80' : 'text-archive-charcoal group-hover:text-archive-clay')}`}>
             {resource.title}
           </h3>
-          <p className={`text-[14px] font-bold tracking-wide leading-relaxed transition-colors duration-500 ${isDarkBg ? 'text-white/80 group-hover:text-white' : 'text-archive-charcoal/60 group-hover:text-archive-charcoal'}`}>
+          <p className={`text-sm sm:text-base font-medium leading-relaxed transition-colors duration-500 ${isDarkBg ? 'text-white/95 group-hover:text-white' : 'text-archive-charcoal/90 group-hover:text-archive-charcoal'}`}>
             {resource.description}
           </p>
         </div>
       </div>
 
-      <div className="relative z-10 pt-8 mt-12">
-        <div className={`flex w-full items-center justify-center gap-4 py-3 px-8 rounded-full transition-all duration-500 ${isDarkBg ? 'bg-white/10 text-white hover:bg-white hover:text-archive-charcoal' : 'bg-white text-archive-charcoal hover:bg-archive-charcoal hover:text-white border border-archive-charcoal/10'}`}>
-          <span className="text-sm font-black tracking-wider">View Details</span>
-          <ArrowUpRight size={14} strokeWidth={2.5} />
+      <div className="relative z-10 pt-6 mt-8">
+        <div className={`flex w-full items-center justify-center gap-3 py-3.5 px-6 rounded-full transition-all duration-500 ${isDarkBg ? 'bg-white/15 text-white hover:bg-white hover:text-archive-charcoal' : 'bg-white text-archive-charcoal hover:bg-archive-charcoal hover:text-white border border-archive-charcoal/15'}`}>
+          <span className="text-sm sm:text-base font-bold tracking-wide">View Details</span>
+          <ArrowUpRight size={16} strokeWidth={2.5} />
         </div>
       </div>
 

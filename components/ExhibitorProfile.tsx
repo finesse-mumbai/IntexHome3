@@ -78,8 +78,8 @@ const ExhibitorProfile: React.FC = () => {
         {/* REGION 1: INTEX SOUTH ASIA */}
         <div className="space-y-8">
           {/* Subheader - Connected & Full Box Width */}
-          <div className="w-full border-b-2 border-archive-charcoal/15 pb-4">
-            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight leading-none lg:leading-[0.85] text-archive-charcoal">
+          <div className="w-full border-b-2 border-archive-charcoal/15 pb-3.5">
+            <h3 className="font-sora text-2xl sm:text-3xl md:text-[36px] font-bold tracking-tight leading-tight text-archive-charcoal">
               Intex South Asia
             </h3>
           </div>
@@ -113,7 +113,7 @@ const ExhibitorProfile: React.FC = () => {
                     delay: idx * 0.15,
                     ease: [0.215, 0.61, 0.355, 1]
                   }}
-                  className="group relative h-[600px] overflow-hidden bg-archive-charcoal rounded-xl"
+                  className="group relative h-[520px] sm:h-[580px] md:h-[600px] overflow-hidden bg-archive-charcoal rounded-xl"
                 >
                   {/* Image Layer */}
                   <img
@@ -121,32 +121,32 @@ const ExhibitorProfile: React.FC = () => {
                     alt={ex.title}
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-all duration-1000 opacity-80 group-hover:opacity-100"
                     loading="lazy" decoding="async" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-archive-charcoal/60 to-transparent opacity-90" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-archive-charcoal/75 to-transparent opacity-95" />
 
                   {/* Technical Overlay */}
-                  <div className="absolute inset-0 p-8 md:p-10 flex flex-col justify-between">
+                  <div className="absolute inset-0 p-6 sm:p-8 md:p-10 flex flex-col justify-between">
                     <div className="flex items-start justify-between">
                       <div className="space-y-4">
                         <span className="block text-[40px] font-black text-white/10 leading-none tabular-nums">0{idx + 1}</span>
                       </div>
                     </div>
 
-                    <div className="space-y-8">
+                    <div className="space-y-7">
                       <div className="space-y-4">
-                        <h3 className="text-4xl font-black text-white leading-[0.9] group-hover:tracking-wider transition-all duration-700">
+                        <h3 className="text-3xl sm:text-4xl font-black text-white leading-[0.95] group-hover:tracking-wider transition-all duration-700">
                           {ex.title.split(' ')[0]} <br /> {ex.title.split(' ').slice(1).join(' ')}
                         </h3>
 
-                        <div className="space-y-3">
-                          <div className="flex flex-col">
-                            <span className="text-[14px] font-bold text-white/40 tracking-wide">Event Date</span>
-                            <span className="text-[14px] font-black text-white tracking-wide">{ex.date}</span>
+                        <div className="space-y-3.5 pt-1">
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-archive-clay">Event Date</span>
+                            <span className="text-base sm:text-lg font-bold text-white tracking-wide leading-snug">{ex.date}</span>
                           </div>
-                          <div className="flex flex-col">
-                            <span className="text-[14px] font-bold text-white/40 tracking-wide">Event Venue</span>
+                          <div className="flex flex-col gap-0.5">
+                            <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-archive-clay">Event Venue</span>
                             <div className="flex items-center gap-2">
-                              <MapPin size={12} className="text-archive-clay" />
-                              <span className="text-[14px] font-black text-white tracking-wide">{ex.location}</span>
+                              <MapPin size={16} className="text-archive-clay shrink-0" />
+                              <span className="text-base sm:text-lg font-bold text-white tracking-wide leading-snug">{ex.location}</span>
                             </div>
                           </div>
                         </div>
@@ -157,10 +157,10 @@ const ExhibitorProfile: React.FC = () => {
                           navigate(`/#event/${ex.id}`);
                           window.scrollTo(0, 0);
                         }}
-                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-sm font-black tracking-wider transition-all flex items-center justify-center gap-2 rounded group/btn shadow-md"
+                        className="w-full bg-white hover:bg-archive-clay text-archive-charcoal hover:text-white py-3.5 px-4 text-sm sm:text-base font-bold tracking-wide transition-all flex items-center justify-center gap-2 rounded-xl group/btn shadow-md"
                       >
                         <span>View Details</span>
-                        <ArrowUpRight size={14} className="text-archive-clay group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-all" />
+                        <ArrowUpRight size={16} className="text-archive-clay group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-all" />
                       </button>
                     </div>
                   </div>
@@ -176,9 +176,12 @@ const ExhibitorProfile: React.FC = () => {
         {/* REGION 2: INTEX ASEAN (EXPANSION FEATURE SPOTLIGHT - CLEAN & PREMIUM) */}
         <div className="space-y-8 pt-14 md:pt-16">
           {/* Subheader - Connected & Full Box Width */}
-          <div className="w-full border-b-2 border-archive-charcoal/15 pb-4">
-            <h3 className="text-3xl sm:text-5xl md:text-7xl lg:text-10xl font-black tracking-tight leading-none lg:leading-[0.85] text-archive-charcoal">
-              Intex ASEAN <span className="text-archive-clay">· New Region · Global Expansion</span>
+          <div className="w-full border-b-2 border-archive-charcoal/15 pb-3.5">
+            <h3 className="font-sora text-2xl sm:text-3xl md:text-[36px] font-bold tracking-tight leading-tight text-archive-charcoal">
+              Intex ASEAN{' '}
+              <span className="text-lg sm:text-xl md:text-[24px] font-semibold text-archive-clay">
+                · New Region · Global Expansion
+              </span>
             </h3>
           </div>
 

@@ -197,7 +197,7 @@ const WhatPeopleAreSaying: React.FC = () => {
           <div className="space-y-3">
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-archive-clay" />
-              <span className="text-sm font-black tracking-[0.2em] text-archive-clay">
+              <span className="text-base sm:text-lg md:text-xl font-bold tracking-[0.12em] text-archive-clay">
                 Dignitaries &amp; Industry Leaders
               </span>
             </div>
