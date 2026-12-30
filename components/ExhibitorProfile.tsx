@@ -64,14 +64,14 @@ const ExhibitorProfile: React.FC = () => {
   const navigate = useNavigate();
 
   return (
-    <section className="relative bg-archive-cream py-24 md:py-32 overflow-hidden border-b border-archive-charcoal/10 group space-y-24" id="exhibitions">
+    <section className="relative bg-archive-cream py-14 md:py-16 overflow-hidden border-b border-archive-charcoal/10 group" id="exhibitions">
 
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-8 md:space-y-10">
 
         {/* Section Main Header */}
         <div className="space-y-6">
           <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-            Upcoming <br /><span className="text-archive-clay">Exhibitions</span>
+            Upcoming <span className="text-archive-clay">Exhibitions</span>
           </h2>
         </div>
 

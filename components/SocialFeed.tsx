@@ -279,7 +279,7 @@ const SocialFeed: React.FC = () => {
   );
 
   return (
-    <section className="py-24 relative overflow-hidden bg-archive-cream" id="social">
+    <section className="py-14 md:py-16 relative overflow-hidden bg-archive-cream" id="social">
       <style>{`
         @keyframes verticalMarquee {
           0% { transform: translateY(0%); }
@@ -304,7 +304,7 @@ const SocialFeed: React.FC = () => {
         {/* Section Header */}
         <div className="flex flex-col items-start text-left space-y-6">
           <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-            Social Network <br /> <span className="text-archive-clay">Feed Insight</span>
+            Social Network <span className="text-archive-clay">Feed Insight</span>
           </h2>
         </div>
 

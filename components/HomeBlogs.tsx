@@ -6,9 +6,9 @@ export default function HomeBlogs() {
   const topBlogs = blogs.slice(0, 3);
 
   return (
-    <section className="bg-archive-cream py-24 border-t border-archive-charcoal/10" id="home-blogs">
+    <section className="bg-archive-cream py-14 md:py-16 border-t border-archive-charcoal/10" id="home-blogs">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 p-2">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+        <div className="flex flex-col md:flex-row justify-between items-end mb-8 gap-6">
           <div>
             <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Intex <span className="text-archive-clay">Blogs</span>

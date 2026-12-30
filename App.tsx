@@ -319,7 +319,7 @@ const App: React.FC = () => {
       <>
         <Hero />
 
-        <section className="bg-archive-cream py-24 md:py-28 border-b border-archive-charcoal/10 overflow-hidden" id="about">
+        <section className="bg-archive-cream py-14 md:py-16 border-b border-archive-charcoal/10 overflow-hidden" id="about">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 flex flex-col justify-center space-y-6">
               <div className="space-y-2.5">

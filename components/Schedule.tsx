@@ -149,7 +149,7 @@ const Schedule: React.FC = () => {
   };
 
   return (
-    <section className="py-20 md:py-28 bg-[#FBF9F7] border-b border-archive-charcoal/10" id="schedule">
+    <section className="py-14 md:py-16 bg-[#FBF9F7] border-b border-archive-charcoal/10" id="schedule">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 space-y-10">
 
         {/* FULL WIDTH SECTION HEADER */}

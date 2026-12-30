@@ -189,7 +189,7 @@ const WhatPeopleAreSaying: React.FC = () => {
   return (
     <section
       id="what-people-are-saying"
-      className="bg-archive-cream py-20 md:py-28 border-t border-archive-charcoal/10 overflow-hidden"
+      className="bg-archive-cream py-14 md:py-16 border-t border-archive-charcoal/10 overflow-hidden"
     >
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         {/* Section Header + Country Switcher */}

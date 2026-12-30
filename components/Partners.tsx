@@ -24,12 +24,12 @@ const Partners: React.FC = () => {
   const extendedPartners = [...INDUSTRY_PARTNERS, ...INDUSTRY_PARTNERS, ...INDUSTRY_PARTNERS];
 
   return (
-    <section className="py-16 bg-archive-cream relative overflow-hidden" id="partners">
-      <div className="max-w-[1440px] mx-auto px-12 mb-12 relative z-10">
+    <section className="py-12 md:py-14 bg-archive-cream relative overflow-hidden" id="partners">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 mb-8 relative z-10">
         <div className="flex flex-col lg:flex-row justify-between items-end gap-12">
           <div className="space-y-6">
             <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-              Partnership <br /> <span className="text-archive-clay">Network</span>
+              Partnership <span className="text-archive-clay">Network</span>
             </h2>
           </div>
         </div>

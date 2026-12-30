@@ -14,7 +14,7 @@ const iconMap: Record<string, any> = {
 
 const Resources: React.FC = () => {
   return (
-    <section className="py-32 bg-archive-cream text-archive-charcoal border-t border-archive-charcoal/5 relative overflow-hidden" id="resources">
+    <section className="py-14 md:py-16 bg-archive-cream text-archive-charcoal border-t border-archive-charcoal/5 relative overflow-hidden" id="resources">
       {/* Large background decorative text */}
       <div className="absolute top-0 right-0 h-full flex items-center pointer-events-none select-none">
         <span className="text-[12vw] font-black text-archive-charcoal opacity-[0.02] rotate-90 leading-none uppercase tracking-tighter">COLLATERALS</span>
@@ -24,7 +24,7 @@ const Resources: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-24 gap-8">
           <div className="space-y-6">
             <h2 className="font-sora text-[28px] sm:text-[40px] md:text-[50px] font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-              Download <br /><span className="text-archive-clay">Collaterals</span>
+              Download <span className="text-archive-clay">Collaterals</span>
             </h2>
           </div>
         </div>

@@ -629,7 +629,7 @@ const VideoTestimonials: React.FC = () => {
   };
 
   return (
-    <section className="py-24 md:py-32 bg-[#121111] text-white relative overflow-hidden border-b border-white/10" id="video-testimonials">
+    <section className="py-14 md:py-16 bg-[#121111] text-white relative overflow-hidden border-b border-white/10" id="video-testimonials">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 space-y-10">
         {/* Section Header: Title Left, Country Filter + Prev/Next Right */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
