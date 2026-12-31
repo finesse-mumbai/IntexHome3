@@ -93,7 +93,7 @@ const REGIONS = [
   {
     index: "01",
     country: "Sri Lanka",
-    tagline: "ETHICAL · PREMIUM · SPECIALISED",
+    tagline: "Ethical · Premium · Specialised",
     subheading: "The Premium Apparel Specialist",
     desc1: "Sri Lanka has built a global reputation for quality, ethical manufacturing and innovation-led apparel, with particular strengths in intimate wear, activewear, swimwear and functional apparel.",
     desc2: "Its sophisticated manufacturing base and sustainability credentials make Sri Lanka a high-value sourcing destination for brands seeking quality beyond scale.",
@@ -107,7 +107,7 @@ const REGIONS = [
   {
     index: "02",
     country: "Bangladesh",
-    tagline: "SCALE · SOURCING · SUSTAINABLE",
+    tagline: "Scale · Sourcing · Sustainable",
     subheading: "The Global Apparel Powerhouse",
     desc1: "Bangladesh is one of the world’s largest apparel manufacturing and export hubs, combining unmatched production scale, competitive sourcing and a powerful manufacturing ecosystem.",
     desc2: "Its rapid expansion into MMF, sportswear, sustainable textiles and value-added apparel is creating new opportunities across the entire textile supply chain.",
@@ -121,7 +121,7 @@ const REGIONS = [
   {
     index: "03",
     country: "India",
-    tagline: "DIVERSE · INNOVATIVE · ARTISANAL",
+    tagline: "Diverse · Innovative · Artisanal",
     subheading: "The Textile & Material Powerhouse",
     desc1: "India brings extraordinary depth to the global textile industry—from fibres, yarns and fabrics to MMF, technical textiles, sustainable materials and advanced manufacturing solutions.",
     desc2: "Its vast domestic supply base, diverse capabilities and strong manufacturing heritage make India a strategic sourcing partner for the next generation of global apparel.",
@@ -152,14 +152,51 @@ const WhyIntexPage: React.FC = () => {
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Hero Section */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
-        <div className="border-b border-archive-charcoal/20 pb-8 space-y-4">
-          <div className="w-14 h-1 rounded-full bg-archive-clay" />
-          <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal">
-            Why <br />
-            <span className="text-white">Intex South Asia</span>
-          </h1>
-        </div>
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.55, ease: 'easeOut' }}
+          className="relative border-b border-archive-charcoal/20 pb-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end"
+        >
+          <div className="lg:col-span-8 space-y-5">
+            <div className="inline-flex items-center gap-3">
+              <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+              <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
+                South Asia’s Premier Sourcing Platform
+              </span>
+            </div>
+
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-[62px] font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+              Why{' '}
+              <span className="text-archive-clay">Intex South Asia</span>
+            </h1>
+
+            <p className="max-w-2xl text-base sm:text-lg font-medium leading-relaxed text-archive-charcoal/75">
+              Connecting Global Textile Suppliers With Three High-Growth Sourcing Markets Across Bangladesh, Sri Lanka &amp; India.
+            </p>
+          </div>
+
+          <div className="lg:col-span-4 flex flex-wrap lg:justify-end gap-3">
+            {[
+              { value: '19+', label: 'Editions' },
+              { value: '75,000+', label: 'Trade Buyers' },
+              { value: '3', label: 'Key Markets' },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="rounded-2xl bg-white/80 border border-archive-charcoal/10 px-5 py-3.5 shadow-sm"
+              >
+                <div className="font-sora text-xl sm:text-2xl font-extrabold text-archive-clay leading-none">
+                  {item.value}
+                </div>
+                <div className="text-xs font-bold text-archive-charcoal/80 pt-1">
+                  {item.label}
+                </div>
+              </div>
+            ))}
+          </div>
+        </motion.div>
       </section>
 
       {/* Vertical Editorial Storyline + Interactive Country Switcher (Zero Boxes) */}
@@ -171,7 +208,7 @@ const WhyIntexPage: React.FC = () => {
               aria-hidden="true"
               className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
             />
-            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+            <span className="inline-block font-mono text-sm font-bold tracking-wide text-archive-clay">
               01 · The Region
             </span>
             <h2 className="font-sora text-2xl sm:text-3xl md:text-[38px] font-bold tracking-tight text-archive-charcoal leading-[1.15]">
@@ -192,7 +229,7 @@ const WhyIntexPage: React.FC = () => {
               className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
             />
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-archive-charcoal/15 pb-5">
-              <span className="font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+              <span className="font-mono text-sm font-bold tracking-wide text-archive-clay">
                 02 · Three Markets
               </span>
 
@@ -256,7 +293,7 @@ const WhyIntexPage: React.FC = () => {
               aria-hidden="true"
               className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
             />
-            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+            <span className="inline-block font-mono text-sm font-bold tracking-wide text-archive-clay">
               03 · Regional Strengths
             </span>
             <h3 className="font-sora text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-archive-charcoal leading-snug">
@@ -279,7 +316,7 @@ const WhyIntexPage: React.FC = () => {
               aria-hidden="true"
               className="absolute -left-[35px] sm:-left-[55px] top-1 w-3.5 h-3.5 rounded-full bg-archive-clay ring-4 ring-archive-cream"
             />
-            <span className="inline-block font-mono text-sm font-bold tracking-widest uppercase text-archive-clay">
+            <span className="inline-block font-mono text-sm font-bold tracking-wide text-archive-clay">
               04 · Intex Corridor
             </span>
             <h3 className="font-sora text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-archive-charcoal leading-snug">
@@ -411,12 +448,12 @@ const WhyIntexPage: React.FC = () => {
                       </div>
 
                       {/* Country Title in White */}
-                      <h3 className="text-3xl font-black text-white uppercase tracking-tight leading-none drop-shadow-sm">
+                      <h3 className="text-3xl font-black text-white tracking-tight leading-none drop-shadow-sm">
                         {region.country}
                       </h3>
 
                       {/* Tagline / Subtitle */}
-                      <p className="text-sm font-bold text-white/90 uppercase tracking-widest">
+                      <p className="text-sm font-bold text-white/90 tracking-wide">
                         {region.tagline}
                       </p>
                     </div>
@@ -424,7 +461,7 @@ const WhyIntexPage: React.FC = () => {
                     {/* BOTTOM WHITE BODY BLOCK */}
                     <div className="p-8 flex flex-col flex-1 bg-white space-y-4">
                       {/* Subheading */}
-                      <h4 className="text-[14px] font-black text-archive-charcoal uppercase tracking-wider text-[#EE7539]">
+                      <h4 className="text-[14px] font-black tracking-wide text-[#EE7539]">
                         {region.subheading}
                       </h4>
 
