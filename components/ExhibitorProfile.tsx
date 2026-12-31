@@ -186,11 +186,8 @@ const ExhibitorProfile: React.FC = () => {
         <div className="space-y-8 pt-14 md:pt-16">
           {/* Subheader - Connected & Full Box Width */}
           <div className="w-full border-b-2 border-archive-charcoal/15 pb-3.5">
-            <h3 className="font-sora text-2xl sm:text-3xl md:text-[36px] font-bold tracking-tight leading-tight text-archive-charcoal">
-              Intex ASEAN{' '}
-              <span className="text-lg sm:text-xl md:text-[24px] font-semibold text-archive-clay">
-                · New Region · Global Expansion
-              </span>
+            <h3 className="font-sora text-2xl sm:text-3xl md:text-[36px] font-bold tracking-tight leading-tight text-black">
+              Intex ASEAN · New Region · Global Expansion
             </h3>
           </div>
 
