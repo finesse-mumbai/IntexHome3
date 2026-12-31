@@ -111,24 +111,28 @@ const FeaturedExhibitorsPage: React.FC = () => {
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Header Section */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
-        <div className="flex flex-col gap-10 pb-10 border-b border-archive-charcoal/10">
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="flex flex-col gap-8 pb-8 border-b border-archive-charcoal/20"
+        >
           <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
             <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-8 h-[3px] bg-archive-clay rounded-full" />
-                <span className="text-sm font-black uppercase tracking-[0.28em] text-archive-clay">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-10 h-[3px] bg-archive-clay rounded-full" />
+                <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
                   Global Textile Suppliers &amp; Mills
                 </span>
               </div>
-              <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-                Featured <br className="hidden sm:inline" />
-                <span className="text-white">Exhibitors</span>
+              <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
+                Featured <span className="text-archive-clay">Exhibitors</span>
               </h1>
             </div>
 
             {/* Show Edition Switcher */}
-            <div className="flex flex-col sm:flex-row gap-2 rounded-2xl border border-archive-charcoal/10 bg-white/85 p-2 shadow-sm shrink-0 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row gap-2 rounded-2xl border border-archive-charcoal/10 bg-white/90 p-2 shadow-sm shrink-0 w-full sm:w-auto">
               {shows.map((show) => {
                 const meta = SHOW_META[show];
                 const isActive = activeShow === show;
@@ -140,19 +144,19 @@ const FeaturedExhibitorsPage: React.FC = () => {
                       setActiveShow(show);
                       setSearchQuery('');
                     }}
-                    className={`px-7 py-3.5 rounded-xl text-left transition-all duration-300 ${isActive
-                        ? 'bg-archive-charcoal text-white shadow-md'
-                        : 'text-archive-charcoal/60 hover:text-archive-charcoal hover:bg-archive-cream/50'
+                    className={`px-6 py-3 rounded-xl text-left transition-all duration-300 cursor-pointer ${isActive
+                      ? 'bg-archive-charcoal text-white shadow-md'
+                      : 'text-archive-charcoal/70 hover:text-archive-charcoal hover:bg-archive-cream/60'
                       }`}
                   >
-                    <span className="block text-sm font-black uppercase tracking-widest">
+                    <span className="block text-sm font-bold tracking-tight">
                       {meta.label}
                     </span>
                     <span
-                      className={`mt-1 flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/45'
+                      className={`mt-1 flex items-center gap-1.5 text-xs font-semibold ${isActive ? 'text-archive-clay' : 'text-archive-charcoal/55'
                         }`}
                     >
-                      <CalendarDays size={12} />
+                      <CalendarDays size={13} />
                       {meta.dates}
                     </span>
                   </button>
@@ -163,8 +167,8 @@ const FeaturedExhibitorsPage: React.FC = () => {
 
           {/* Active Edition Info + Search Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="inline-flex items-center gap-2.5 text-sm font-black uppercase tracking-[0.2em] text-archive-charcoal/70">
-              <MapPin size={15} className="text-archive-clay shrink-0" />
+            <div className="inline-flex items-center gap-2 text-sm font-bold text-archive-charcoal/80">
+              <MapPin size={16} className="text-archive-clay shrink-0" />
               <span>
                 {currentMeta.label} · {currentMeta.venue}
               </span>
@@ -173,7 +177,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
             <div className="relative w-full sm:w-[340px]">
               <Search
                 size={16}
-                className="absolute left-4 top-1/2 -translate-y-1/2 text-archive-charcoal/40 pointer-events-none"
+                className="absolute left-4 top-1/2 -translate-y-1/2 text-archive-charcoal/45 pointer-events-none"
               />
               <input
                 type="text"
@@ -181,21 +185,21 @@ const FeaturedExhibitorsPage: React.FC = () => {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search company or country..."
                 aria-label="Search featured exhibitors"
-                className="w-full pl-11 pr-10 py-3 rounded-xl bg-white border border-archive-charcoal/10 text-sm font-medium text-archive-charcoal placeholder:text-archive-charcoal/40 focus:outline-none focus:border-archive-clay shadow-sm transition-colors"
+                className="w-full pl-11 pr-10 py-3 rounded-full bg-white border border-archive-charcoal/15 text-sm font-medium text-archive-charcoal placeholder:text-archive-charcoal/45 focus:outline-none focus:border-archive-clay shadow-sm transition-colors"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
                   aria-label="Clear search"
-                  className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-full text-archive-charcoal/45 hover:text-archive-charcoal hover:bg-archive-cream/60 transition-colors"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-full text-archive-charcoal/50 hover:text-archive-charcoal hover:bg-archive-cream/60 transition-colors cursor-pointer"
                 >
                   <X size={14} />
                 </button>
               )}
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       {/* Exhibitors Grid */}
@@ -209,20 +213,20 @@ const FeaturedExhibitorsPage: React.FC = () => {
             transition={{ duration: 0.25 }}
           >
             {filteredExhibitors.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 items-stretch">
                 {filteredExhibitors.map((ex) => (
                   <div
                     key={ex.id}
-                    className="group bg-white rounded-[24px] border border-archive-charcoal/10 shadow-sm hover:shadow-2xl hover:border-archive-clay/40 hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col"
+                    className="group bg-white rounded-2xl border border-archive-charcoal/10 shadow-sm hover:shadow-xl hover:border-archive-charcoal hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col h-full"
                   >
                     {/* Logo Studio Frame */}
-                    <div className="h-[190px] p-6 bg-white flex items-center justify-center relative border-b border-archive-charcoal/5">
+                    <div className="h-[180px] p-6 bg-white flex items-center justify-center relative border-b border-archive-charcoal/5">
                       <img
                         loading="lazy"
                         decoding="async"
                         src={ex.logo}
                         alt={ex.name}
-                        className="max-w-[86%] max-h-[135px] object-contain transition-transform duration-500 group-hover:scale-105"
+                        className="max-w-[86%] max-h-[130px] object-contain transition-transform duration-500 group-hover:scale-105"
                         onError={(e) => {
                           (e.target as HTMLImageElement).src = `https://ui-avatars.com/api/?name=${encodeURIComponent(ex.name)}&background=DBD3D0&color=2F2C2C&bold=true`;
                         }}
@@ -230,14 +234,14 @@ const FeaturedExhibitorsPage: React.FC = () => {
                     </div>
 
                     {/* Company Details Strip */}
-                    <div className="flex-1 p-5 bg-archive-cream/25 group-hover:bg-archive-charcoal transition-colors duration-300 flex flex-col justify-between gap-3">
-                      <h3 className="text-[16px] font-black tracking-tight leading-snug text-archive-charcoal group-hover:text-white transition-colors line-clamp-2">
+                    <div className="flex-1 p-5 bg-white group-hover:bg-archive-charcoal transition-colors duration-300 flex flex-col justify-between gap-3">
+                      <h2 className="text-[15px] font-bold tracking-tight leading-snug text-archive-charcoal group-hover:text-white transition-colors">
                         {ex.name}
-                      </h3>
+                      </h2>
 
-                      <div className="flex items-center gap-1.5 pt-2 border-t border-archive-charcoal/10 group-hover:border-white/10">
-                        <MapPin size={13} className="text-archive-clay shrink-0" />
-                        <span className="text-sm font-black uppercase tracking-[0.18em] text-archive-charcoal/60 group-hover:text-white/75 transition-colors">
+                      <div className="flex items-center gap-1.5 pt-3 border-t border-archive-charcoal/10 group-hover:border-white/15">
+                        <MapPin size={14} className="text-archive-clay shrink-0" />
+                        <span className="text-xs font-bold tracking-wide text-archive-charcoal/65 group-hover:text-white/80 transition-colors">
                           {ex.country}
                         </span>
                       </div>
@@ -246,15 +250,15 @@ const FeaturedExhibitorsPage: React.FC = () => {
                 ))}
               </div>
             ) : (
-              <div className="py-32 rounded-3xl border border-dashed border-archive-charcoal/20 bg-white/40 flex flex-col items-center justify-center text-center px-6">
-                <Search size={32} className="text-archive-clay/40 mb-4" />
-                <p className="text-sm font-black uppercase tracking-[0.2em] text-archive-charcoal/60">
-                  No matching exhibitors found
+              <div className="py-28 rounded-3xl border border-dashed border-archive-charcoal/20 bg-white/60 flex flex-col items-center justify-center text-center px-6">
+                <Search size={32} className="text-archive-clay/45 mb-4" />
+                <p className="text-base font-bold text-archive-charcoal/70">
+                  No Matching Exhibitors Found
                 </p>
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="mt-4 px-5 py-2 rounded-xl bg-archive-charcoal text-white text-sm font-black uppercase tracking-widest hover:bg-archive-clay transition-colors"
+                  className="mt-5 px-6 py-2.5 rounded-full bg-archive-charcoal text-white text-sm font-bold tracking-wide hover:bg-archive-clay transition-colors cursor-pointer"
                 >
                   Reset Search
                 </button>

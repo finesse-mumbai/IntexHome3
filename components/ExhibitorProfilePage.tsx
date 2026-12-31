@@ -2,35 +2,35 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { APPLICATION_FORM_PDF } from '../constants/applicationForm';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Database, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ArrowUpRight, FileText } from 'lucide-react';
 import { CATEGORIES } from '../constants';
 
 const SLIDER_IMAGES = [
   {
     url: '/assets/img/GalleryBD/2025/1.png',
     title: 'Intex Sourcing Floor Showcase',
-    caption: 'Premier Textile Exhibition Intex Archive'
+    caption: 'Premier Textile Exhibition Intex Archive',
   },
   {
     url: '/assets/img/GalleryBD/2025/2.png',
     title: 'Global Fabric & Yarn Innovators',
-    caption: 'International Manufacturing Excellence'
+    caption: 'International Manufacturing Excellence',
   },
   {
     url: '/assets/img/GalleryBD/2025/3.png',
     title: 'Executive Trade Delegations',
-    caption: 'Connecting Manufacturers & Buying Powerhouses'
+    caption: 'Connecting Manufacturers & Buying Powerhouses',
   },
   {
     url: '/assets/img/GalleryBD/2025/4.png',
     title: 'High-Performance Technical Textiles',
-    caption: 'Sustainable & Activewear Innovations'
+    caption: 'Sustainable & Activewear Innovations',
   },
   {
     url: '/assets/img/GalleryBD/2025/5.png',
     title: 'B2B Matchmaking & Networking',
-    caption: 'Exclusive Business Interactions'
-  }
+    caption: 'Exclusive Business Interactions',
+  },
 ];
 
 const ExhibitorImageSlider: React.FC = () => {
@@ -54,36 +54,46 @@ const ExhibitorImageSlider: React.FC = () => {
   const current = SLIDER_IMAGES[currentIndex];
 
   return (
-    <div className="relative w-full h-full min-h-[480px] bg-black overflow-hidden group shadow-2xl border border-archive-charcoal/10">
+    <div className="relative w-full h-full min-h-[420px] rounded-3xl bg-archive-charcoal overflow-hidden group shadow-lg border border-archive-charcoal/10">
       <AnimatePresence mode="wait">
         <motion.img
           key={current.url}
           src={current.url}
           alt={current.title}
-          initial={{ opacity: 0, scale: 1.05 }}
+          initial={{ opacity: 0, scale: 1.04 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.98 }}
-          transition={{ duration: 0.8 }}
-          className="w-full h-full object-cover opacity-85"
+          transition={{ duration: 0.7 }}
+          className="w-full h-full object-cover"
         />
       </AnimatePresence>
 
-      <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-transparent to-black/30" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
 
-
+      {/* Caption Overlay */}
+      <div className="absolute bottom-6 left-6 right-32 z-20 space-y-1">
+        <p className="font-sora text-base sm:text-lg font-bold text-white leading-snug">
+          {current.title}
+        </p>
+        <p className="text-sm font-medium text-white/80">
+          {current.caption}
+        </p>
+      </div>
 
       {/* Navigation Controls */}
       <div className="absolute bottom-6 right-6 z-20 flex items-center gap-2">
         <button
+          type="button"
           onClick={handlePrev}
-          className="w-10 h-10 bg-black/70 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md border border-white/20 transition-colors"
+          className="w-10 h-10 rounded-full bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md border border-white/20 transition-colors cursor-pointer"
           aria-label="Previous Slide"
         >
           <ChevronLeft size={18} />
         </button>
         <button
+          type="button"
           onClick={handleNext}
-          className="w-10 h-10 bg-black/70 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md border border-white/20 transition-colors"
+          className="w-10 h-10 rounded-full bg-black/60 hover:bg-archive-clay text-white flex items-center justify-center backdrop-blur-md border border-white/20 transition-colors cursor-pointer"
           aria-label="Next Slide"
         >
           <ChevronRight size={18} />
@@ -91,7 +101,7 @@ const ExhibitorImageSlider: React.FC = () => {
       </div>
 
       {/* Progress Bar Line */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-white/10 z-20">
+      <div className="absolute top-0 left-0 right-0 h-1 bg-white/15 z-20">
         <motion.div
           key={currentIndex}
           initial={{ width: '0%' }}
@@ -106,65 +116,85 @@ const ExhibitorImageSlider: React.FC = () => {
 
 const ExhibitorProfilePage: React.FC = () => {
   const navigate = useNavigate();
+
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Page Header */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-32">
-        <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
-          <div>
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              Exhibitor <br className="hidden lg:inline" />
-              <span className="text-white">Profiles</span>
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="border-b border-archive-charcoal/20 pb-8 flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8"
+        >
+          <div className="space-y-4">
+            <div className="inline-flex items-center gap-3">
+              <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+              <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
+                Product Showcase
+              </span>
+            </div>
+            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
+              Exhibitor <span className="text-archive-clay">Profiles</span>
             </h1>
           </div>
 
-          <div className="flex items-center gap-8 border border-archive-charcoal/10 p-6 bg-white/50 backdrop-blur-sm shrink-0">
-            <div className="text-center px-4">
-              <div className="text-3xl font-black text-archive-clay">08</div>
-              <div className="text-[14px] font-black tracking-widest opacity-40 uppercase">Categories</div>
+          <div className="flex items-center gap-4 rounded-2xl bg-white border border-archive-charcoal/10 px-6 py-4 shadow-sm shrink-0">
+            <div className="font-sora text-3xl sm:text-4xl font-extrabold text-archive-clay leading-none">
+              {CATEGORIES.length.toString().padStart(2, '0')}
+            </div>
+            <div className="border-l border-archive-charcoal/15 pl-4">
+              <div className="text-sm font-bold text-archive-charcoal leading-tight">
+                Exhibition Categories
+              </div>
+              <div className="text-xs font-medium text-archive-charcoal/65 pt-0.5">
+                Complete Textile Value Chain
+              </div>
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
 
-      {/* Categories Grid - Detailed Expansion of Home Style */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {/* Categories Grid */}
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
           {CATEGORIES.map((cat, idx) => (
             <motion.div
               key={cat.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: idx * 0.05 }}
+              transition={{ duration: 0.4, delay: idx * 0.04 }}
               viewport={{ once: true }}
-              className="bg-white group relative overflow-hidden flex flex-col h-full border border-archive-charcoal/10"
+              className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-archive-charcoal/10 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-archive-charcoal hover:shadow-xl"
             >
               {/* Image Layer */}
-              <div className="aspect-[4/3] w-full relative overflow-hidden bg-black shrink-0">
+              <div className="aspect-[4/3] w-full relative overflow-hidden bg-archive-charcoal shrink-0">
                 <img
                   src={cat.imageUrl}
                   alt={cat.title}
-                  className="w-full h-full object-cover brightness-50 group-hover:scale-110 group-hover:brightness-[0.3] transition-all duration-[2000ms]"
-                  loading="lazy" decoding="async" />
-                <div className="absolute inset-0 bg-gradient-to-t from-archive-charcoal via-transparent to-transparent opacity-60"></div>
+                  className="w-full h-full object-cover brightness-75 group-hover:scale-105 group-hover:brightness-55 transition-all duration-700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-                {/* Tech Overlays */}
-                <div className="absolute top-6 left-6 flex items-center gap-3">
-                  <div className="w-10 h-10 border border-white/20 flex items-center justify-center backdrop-blur-md">
-                    <span className="text-[14px] font-mono font-black text-white">{(idx + 1).toString().padStart(2, '0')}</span>
-                  </div>
+                {/* Category Index Badge */}
+                <div className="absolute top-4 left-4">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/50 border border-white/25 backdrop-blur-md font-mono text-xs font-bold text-white">
+                    {(idx + 1).toString().padStart(2, '0')}
+                  </span>
                 </div>
 
-                <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-semibold text-white tracking-tight leading-none group-hover:text-archive-clay transition-colors">
+                <div className="absolute bottom-4 left-5 right-5">
+                  <h2 className="font-sora text-lg sm:text-xl font-bold text-white tracking-tight leading-snug group-hover:text-archive-clay transition-colors">
                     {cat.title}
-                  </h3>
+                  </h2>
                 </div>
               </div>
 
               {/* Content Layer */}
-              <div className="p-8 bg-white group-hover:bg-archive-charcoal transition-all duration-500 flex-1">
-                <p className="text-[14px] font-medium leading-relaxed text-archive-charcoal/70 group-hover:text-white/80 line-clamp-4">
+              <div className="p-6 bg-white group-hover:bg-archive-charcoal transition-colors duration-300 flex-1">
+                <p className="text-sm font-medium leading-relaxed text-archive-charcoal/80 group-hover:text-white/85 text-justify">
                   {cat.description}
                 </p>
               </div>
@@ -173,44 +203,51 @@ const ExhibitorProfilePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Technical Footer Informational Section - Replaced Text with Image Slider */}
-      <section className="py-40 px-6 md:px-12 max-w-[1440px] mx-auto">
+      {/* Bottom Slider & Exhibitor Enquiry Section */}
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
           {/* Image Slider */}
-          <div className="w-full h-full min-h-[480px]">
+          <div className="w-full h-full min-h-[420px]">
             <ExhibitorImageSlider />
           </div>
 
           {/* Exhibitor Enquiry Box */}
-          <div className="bg-archive-charcoal p-12 md:p-16 text-white h-full min-h-[480px] flex flex-col justify-between relative shadow-2xl border border-archive-charcoal/10">
-            <div className="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
-              <Database size={80} />
-            </div>
+          <div className="bg-archive-charcoal rounded-3xl border-l-4 border-archive-clay p-8 sm:p-12 md:p-14 text-white h-full min-h-[420px] flex flex-col justify-between relative overflow-hidden shadow-lg">
+            <div className="absolute top-0 right-0 w-[340px] h-[340px] bg-archive-clay/15 rounded-full blur-[100px] pointer-events-none" />
 
             <div className="space-y-4 relative z-10">
-              <span className="text-archive-clay text-[14px] font-black tracking-[0.5em] uppercase">Exhibitor Enquiry</span>
-              <h3 className="text-3xl md:text-5xl font-black leading-[0.95] uppercase">
-                Secure your space <br /> in the 2026 Intex.
+              <div className="inline-flex items-center gap-3">
+                <span className="w-8 h-[2px] rounded-full bg-archive-clay" />
+                <span className="text-sm font-bold tracking-wide text-archive-clay">
+                  Exhibitor Enquiry
+                </span>
+              </div>
+              <h3 className="font-sora text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.1] tracking-tight text-white">
+                Secure Your Space <br /> in Intex.
               </h3>
             </div>
 
-            <div className="relative z-10 pt-6 flex flex-wrap gap-4">
+            <div className="relative z-10 pt-8 flex flex-wrap gap-4">
               <button
+                type="button"
                 onClick={() => {
                   window.open(APPLICATION_FORM_PDF, '_blank', 'noopener,noreferrer');
                 }}
-                className="px-8 py-5 bg-archive-clay text-white font-black text-sm tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase shadow-lg"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal font-bold text-sm tracking-wide transition-colors shadow-md cursor-pointer"
               >
-                BOOTH APPLICATION FORM (PDF)
+                <FileText size={16} />
+                <span>Booth Application Form (PDF)</span>
               </button>
               <button
+                type="button"
                 onClick={() => {
                   navigate('/#enquiry-form');
                   window.scrollTo(0, 0);
                 }}
-                className="px-8 py-5 border border-white/30 text-white font-black text-sm tracking-[0.2em] hover:bg-white hover:text-archive-charcoal transition-all uppercase"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full border-2 border-white/30 text-white hover:bg-white hover:text-archive-charcoal hover:border-white font-bold text-sm tracking-wide transition-colors cursor-pointer"
               >
-                EXHIBITOR ENQUIRY
+                <span>Exhibitor Enquiry</span>
+                <ArrowUpRight size={16} />
               </button>
             </div>
           </div>

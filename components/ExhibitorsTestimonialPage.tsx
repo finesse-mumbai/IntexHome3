@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Quote, Calendar, Fingerprint, Globe, Search } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Quote, Search, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 interface Testimonial {
@@ -562,141 +562,189 @@ const ExhibitorsTestimonialPage: React.FC = () => {
 
 
 
-  const locations = ['ALL', 'SRI LANKA', 'BANGLADESH'];
-  const years = ['ALL', '2026', '2025', '2024'];
+  const locations = [
+    { value: 'ALL', label: 'All' },
+    { value: 'SRI LANKA', label: 'Sri Lanka' },
+    { value: 'BANGLADESH', label: 'Bangladesh' },
+  ];
+  const years = [
+    { value: 'ALL', label: 'All' },
+    { value: '2026', label: '2026' },
+    { value: '2025', label: '2025' },
+    { value: '2024', label: '2024' },
+  ];
+
+  /* Strict 2-size typography tokens used consistently across the entire page */
+  const HEADING_SIZE = 'text-2xl sm:text-3xl';
+  const BODY_SIZE = 'text-base';
 
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
-      {/* Page Title */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
-        <div className="flex flex-col gap-12">
-          <div className="space-y-6">
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              Exhibitor <br />
-              <span className="text-white">Testimonials</span>
+      {/* Page Title & Filters */}
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="space-y-8"
+        >
+          <div className="border-b border-archive-charcoal/20 pb-8 space-y-4">
+            <div className="inline-flex items-center gap-3">
+              <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+              <span className={`${BODY_SIZE} font-bold tracking-wide text-archive-clay`}>
+                Exhibitor Voices
+              </span>
+            </div>
+            <h1 className={`font-sora ${HEADING_SIZE} font-extrabold tracking-tight leading-tight text-archive-charcoal`}>
+              Exhibitor <span className="text-archive-clay">Testimonials</span>
             </h1>
           </div>
 
           {/* Filters */}
-          <div className="flex flex-col lg:flex-row gap-12 border-y border-archive-charcoal/10 py-12">
-            <div className="space-y-4">
-              <span className="text-[14px] font-black tracking-widest opacity-40">Show Location</span>
-              <div className="flex flex-wrap gap-2">
-                {locations.map(loc => (
-                  <button
-                    key={loc}
-                    onClick={() => setFilterLocation(loc)}
-                    className={`px-8 py-3 text-[14px] font-black tracking-widest border transition-all ${filterLocation === loc ? 'bg-archive-clay border-archive-clay text-white' : 'border-archive-charcoal/10 text-archive-charcoal/40 hover:text-archive-charcoal'}`}
-                  >
-                    {loc.toUpperCase()}
-                  </button>
-                ))}
-              </div>
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-archive-charcoal/15 pb-8">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className={`${BODY_SIZE} font-bold text-archive-charcoal/70 mr-1`}>
+                Show Location:
+              </span>
+              {locations.map((loc) => (
+                <button
+                  key={loc.value}
+                  type="button"
+                  onClick={() => setFilterLocation(loc.value)}
+                  className={`px-5 py-2 rounded-full ${BODY_SIZE} font-bold tracking-wide transition-all duration-300 cursor-pointer ${
+                    filterLocation === loc.value
+                      ? 'bg-archive-clay text-white shadow-md'
+                      : 'bg-white/80 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
+                  }`}
+                >
+                  {loc.label}
+                </button>
+              ))}
             </div>
 
-            <div className="space-y-4">
-              <span className="text-[14px] font-black tracking-widest opacity-40">Select Years</span>
-              <div className="flex gap-2">
-                {years.map(yr => (
-                  <button
-                    key={yr}
-                    onClick={() => setFilterYear(yr)}
-                    className={`px-8 py-3 text-[14px] font-black tracking-widest border transition-all ${filterYear === yr ? 'bg-archive-charcoal border-archive-charcoal text-white' : 'border-archive-charcoal/10 text-archive-charcoal/40 hover:text-archive-charcoal'}`}
-                  >
-                    {yr}
-                  </button>
-                ))}
-              </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <span className={`${BODY_SIZE} font-bold text-archive-charcoal/70 mr-1`}>
+                Edition Year:
+              </span>
+              {years.map((yr) => (
+                <button
+                  key={yr.value}
+                  type="button"
+                  onClick={() => setFilterYear(yr.value)}
+                  className={`px-5 py-2 rounded-full ${BODY_SIZE} font-bold tracking-wide transition-all duration-300 cursor-pointer ${
+                    filterYear === yr.value
+                      ? 'bg-archive-charcoal text-white shadow-md'
+                      : 'bg-white/80 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
+                  }`}
+                >
+                  {yr.label}
+                </button>
+              ))}
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       {/* Testimonials Grid */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto min-h-[500px]">
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto min-h-[420px]">
         {filteredData.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
             {filteredData.map((item) => (
               <div
                 key={item.id}
-                className="bg-white p-10 md:p-12 group flex flex-col min-h-[300px] border border-dotted border-archive-charcoal/40"
+                className="bg-white rounded-2xl p-7 sm:p-8 group flex flex-col justify-between h-full border border-archive-charcoal/10 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-archive-clay/40 transition-all duration-300"
               >
-                <div className="space-y-8 flex-grow">
-                  <div className="flex justify-between items-start">
-                    <div className="w-28 h-28 border border-archive-charcoal/5 p-1.5 bg-archive-cream/30 flex items-center justify-center relative overflow-hidden group-hover:bg-white transition-colors duration-500">
-                      <img loading="lazy" decoding="async"
+                <div className="space-y-6">
+                  <div className="flex justify-between items-start gap-4">
+                    <div className="w-24 h-20 rounded-xl border border-archive-charcoal/10 p-2 bg-archive-cream/40 flex items-center justify-center overflow-hidden group-hover:bg-white transition-colors duration-300 shrink-0">
+                      <img
+                        loading="lazy"
+                        decoding="async"
                         src={item.logo}
                         alt={item.company}
-                        className="max-w-full max-h-full object-contain transition-all duration-700"
+                        className="max-w-full max-h-full object-contain"
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src = `https://ui-avatars.com/api/?name=${item.company}&background=DBD3D0&color=2F2C2C&bold=true`;
+                          (e.target as HTMLImageElement).src = `https://ui-avatars.com/api/?name=${encodeURIComponent(item.company)}&background=DBD3D0&color=2F2C2C&bold=true`;
                         }}
                       />
                     </div>
-                    <Quote size={20} className="text-archive-clay opacity-10" />
+                    <Quote size={22} className="text-archive-clay/25 shrink-0" />
                   </div>
 
                   <div className="space-y-4">
                     <div className="space-y-1">
-                      <h3 className="text-lg font-black text-archive-charcoal tracking-tight group-hover:text-archive-clay transition-colors uppercase">{item.name}</h3>
-                      <div className="flex flex-col">
-                        <span className="text-[14px] font-black tracking-widest text-archive-charcoal/40 uppercase">{item.designation}</span>
-                        <span className="text-[14px] font-black tracking-widest text-archive-clay uppercase">{item.company}</span>
-                      </div>
+                      <h2 className={`font-sora ${BODY_SIZE} font-extrabold text-archive-charcoal tracking-tight group-hover:text-archive-clay transition-colors`}>
+                        {item.name}
+                      </h2>
+                      <p className={`${BODY_SIZE} font-medium text-archive-charcoal/60 leading-snug`}>
+                        {item.designation}
+                      </p>
+                      <p className={`${BODY_SIZE} font-bold text-archive-clay leading-snug`}>
+                        {item.company}
+                      </p>
                     </div>
 
-                    <p className="text-[14px] font-medium leading-relaxed text-archive-charcoal/80 tracking-tight">
-                      "{item.message}"
+                    <p className={`${BODY_SIZE} font-medium leading-[1.8] text-archive-charcoal text-justify`}>
+                      &ldquo;{item.message}&rdquo;
                     </p>
                   </div>
                 </div>
 
-                <div className="mt-10 pt-6 border-t border-archive-charcoal/5 flex justify-between items-center">
-                  <div className="flex items-center gap-2 text-[14px] font-bold text-archive-charcoal/60 tracking-widest">
-                    <div className="w-1.5 h-1.5 bg-archive-clay rotate-45"></div>
-                    {item.showName.toUpperCase()} | {item.year}
-                  </div>
+                <div className="mt-8 pt-4 border-t border-archive-charcoal/10 flex items-center justify-between gap-2">
+                  <span className={`inline-flex items-center gap-2 ${BODY_SIZE} font-semibold text-archive-charcoal/75`}>
+                    <span className="w-2 h-2 rounded-full bg-archive-clay shrink-0" />
+                    {item.showName} · {item.year}
+                  </span>
+                  <span className={`${BODY_SIZE} font-medium text-archive-charcoal/60`}>
+                    {item.country}
+                  </span>
                 </div>
               </div>
             ))}
           </div>
         ) : (
-          <div className="h-[400px] flex flex-col items-center justify-center border border-dashed border-archive-charcoal/20 text-center bg-white/50">
-            <Search size={40} className="text-archive-clay/20 mb-6" />
-            <span className="text-[14px] font-black tracking-[0.5em] text-archive-charcoal/30 uppercase">Null record result for selected filters.</span>
+          <div className="py-28 rounded-3xl flex flex-col items-center justify-center border border-dashed border-archive-charcoal/20 text-center bg-white/60 px-6">
+            <Search size={36} className="text-archive-clay/40 mb-4" />
+            <span className={`${BODY_SIZE} font-bold text-archive-charcoal/70`}>
+              No Testimonials Found for Selected Filters
+            </span>
             <button
+              type="button"
               onClick={() => { setFilterLocation('ALL'); setFilterYear('ALL'); }}
-              className="mt-8 px-8 py-4 border border-archive-charcoal text-[14px] font-black tracking-widest hover:bg-archive-charcoal hover:text-white transition-all"
+              className={`mt-6 px-6 py-2.5 rounded-full bg-archive-charcoal text-white ${BODY_SIZE} font-bold tracking-wide hover:bg-archive-clay transition-colors cursor-pointer`}
             >
-              RESET MATRIX FILTERS
+              Reset Filters
             </button>
           </div>
         )}
       </section>
 
-      {/* 80% Width CTA Section */}
-      <section className="max-w-[1400px] mx-auto bg-archive-charcoal py-24 mt-32 relative overflow-hidden">
-
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col items-center justify-center relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter mb-4">
-            Ready to <span className="text-archive-clay">Join Intex?</span>
-          </h2>
-          <p className="text-white/60 text-base font-bold tracking-widest max-w-2xl mx-auto mb-10 leading-relaxed">
-            Secure your booth space or register as a buyer for the upcoming editions.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 w-full">
-            <a
-              href="#enquiry-form"
-              className="px-12 py-6 bg-archive-clay text-white font-black text-base tracking-[0.3em] hover:bg-white hover:text-archive-charcoal transition-all w-full sm:w-auto uppercase shadow-xl text-center"
-            >
-              Exhibitor Enquiry
-            </a>
-            <Link
-              to="/buyer-registration?country=sl"
-              className="px-12 py-6 border border-white/20 text-white font-black text-base tracking-[0.3em] hover:bg-white hover:text-archive-charcoal hover:border-white transition-all w-full sm:w-auto uppercase text-center"
-            >
-              Buyer Registration
-            </Link>
+      {/* CTA Banner */}
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mt-20">
+        <div className="bg-archive-charcoal rounded-3xl border-l-4 border-archive-clay px-8 py-14 md:px-14 md:py-16 relative overflow-hidden shadow-lg">
+          <div className="absolute top-0 right-0 w-[360px] h-[360px] bg-archive-clay/15 rounded-full blur-[100px] pointer-events-none" />
+          <div className="relative z-10 flex flex-col items-center justify-center text-center space-y-5">
+            <h2 className={`font-sora ${HEADING_SIZE} font-extrabold text-white tracking-tight`}>
+              Ready to <span className="text-archive-clay">Join Intex?</span>
+            </h2>
+            <p className={`text-white/80 ${BODY_SIZE} font-medium max-w-2xl leading-relaxed`}>
+              Secure your booth space or register as a buyer for the upcoming editions.
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-3 w-full sm:w-auto">
+              <a
+                href="#enquiry-form"
+                className={`inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal font-bold ${BODY_SIZE} tracking-wide transition-colors w-full sm:w-auto shadow-md`}
+              >
+                <span>Exhibitor Enquiry</span>
+                <ArrowUpRight size={18} />
+              </a>
+              <Link
+                to="/buyer-registration?country=sl"
+                className={`inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border-2 border-white/30 text-white hover:bg-white hover:text-archive-charcoal hover:border-white font-bold ${BODY_SIZE} tracking-wide transition-colors w-full sm:w-auto`}
+              >
+                <span>Buyer Registration</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
