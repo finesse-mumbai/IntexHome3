@@ -386,7 +386,7 @@ const App: React.FC = () => {
 
             <div className="lg:col-span-6 flex items-center">
               <div
-                className="w-full h-[240px] sm:h-[340px] md:h-[415px] bg-white p-[6px] rounded-[6px]"
+                className="w-full h-[230px] sm:h-[320px] md:h-[385px] bg-white p-[3px] rounded-[6px]"
                 style={{
                   boxShadow:
                     'rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px',
