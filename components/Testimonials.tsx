@@ -2,7 +2,7 @@ import React, { useState, useMemo, useCallback, memo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { exhibitorstestBD, exhibitorstestSL } from '../constants/Exhibitortestimonial';
 import { buyertestBD, buyertestSL } from '../constants/Buyertestimonial';
-import { Hash, Binary, ArrowLeft, ArrowRight } from 'lucide-react';
+import { Hash, ArrowLeft, ArrowRight } from 'lucide-react';
 import { TestimonialItem } from '../types';
 
 interface SpecimenPanelProps {
@@ -24,9 +24,32 @@ const SpecimenPanel = memo(({
 }: SpecimenPanelProps) => (
   <div className={`w-full lg:w-1/2 flex flex-col justify-between relative p-12 md:p-16 xl:p-24 min-h-[650px] transition-colors duration-700 overflow-hidden ${isDark ? 'bg-archive-charcoal text-archive-cream border-t border-b border-archive-charcoal lg:border-r' : 'bg-archive-cream text-archive-charcoal border-archive-charcoal/5'}`}>
 
-    {/* BACKGROUND DECORATIVE ELEMENTS */}
-    <div className="absolute bottom-1/4 -left-12 opacity-[0.03] pointer-events-none rotate-90">
-      <span className="text-9xl font-black tracking-tighter uppercase whitespace-nowrap">{label}_ARCHIVE</span>
+    {/* BACKGROUND VERTICAL CONTINUOUS MARQUEE */}
+    <div
+      aria-hidden="true"
+      className={`pointer-events-none select-none absolute inset-0 flex justify-center overflow-hidden ${isDark ? 'opacity-[0.045]' : 'opacity-[0.05]'}`}
+    >
+      <motion.div
+        className="flex flex-col shrink-0 will-change-transform"
+        animate={{ y: isDark ? ['0%', '-50%'] : ['-50%', '0%'] }}
+        transition={{ duration: 16, ease: 'linear', repeat: Infinity }}
+      >
+        {[0, 1].map((dup) => (
+          <div key={dup} className="flex flex-col shrink-0 items-center">
+            {Array.from({ length: 3 }).map((_, idx) => (
+              <div key={idx} className="flex flex-col items-center">
+                <span
+                  style={{ writingMode: 'vertical-rl' }}
+                  className="text-7xl md:text-8xl xl:text-9xl font-black tracking-tighter uppercase whitespace-nowrap"
+                >
+                  {label} Testimonial
+                </span>
+                <span className="my-8 inline-block h-4 w-4 md:h-5 md:w-5 bg-current shrink-0" />
+              </div>
+            ))}
+          </div>
+        ))}
+      </motion.div>
     </div>
 
     {/* HEADER METADATA */}
@@ -286,18 +309,13 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
             <span className="absolute left-0 top-0 h-[3px] w-20 rounded-full bg-archive-clay -translate-y-[1px]" />
           </div>
         </motion.div>
-
-        {/* Decorative elements */}
-        <div className="absolute top-1/2 right-12 -translate-y-1/2 flex items-center gap-12 pointer-events-none opacity-20">
-          <Binary size={100} strokeWidth={0.5} className="text-archive-charcoal rotate-12" />
-        </div>
       </div>
 
       <div className="flex flex-col lg:flex-row divide-y lg:divide-y-0 lg:divide-x divide-archive-charcoal/5">
         {/* LEFT PANEL: EXHIBITORS */}
         {exhibitors.length > 0 && (
           <SpecimenPanel
-            key={`exh-${region}-${exhibitorActive}`}
+            key={`exh-${region}`}
             testimonial={exhibitors[exhibitorActive] || exhibitors[0]}
             onNext={handleNextExhibitor}
             onPrev={handlePrevExhibitor}
@@ -310,7 +328,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ region = 'ALL' }) => {
         {/* RIGHT PANEL: BUYERS */}
         {buyers.length > 0 && (
           <SpecimenPanel
-            key={`buy-${region}-${buyerActive}`}
+            key={`buy-${region}`}
             testimonial={buyers[buyerActive] || buyers[0]}
             onNext={handleNextBuyer}
             onPrev={handlePrevBuyer}
