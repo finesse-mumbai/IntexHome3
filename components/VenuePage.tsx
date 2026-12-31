@@ -115,7 +115,7 @@ const VENUE_EDITIONS: VenueEdition[] = [
     venueName: 'Jakarta International Convention Center (JICC)',
     shortVenue: 'JICC, Jakarta',
     address: 'Jl. Gatot Subroto, Gelora, Tanah Abang, Central Jakarta 10270, Indonesia',
-    imageUrl: '/assets/img/GalleryBD/2024/large/13.jpg',
+    imageUrl: '/assets/intex-srilanka/img/Gallery/Jakarta-International-Convention-Center-JICC.jpg',
     galleryImages: [
       '/assets/img/GalleryBD/2024/large/4.jpg',
       '/assets/img/GallerySL/2023/4.png',
@@ -212,11 +212,10 @@ const VenuePage: React.FC = () => {
                   key={edition.id}
                   type="button"
                   onClick={() => setActiveId(edition.id)}
-                  className={`px-5 py-2.5 rounded-full text-sm font-bold tracking-wide transition-all duration-300 cursor-pointer ${
-                    isActive
-                      ? 'bg-archive-charcoal text-white shadow-md'
-                      : 'bg-white/70 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
-                  }`}
+                  className={`px-5 py-2.5 rounded-full text-sm font-bold tracking-wide transition-all duration-300 cursor-pointer ${isActive
+                    ? 'bg-archive-charcoal text-white shadow-md'
+                    : 'bg-white/70 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
+                    }`}
                 >
                   {edition.country}
                 </button>
@@ -315,7 +314,58 @@ const VenuePage: React.FC = () => {
               </div>
             </div>
 
-            {/* 2. Exhibition Timings & Exhibitor Check-In */}
+            {/* 2. Interactive Google Map Embed + Onsite Support */}
+            {activeVenue.mapEmbedUrl && (
+              <div className="border-t border-archive-charcoal/20 pt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                <div className="lg:col-span-4 flex flex-col justify-between space-y-6">
+                  <div className="space-y-3">
+                    <div className="w-10 h-[2px] bg-archive-clay" />
+                    <h3 className="font-sora text-xl md:text-2xl font-bold tracking-tight text-archive-charcoal">
+                      Location &amp; <span className="text-archive-clay">Map</span>
+                    </h3>
+                    <p className="text-sm md:text-base font-medium text-archive-charcoal/85 leading-relaxed">
+                      {activeVenue.venueName}
+                      <br />
+                      {activeVenue.address}
+                    </p>
+                  </div>
+
+                  <div className="space-y-3 border-t border-archive-charcoal/15 pt-5">
+                    <p className="text-sm font-bold text-archive-charcoal">
+                      Onsite Assistance &amp; Travel Desk
+                    </p>
+                    <a
+                      href="mailto:intexfair@worldexindia.com"
+                      className="flex items-center gap-2.5 text-sm font-medium text-archive-charcoal/85 hover:text-archive-clay transition-colors"
+                    >
+                      <Mail size={16} className="text-archive-clay shrink-0" />
+                      intexfair@worldexindia.com
+                    </a>
+                    <a
+                      href="tel:+912240376700"
+                      className="flex items-center gap-2.5 text-sm font-medium text-archive-charcoal/85 hover:text-archive-clay transition-colors"
+                    >
+                      <Phone size={16} className="text-archive-clay shrink-0" />
+                      +(91)-(22) 40376700 - 36
+                    </a>
+                  </div>
+                </div>
+
+                <div className="lg:col-span-8">
+                  <div className="w-full h-[340px] sm:h-[400px] rounded-2xl overflow-hidden border border-archive-charcoal/15 bg-white">
+                    <iframe
+                      title={`${activeVenue.venueName} Google Map`}
+                      src={activeVenue.mapEmbedUrl}
+                      className="w-full h-full border-0"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    />
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* 3. Exhibition Timings & Exhibitor Check-In */}
             {!activeVenue.isAnnouncingSoon && activeVenue.timings.length > 0 && (
               <div className="border-t border-archive-charcoal/20 pt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
                 <div className="lg:col-span-4 space-y-3">
@@ -369,7 +419,7 @@ const VenuePage: React.FC = () => {
               </div>
             )}
 
-            {/* 3. On-Site Facilities (Editorial Hairline Grid) */}
+            {/* 4. On-Site Facilities (Editorial Hairline Grid) */}
             <div className="border-t border-archive-charcoal/20 pt-12 space-y-8">
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div className="space-y-2">
@@ -407,57 +457,6 @@ const VenuePage: React.FC = () => {
                 })}
               </div>
             </div>
-
-            {/* 4. Interactive Google Map Embed + Onsite Support */}
-            {activeVenue.mapEmbedUrl && (
-              <div className="border-t border-archive-charcoal/20 pt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-                <div className="lg:col-span-4 flex flex-col justify-between space-y-6">
-                  <div className="space-y-3">
-                    <div className="w-10 h-[2px] bg-archive-clay" />
-                    <h3 className="font-sora text-xl md:text-2xl font-bold tracking-tight text-archive-charcoal">
-                      Location &amp; <span className="text-archive-clay">Map</span>
-                    </h3>
-                    <p className="text-sm md:text-base font-medium text-archive-charcoal/85 leading-relaxed">
-                      {activeVenue.venueName}
-                      <br />
-                      {activeVenue.address}
-                    </p>
-                  </div>
-
-                  <div className="space-y-3 border-t border-archive-charcoal/15 pt-5">
-                    <p className="text-sm font-bold text-archive-charcoal">
-                      Onsite Assistance &amp; Travel Desk
-                    </p>
-                    <a
-                      href="mailto:intexfair@worldexindia.com"
-                      className="flex items-center gap-2.5 text-sm font-medium text-archive-charcoal/85 hover:text-archive-clay transition-colors"
-                    >
-                      <Mail size={16} className="text-archive-clay shrink-0" />
-                      intexfair@worldexindia.com
-                    </a>
-                    <a
-                      href="tel:+912240376700"
-                      className="flex items-center gap-2.5 text-sm font-medium text-archive-charcoal/85 hover:text-archive-clay transition-colors"
-                    >
-                      <Phone size={16} className="text-archive-clay shrink-0" />
-                      +(91)-(22) 40376700 - 36
-                    </a>
-                  </div>
-                </div>
-
-                <div className="lg:col-span-8">
-                  <div className="w-full h-[340px] sm:h-[400px] rounded-2xl overflow-hidden border border-archive-charcoal/15 bg-white">
-                    <iframe
-                      title={`${activeVenue.venueName} Google Map`}
-                      src={activeVenue.mapEmbedUrl}
-                      className="w-full h-full border-0"
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                    />
-                  </div>
-                </div>
-              </div>
-            )}
 
             {/* 5. Bridge Banner -> Official Partner Hotels & Travel */}
             <div className="bg-archive-charcoal text-white rounded-2xl px-6 py-8 md:px-10 md:py-9 flex flex-col md:flex-row md:items-center justify-between gap-6 border-l-4 border-archive-clay">
