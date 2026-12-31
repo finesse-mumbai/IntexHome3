@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Globe, Download, ArrowUpRight, MapPin, Calendar } from 'lucide-react';
 
@@ -55,7 +54,7 @@ const OrganiserPage: React.FC = () => {
 
       {/* 2. About Us — Executive Overview (Open Cream Canvas) */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Title + High-Contrast Metrics */}
           <div className="lg:col-span-4 space-y-6">
             <div className="space-y-2">
@@ -80,6 +79,37 @@ const OrganiserPage: React.FC = () => {
                 <div className="text-sm font-bold text-archive-charcoal pt-1">
                   Expertise
                 </div>
+              </div>
+            </div>
+
+            {/* Flagship Exhibition Logos (2x2 Grid) */}
+            <div className="pt-2 space-y-3">
+              <div className="flex items-center gap-2.5">
+                <span className="w-6 h-[2px] rounded-full bg-archive-clay" />
+                <span className="text-xs font-bold uppercase tracking-[0.16em] text-archive-clay">
+                  Our Exhibitions
+                </span>
+              </div>
+              <div className="grid grid-cols-2 gap-3.5">
+                {[
+                  { src: '/assets/intex-logo.png', alt: 'Intex South Asia' },
+                  { src: '/assets/inmac-logo.png', alt: 'INMAC' },
+                  { src: '/assets/wofx-logo.png', alt: 'WOFX World Furniture Expo' },
+                  { src: '/assets/Consumer-Electronics-Home-Appliances.webp', alt: 'Consumer Electronics & Home Appliances' },
+                ].map((logo) => (
+                  <div
+                    key={logo.alt}
+                    className="rounded-2xl bg-white border border-archive-charcoal/10 px-4 py-3.5 h-24 flex items-center justify-center hover:border-archive-clay/40 hover:shadow-md transition-all duration-300"
+                  >
+                    <img
+                      src={logo.src}
+                      alt={logo.alt}
+                      className="max-h-14 max-w-full w-auto object-contain"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -179,13 +209,15 @@ const OrganiserPage: React.FC = () => {
               <span>Visit Website</span>
               <ArrowUpRight size={16} />
             </a>
-            <Link
-              to="/show-brochure"
+            <a
+              href="/assets/pdf/worldex-india-profile.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full border-2 border-archive-charcoal text-archive-charcoal hover:bg-archive-charcoal hover:text-white text-sm font-bold tracking-wide transition-colors"
             >
               <Download size={16} />
-              <span>Show Brochure</span>
-            </Link>
+              <span>Company Profile</span>
+            </a>
           </div>
         </div>
       </section>
