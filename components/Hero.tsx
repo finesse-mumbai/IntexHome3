@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Calendar, MapPin } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
@@ -138,8 +138,38 @@ const EventCard: React.FC<{ ev: HeroEventCard; onOpen: (route: string) => void }
   );
 };
 
-const Hero: React.FC = () => {
+interface HeroProps {
+  /** Renders the "Intex Exhibitions" heading with the background video playing inside the text */
+  videoTitle?: boolean;
+}
+
+const Hero: React.FC<HeroProps> = ({ videoTitle = false }) => {
   const navigate = useNavigate();
+  const titleWrapRef = useRef<HTMLDivElement>(null);
+  const titleVideoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    if (!videoTitle) return;
+    const el = titleWrapRef.current;
+    const video = titleVideoRef.current;
+    if (!el || !video) return;
+
+    video.play().catch(() => {});
+
+    if (typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [videoTitle]);
 
   const go = (route: string) => {
     navigate(route);
@@ -178,9 +208,34 @@ const Hero: React.FC = () => {
             transition={{ duration: 0.65, delay: 0.05, ease: EASE }}
             className="flex flex-col items-center gap-3 sm:gap-4 text-center"
           >
-            <h1 className="w-full whitespace-nowrap text-[clamp(2rem,7.5vw,6.5rem)] font-sora font-extrabold tracking-tight leading-none text-archive-clay">
-              Intex Exhibitions
-            </h1>
+            {videoTitle ? (
+              <div
+                ref={titleWrapRef}
+                className="relative inline-grid max-w-full place-items-center overflow-hidden isolate bg-white"
+              >
+                <div className="pointer-events-none absolute inset-[2px] overflow-hidden bg-archive-clay">
+                  <video
+                    ref={titleVideoRef}
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    preload="auto"
+                    aria-hidden="true"
+                    className="h-full w-full object-cover contrast-125"
+                  >
+                    <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <h1 className="relative z-10 w-full whitespace-nowrap px-2 py-1 text-[clamp(2.15rem,8.8vw,8.25rem)] font-sora font-black tracking-tight leading-[1.02] bg-white text-black mix-blend-screen">
+                  Intex Exhibitions
+                </h1>
+              </div>
+            ) : (
+              <h1 className="w-full whitespace-nowrap text-[clamp(2.15rem,8.8vw,8.25rem)] font-sora font-black tracking-tight leading-[1.02] text-archive-clay">
+                Intex Exhibitions
+              </h1>
+            )}
             <h2 className="w-full text-[clamp(1.1rem,3.6vw,3rem)] font-sora font-bold tracking-tight leading-tight text-archive-charcoal">
               Across South Asia &amp; ASEAN
             </h2>

@@ -120,6 +120,9 @@ const App: React.FC = () => {
     if (currentPath === '#home2') {
       return <Home2Page />;
     }
+    if (currentPath === '#hero-video-preview') {
+      return <Hero videoTitle />;
+    }
     if (currentPath === '#show-profile') {
       return <ShowProfilePage />;
     }

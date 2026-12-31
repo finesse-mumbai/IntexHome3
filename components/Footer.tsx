@@ -40,6 +40,12 @@ const Footer: React.FC = () => {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    if (shouldLoadVideo) {
+      videoRef.current?.play().catch(() => {});
+    }
+  }, [shouldLoadVideo]);
+
   const handleLinkClick = (link: string) => {
     if (link === 'Booth Application Form' || link === 'Application Form') {
       window.open(APPLICATION_FORM_PDF, '_blank', 'noopener,noreferrer');
@@ -74,7 +80,7 @@ const Footer: React.FC = () => {
             muted
             loop
             playsInline
-            preload="none"
+            preload="auto"
             className="absolute inset-0 h-full w-full object-cover contrast-125"
           >
             <source src="/assets/website video intex  Copy 03.mp4" type="video/mp4" />
