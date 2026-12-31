@@ -27,7 +27,7 @@ const BULLETIN_DATA: Bulletin[] = [
     id: 'IT_SL_26_01',
     year: '2026',
     event: 'Sri Lanka',
-    title: 'Preview — Intex InMac Times 2026',
+    title: 'Preview â€” Intex InMac Times 2026',
     pdfLink: '/assets/intex-srilanka/pdf/Intex-InMac-Times-2026.pdf',
     type: 'Event Preview',
   },
@@ -63,7 +63,7 @@ const BULLETIN_DATA: Bulletin[] = [
     id: 'IT_SL_25_01',
     year: '2025',
     event: 'Sri Lanka',
-    title: 'Preview 1 — Intex Times 2025',
+    title: 'Preview 1 â€” Intex Times 2025',
     pdfLink: '/assets/intex-srilanka/pdf/Intex-Times-2025.pdf',
     type: 'Event Preview',
   },
@@ -71,7 +71,7 @@ const BULLETIN_DATA: Bulletin[] = [
     id: 'IT_SL_25_02',
     year: '2025',
     event: 'Sri Lanka',
-    title: 'Preview 2 — Intex InMac Times',
+    title: 'Preview 2 â€” Intex InMac Times',
     pdfLink: '/assets/intex-srilanka/pdf/Intex-InMac-Times.pdf',
     type: 'Machinery Index',
   },
@@ -195,7 +195,7 @@ const IntexTimesPage: React.FC = () => {
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="flex flex-col gap-10">
           <div className="space-y-4">
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
               INTEX <br />
               <span className="text-white">TIMES</span>
             </h1>
@@ -304,7 +304,7 @@ const IntexTimesPage: React.FC = () => {
                       <div className="space-y-1.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <span className="text-sm font-black tracking-[0.18em] text-archive-clay uppercase">
-                            {bulletin.event} · {bulletin.year}
+                            {bulletin.event} Â· {bulletin.year}
                           </span>
                           <span className="text-sm font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full bg-archive-charcoal/5 group-hover:bg-white/10 text-archive-charcoal/70 group-hover:text-white/80 transition-colors">
                             {bulletin.type}

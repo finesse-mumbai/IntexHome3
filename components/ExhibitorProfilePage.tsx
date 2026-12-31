@@ -134,7 +134,7 @@ const ExhibitorProfilePage: React.FC = () => {
                 Product Showcase
               </span>
             </div>
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
               Exhibitor <span className="text-archive-clay">Profiles</span>
             </h1>
           </div>

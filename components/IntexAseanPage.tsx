@@ -100,7 +100,7 @@ const IntexAseanPage: React.FC = () => {
           className="border-b border-archive-charcoal/20 pb-8 space-y-4"
         >
           <div className="w-12 h-[3px] rounded-full bg-archive-clay" />
-          <h1 className={`font-sora ${HEADING_SIZE} font-extrabold tracking-tight leading-tight text-archive-charcoal`}>
+          <h1 className="font-sora text-4xl sm:text-5xl md:text-[62px] font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
             Intex Indonesia <span className="text-archive-clay">2027</span>
           </h1>
         </motion.div>

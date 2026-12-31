@@ -57,7 +57,7 @@ export default function IndustryPartnersPage() {
         <div className="border-b border-archive-charcoal/20 pb-8 flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div className="space-y-4">
             <div className="w-14 h-1 rounded-full bg-archive-clay" />
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Industry <span className="text-archive-clay">Partners</span>
             </h1>
           </div>

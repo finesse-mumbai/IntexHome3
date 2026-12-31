@@ -59,7 +59,7 @@ const ibfEditions: IbfEdition[] = [
     id: "sl-2026",
     country: "Sri Lanka",
     year: "2026",
-    dates: "5 – 7 August 2026",
+    dates: "5 â€“ 7 August 2026",
     venue: SL_HALL,
     sessions: [
       {
@@ -73,7 +73,7 @@ const ibfEditions: IbfEdition[] = [
         partnerLogo: "/assets/intex-srilanka/img/ITC.jpeg",
         speakers: [
           { name: "Dr. Prabod Munasinghe", role: "Senior Lecturer", org: "University of Moratuwa, Sri Lanka", photo: "/assets/intex-srilanka/img/IBF/2026/Prabhod.jpg" },
-          { name: "Dr. Leonie Vaas", role: "General Manager – Group Sustainability", org: "Hirdaramani Apparel", photo: "/assets/intex-srilanka/img/IBF/2026/Leonie.jpg" },
+          { name: "Dr. Leonie Vaas", role: "General Manager â€“ Group Sustainability", org: "Hirdaramani Apparel", photo: "/assets/intex-srilanka/img/IBF/2026/Leonie.jpg" },
           { name: "Mr. Mendaka Hettithanthri", role: "Deputy General Manager, Head of Sustainability and Engineering", org: "Teejay Lanka PLC", photo: "/assets/intex-srilanka/img/IBF/2026/Mendaka.jpg" },
           { name: "Mr. Dhammika Fernando", role: "Chairman", org: "Free Trade Zone Manufacturers Association (FTZMA)", photo: "/assets/intex-srilanka/img/IBF/2026/Dhammikha.jpg" },
           { name: "Ms. Eranthi Premaratne", role: "National Consultant", org: "International Trade Centre (UN/WTO)", photo: "/assets/intex-srilanka/img/IBF/2026/Eranthi.jpg", moderator: true },
@@ -98,7 +98,7 @@ const ibfEditions: IbfEdition[] = [
       },
       {
         label: "Panel Discussion",
-        title: "The Intelligent Factory: Driving Sri Lanka’s Apparel Competitiveness Through Smart Manufacturing",
+        title: "The Intelligent Factory: Driving Sri Lankaâ€™s Apparel Competitiveness Through Smart Manufacturing",
         date: "7th August 2026 (Friday)",
         time: "12:00 PM to 1.00 PM",
         venue: SL_HALL,
@@ -109,11 +109,11 @@ const ibfEditions: IbfEdition[] = [
           { name: "Mr. Shafraz Mohammed", role: "Managing Director", org: "Orange Sewing Solutions (Pvt) Ltd.", photo: "/assets/intex-srilanka/img/IBF/2026/ShafrazMohammed.jpg" },
           { name: "Mr. Edward Phan", role: "International Sales Manager", org: "James Heal, PPT Group UK", photo: "/assets/intex-srilanka/img/IBF/2026/Edward.jpg" },
           { name: "Mr. Matthew Yates", role: "Global Tagless Sales Director", org: "InkCups Now LLC", photo: "/assets/intex-srilanka/img/IBF/2026/MatthewYetes.jpg" },
-          { name: "Mr. Deeptha Wijegunawardhana", role: "Director – Process Innovation", org: "MAS Silueta PVT LTD", photo: "/assets/intex-srilanka/img/IBF/2026/Deeptha.jpg" },
+          { name: "Mr. Deeptha Wijegunawardhana", role: "Director â€“ Process Innovation", org: "MAS Silueta PVT LTD", photo: "/assets/intex-srilanka/img/IBF/2026/Deeptha.jpg" },
           { name: "Mr. Thisum Mendis", role: "Vice President, Manufacturing Excellence", org: "INQUBE Global", photo: "/assets/intex-srilanka/img/IBF/2026/Thisum.jpg" },
           { name: "Mr. Yasas Samarakoon", role: "Manufacturing Technical Head", org: "MAS Activewear", photo: "/assets/intex-srilanka/img/IBF/2026/Yasas.jpg" },
           { name: "Mr. Afham Ali", role: "Director, Planning", org: "Brandix Apparel Limited", photo: "/assets/intex-srilanka/img/IBF/2026/Afham.jpg" },
-          { name: "Mr. Kavindu Mediwake", role: "Manager – Material Innovation", org: "MAS Silueta", photo: "/assets/intex-srilanka/img/IBF/2026/Kavindu.png", moderator: true },
+          { name: "Mr. Kavindu Mediwake", role: "Manager â€“ Material Innovation", org: "MAS Silueta", photo: "/assets/intex-srilanka/img/IBF/2026/Kavindu.png", moderator: true },
         ],
       },
     ],
@@ -122,10 +122,10 @@ const ibfEditions: IbfEdition[] = [
     id: "bd-2026",
     country: "Bangladesh",
     year: "2026",
-    dates: "18 – 20 June 2026",
+    dates: "18 â€“ 20 June 2026",
     venue: DHAKA_HALL,
     intro: [
-      "This year’s spotlight is on From Factory Floor to Global Fashion Influence: Bridging the Branding Gap in Bangladesh, focusing on how the industry can strengthen brand value, enhance global positioning, and move beyond manufacturing excellence.",
+      "This yearâ€™s spotlight is on From Factory Floor to Global Fashion Influence: Bridging the Branding Gap in Bangladesh, focusing on how the industry can strengthen brand value, enhance global positioning, and move beyond manufacturing excellence.",
       "Additionally, the forum will explore key opportunities and challenges in building a more resilient and sustainable textile ecosystem, with discussions centered on industry collaboration, evolving market demands, and long-term growth strategies.",
     ],
     sessions: [
@@ -142,19 +142,19 @@ const ibfEditions: IbfEdition[] = [
         description:
           "Join industry leaders, global brands, certification bodies, manufacturers, and supply chain partners at the TextileGenesis Bangladesh Industry Forum 2026, an exclusive gathering focused on advancing traceability, transparency, and sustainable sourcing across the textile value chain.",
         schedule: [
-          { time: "2:30 PM – 3:15 PM", title: "Arrival and Registration" },
-          { time: "3:30 PM – 4:30 PM", title: "Welcome Address & Opening Remarks by Distinguished Guests" },
-          { time: "4:30 PM – 5:00 PM", title: "TextileGenesis Presentation" },
+          { time: "2:30 PM â€“ 3:15 PM", title: "Arrival and Registration" },
+          { time: "3:30 PM â€“ 4:30 PM", title: "Welcome Address & Opening Remarks by Distinguished Guests" },
+          { time: "4:30 PM â€“ 5:00 PM", title: "TextileGenesis Presentation" },
           {
-            time: "5:00 PM – 5:45 PM",
+            time: "5:00 PM â€“ 5:45 PM",
             title: "Panel Discussion I",
             details: [
               "Scaling Sustainable Materials Across Global Supply Chains",
               "Featuring Leading Brands, Standard Bodies, Supply Chain Members",
             ],
           },
-          { time: "5:45 PM – 6:00 PM", title: "Networking Break" },
-          { time: "6:00 PM – 6:30 PM", title: "Awards Presentation & Closing Ceremony" },
+          { time: "5:45 PM â€“ 6:00 PM", title: "Networking Break" },
+          { time: "6:00 PM â€“ 6:30 PM", title: "Awards Presentation & Closing Ceremony" },
         ],
         contact: {
           label: "For more details on TextileGenesis Industry Session, Contact",
@@ -187,19 +187,19 @@ const ibfEditions: IbfEdition[] = [
     id: "sl-2025",
     country: "Sri Lanka",
     year: "2025",
-    dates: "6 – 8 August 2025",
+    dates: "6 â€“ 8 August 2025",
     venue: "BMICH, Colombo",
     sessions: [
       {
-        title: "Apparel 2030: Re-stitching Fashion’s Next Chapter",
+        title: "Apparel 2030: Re-stitching Fashionâ€™s Next Chapter",
         date: "6th August 2025",
         time: "2.00 PM to 4.00 PM",
         speakers: [
-          { name: "Dr. Sameera Maheepala", role: "Director – Sourcing & Supply Chain, MAS Capital (Kreeda) Pvt Ltd", org: "PhD, BSc Eng, MBA, MBS, ACMA, CIM", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Dr-Sameera-Maheepala.jpg" },
+          { name: "Dr. Sameera Maheepala", role: "Director â€“ Sourcing & Supply Chain, MAS Capital (Kreeda) Pvt Ltd", org: "PhD, BSc Eng, MBA, MBS, ACMA, CIM", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Dr-Sameera-Maheepala.jpg" },
           { name: "Dr. Karthik ND", role: "Regional Managing Director, Eurofins, South Asia", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Dr-Karthik-ND-Eurofins-CPT-SA-min.jpg" },
-          { name: "Hemal Kannangara", role: "Deputy General Manager – Marketing, Brandix Apparel Pvt Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Hemal-Kannangara.jpg" },
-          { name: "Nalaka Senavirathna", role: "CEO – Eco Spindles (Pvt) Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/nalaka-senavirathna.jpg" },
-          { name: "ManMohan Singh", role: "Chief Marketing Officer – Birla Cellulose / Grasim Industries - Aditya Birla Group", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/ManMohan-singh.jpg" },
+          { name: "Hemal Kannangara", role: "Deputy General Manager â€“ Marketing, Brandix Apparel Pvt Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Hemal-Kannangara.jpg" },
+          { name: "Nalaka Senavirathna", role: "CEO â€“ Eco Spindles (Pvt) Ltd", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/nalaka-senavirathna.jpg" },
+          { name: "ManMohan Singh", role: "Chief Marketing Officer â€“ Birla Cellulose / Grasim Industries - Aditya Birla Group", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/ManMohan-singh.jpg" },
           { name: "Zoe Keay", role: "Regional Vice President - Oritain", photo: "/assets/intex-srilanka/img/IBF-sessions/2025/Zoe-Keay.jpg" },
         ],
       },
@@ -222,7 +222,7 @@ const ibfEditions: IbfEdition[] = [
     id: "bd-2025",
     country: "Bangladesh",
     year: "2025",
-    dates: "26 – 27 June 2025",
+    dates: "26 â€“ 27 June 2025",
     venue: "ICCB, Dhaka",
     sessions: [
       {
@@ -235,7 +235,7 @@ const ibfEditions: IbfEdition[] = [
           { name: "Ahsan Mahmood", role: "CEO, Nordic Sourcing", photo: "Ahsan-Mahmud-Nordic-Sourcing.jpeg" },
           { name: "Lithe Mohiuddin", role: "Director, Lithe Group", photo: "Lithe-Mohiuddin.jpg" },
           { name: "Md. Mahbubur Rahman", role: "Chief Inspirational Officer, R&G 3rd Eye", photo: "Md-Mahbubur-Rahman.jpeg" },
-          { name: "Aurélie Rob", role: "Digihub Manager, Otto International", photo: "Aurelie-Rob.jpeg" },
+          { name: "AurÃ©lie Rob", role: "Digihub Manager, Otto International", photo: "Aurelie-Rob.jpeg" },
           { name: "Mohammad Monower Hossain", role: "Chief Sustainability Officer, TEAM Group", photo: "Mohammad-Monower-moderator.jpg", moderator: true },
         ],
       },
@@ -262,7 +262,7 @@ const ibfEditions: IbfEdition[] = [
     venue: "BMICH, Colombo",
     sessions: [
       {
-        title: "Race for Supremacy in the Global RMG Industry – Prospects & Challenges for Sri Lanka",
+        title: "Race for Supremacy in the Global RMG Industry â€“ Prospects & Challenges for Sri Lanka",
       },
     ],
   },
@@ -270,10 +270,10 @@ const ibfEditions: IbfEdition[] = [
     id: "bd-2024",
     country: "Bangladesh",
     year: "2024",
-    dates: "30 – 31 May 2024",
+    dates: "30 â€“ 31 May 2024",
     venue: "ICCB, Dhaka",
     sessions: [
-      { title: "Bangladesh RMG Export $100B – Reality and Challenges", date: "30th May 2024" },
+      { title: "Bangladesh RMG Export $100B â€“ Reality and Challenges", date: "30th May 2024" },
       { title: "Bangladesh: A Role Model for Green Industry", date: "31st May 2024" },
     ],
     speakersTitle: "Speakers",
@@ -333,7 +333,7 @@ const bdSpeakerTestimonials = [
     name: "Md. Mahbur Rahman",
     designation: "R&G 3rd Eye",
     quote:
-      "Thank you, Intex, for inviting me. I would say this type of event is very helpful for us and for the audience as well. We get to learn a lot about the industry—especially on this topic—as it is essential to understand how we can solve our industry problems using AI. I wish Intex a bright future and good luck. Thank you.",
+      "Thank you, Intex, for inviting me. I would say this type of event is very helpful for us and for the audience as well. We get to learn a lot about the industryâ€”especially on this topicâ€”as it is essential to understand how we can solve our industry problems using AI. I wish Intex a bright future and good luck. Thank you.",
   },
 ];
 
@@ -350,7 +350,7 @@ const slSpeakerTestimonials = [
     name: "Dammika Fernando",
     designation: "Chairman, Free Trade Zone Manufacturers Association",
     quote:
-      "It’s a pleasure to be part of the business forum and panel discussions, which are very important for the development of the industry. I’m really happy to contribute and share my knowledge as a speaker.",
+      "Itâ€™s a pleasure to be part of the business forum and panel discussions, which are very important for the development of the industry. Iâ€™m really happy to contribute and share my knowledge as a speaker.",
   },
   {
     img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Hasib-Omar.jpg",
@@ -364,7 +364,7 @@ const slSpeakerTestimonials = [
     name: "Mrs. Ruwanthi Fernando",
     designation: "Global Director, Nagarro",
     quote:
-      "I’m really delighted to be here today. These sessions highlight how knowledge, data and AI can be leveraged to elevate and grow the industry in Sri Lanka. Congratulations to INTEX for a successful exhibition and for creating a platform where people can learn, collaborate and grow through technology.",
+      "Iâ€™m really delighted to be here today. These sessions highlight how knowledge, data and AI can be leveraged to elevate and grow the industry in Sri Lanka. Congratulations to INTEX for a successful exhibition and for creating a platform where people can learn, collaborate and grow through technology.",
   },
   {
     img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Thisum-Mendis.jpg",
@@ -376,9 +376,9 @@ const slSpeakerTestimonials = [
   {
     img: "/assets/intex-srilanka/img/IBF-sessions/2026/Mr-Deeptha-Wijegunawardhana.jpg",
     name: "Mr. Deeptha Wijegunawardhana",
-    designation: "Director – Process Innovation, MAS Silueta PVT LTD",
+    designation: "Director â€“ Process Innovation, MAS Silueta PVT LTD",
     quote:
-      "I’d like to thank INTEX for giving us this opportunity. The Interactive Business Forum is extremely important for bringing the business, private, public and academic sectors together for knowledge sharing. Thank you very much, and all the best to INTEX and IBF.",
+      "Iâ€™d like to thank INTEX for giving us this opportunity. The Interactive Business Forum is extremely important for bringing the business, private, public and academic sectors together for knowledge sharing. Thank you very much, and all the best to INTEX and IBF.",
   },
 ];
 
@@ -398,7 +398,7 @@ const getInitials = (name: string) =>
   name
     .replace(/^(Dr|Mr|Mrs|Ms|Engr)\.?\s+/i, "")
     .split(/\s+/)
-    .filter((part) => /^[A-Za-zÀ-ÿ]/.test(part))
+    .filter((part) => /^[A-Za-zÃ€-Ã¿]/.test(part))
     .slice(0, 2)
     .map((part) => part[0].toUpperCase())
     .join("");
@@ -530,7 +530,7 @@ const SessionBlock: React.FC<{ session: IbfSession; index: number }> = ({ sessio
               <span className="text-sm font-black tracking-[0.15em] uppercase text-slate-500 mb-1.5">{session.contact.label}</span>
               <span className="inline-flex items-center gap-2 text-base font-semibold text-slate-800">
                 <Phone size={15} className="text-archive-clay" />
-                {session.contact.name} –{" "}
+                {session.contact.name} â€“{" "}
                 <a href={`tel:${session.contact.phone.replace(/[^+\d]/g, "")}`} className="font-black hover:text-archive-clay transition-colors">
                   {session.contact.phone}
                 </a>
@@ -603,7 +603,7 @@ const IbfYearWiseTopics: React.FC = () => {
                       }`}
                     >
                       {e.country}
-                      {e.upcoming && <span className={`ml-2 ${active ? "text-white/80" : "text-archive-clay"}`}>• Upcoming</span>}
+                      {e.upcoming && <span className={`ml-2 ${active ? "text-white/80" : "text-archive-clay"}`}>â€¢ Upcoming</span>}
                     </button>
                   );
                 })}
@@ -617,7 +617,7 @@ const IbfYearWiseTopics: React.FC = () => {
           <div className="bg-archive-charcoal px-6 md:px-10 py-8 text-white flex flex-col md:flex-row md:items-end md:justify-between gap-4">
             <div>
               <p className="text-sm font-black tracking-[0.35em] uppercase text-archive-clay">
-                IBF Seminar Series{edition.upcoming ? " · Upcoming" : ""}
+                IBF Seminar Series{edition.upcoming ? " Â· Upcoming" : ""}
               </p>
               <h3 className="text-3xl md:text-5xl font-black tracking-tight uppercase mt-2">
                 {edition.country} {edition.year}
@@ -683,7 +683,7 @@ const IBFSeminarSeriesPage: React.FC = () => {
             <span className="text-[14px] font-black tracking-[0.55em] text-archive-clay uppercase block mb-5">
               Interactive Business Forum
             </span>
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08] text-white uppercase max-w-4xl">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-semibold tracking-tight leading-[1.08] text-white uppercase max-w-4xl">
               IBF Seminar Series
             </h1>
           </div>
@@ -779,7 +779,7 @@ const IbfSpeakersTestimonialSection: React.FC = () => {
                 {slTestimonialVideos[slVideoYear].map((video) => (
                   <div key={`${slVideoYear}-${video.day}`} className="bg-white p-3 shadow-md border border-slate-200">
                     <p className="text-[12px] font-black tracking-[0.25em] uppercase text-archive-clay mb-2 px-1">
-                      {video.day} · {slVideoYear}
+                      {video.day} Â· {slVideoYear}
                     </p>
                     <iframe
                       className="w-full aspect-video bg-archive-charcoal"

@@ -50,7 +50,7 @@ const TestimonialPlaybackPage: React.FC = () => {
       {/* PAGE HEADER */}
       <div className="flex items-center justify-between mb-8">
         <div className="space-y-1">
-          <h1 className="font-sora text-3xl md:text-5xl font-bold tracking-tight uppercase leading-none text-archive-charcoal">
+          <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight uppercase leading-none text-archive-charcoal">
             Testimonial <span className="text-archive-clay">Records</span>
           </h1>
         </div>
@@ -59,7 +59,7 @@ const TestimonialPlaybackPage: React.FC = () => {
       {/* BODY: LEFT player + RIGHT playlist */}
       <div className="flex flex-col lg:flex-row gap-6 flex-1 min-h-0">
 
-        {/* ====== LEFT – ACTIVE PLAYER ====== */}
+        {/* ====== LEFT â€“ ACTIVE PLAYER ====== */}
         <div className="flex-1 flex flex-col bg-[#0E0E0E] overflow-hidden rounded-lg min-h-[400px]">
 
           {/* Video iframe */}
@@ -92,14 +92,14 @@ const TestimonialPlaybackPage: React.FC = () => {
               </div>
               <div className="min-w-0">
                 <p className="text-[14px] font-black text-white uppercase tracking-wide truncate">{active.author}</p>
-                <p className="text-[14px] font-bold text-white/30 uppercase tracking-widest truncate">{active.role} · {active.company}</p>
+                <p className="text-[14px] font-bold text-white/30 uppercase tracking-widest truncate">{active.role} Â· {active.company}</p>
               </div>
               <span className="ml-auto text-[14px] font-mono text-white/15 tracking-widest hidden md:block">STREAM_SRC // INTEX_ARCHIVE_NODE</span>
             </div>
           )}
         </div>
 
-        {/* ====== RIGHT – PLAYLIST ====== */}
+        {/* ====== RIGHT â€“ PLAYLIST ====== */}
         <motion.div
           initial={{ opacity: 0, x: 30 }}
           animate={{ opacity: 1, x: 0 }}

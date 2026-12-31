@@ -313,7 +313,7 @@ const MediaRegistrationPage: React.FC = () => {
                 Media registration form
               </span>
             </div>
-            <h1 className="font-sora text-3xl md:text-5xl font-bold tracking-tight text-archive-charcoal">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight text-archive-charcoal">
               Media registration
             </h1>
           </div>

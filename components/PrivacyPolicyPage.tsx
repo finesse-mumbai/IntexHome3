@@ -23,7 +23,7 @@ const PrivacyPolicyPage: React.FC = () => {
             <span>Back to Home</span>
           </button>
 
-          <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
+          <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
             PRIVACY <span className="text-white">POLICY</span>
           </h1>
         </div>
@@ -90,7 +90,7 @@ const PrivacyPolicyPage: React.FC = () => {
               communicate updates, and for promotional purposes. We do not sell,
               rent, or trade personal data to third parties. However, we may share
               information with authorized service providers and partners solely for
-              purposes related to the event’s operation.
+              purposes related to the eventâ€™s operation.
             </p>
 
             <h2>Collection and use of your data</h2>

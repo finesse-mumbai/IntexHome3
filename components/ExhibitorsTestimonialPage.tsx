@@ -595,7 +595,7 @@ const ExhibitorsTestimonialPage: React.FC = () => {
                 Exhibitor Voices
               </span>
             </div>
-            <h1 className={`font-sora ${HEADING_SIZE} font-extrabold tracking-tight leading-tight text-archive-charcoal`}>
+            <h1 className="font-sora text-4xl sm:text-5xl md:text-[62px] font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
               Exhibitor <span className="text-archive-clay">Testimonials</span>
             </h1>
           </div>

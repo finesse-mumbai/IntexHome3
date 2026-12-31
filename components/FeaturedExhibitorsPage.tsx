@@ -79,12 +79,12 @@ const FEATURED_DATA: Record<string, FeaturedExhibitor[]> = {
 const SHOW_META: Record<string, { label: string; dates: string; venue: string }> = {
   'BANGLADESH': {
     label: 'Intex Bangladesh',
-    dates: '22–24 June 2027',
+    dates: '22â€“24 June 2027',
     venue: 'ICCB, Dhaka',
   },
   'SRI LANKA': {
     label: 'Intex Sri Lanka',
-    dates: '4–6 August 2027',
+    dates: '4â€“6 August 2027',
     venue: 'BMICH, Colombo',
   },
 };
@@ -126,7 +126,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
                   Global Textile Suppliers &amp; Mills
                 </span>
               </div>
-              <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
+              <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
                 Featured <span className="text-archive-clay">Exhibitors</span>
               </h1>
             </div>
@@ -170,7 +170,7 @@ const FeaturedExhibitorsPage: React.FC = () => {
             <div className="inline-flex items-center gap-2 text-sm font-bold text-archive-charcoal/80">
               <MapPin size={16} className="text-archive-clay shrink-0" />
               <span>
-                {currentMeta.label} · {currentMeta.venue}
+                {currentMeta.label} Â· {currentMeta.venue}
               </span>
             </div>
 

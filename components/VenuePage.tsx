@@ -71,8 +71,8 @@ const VENUE_EDITIONS: VenueEdition[] = [
       { day: 'Day 03', date: '24th June 2027', open: '10:00 AM', close: '5:00 PM' },
     ],
     checkinNotes: [
-      'Bangladesh Raw Space Booths — June 20 from 2 PM onwards.',
-      'Bangladesh Shell Scheme Booths — June 21 from 10 AM onwards.',
+      'Bangladesh Raw Space Booths â€” June 20 from 2 PM onwards.',
+      'Bangladesh Shell Scheme Booths â€” June 21 from 10 AM onwards.',
     ],
     buyerRegRoute: '/buyer-registration?country=bd',
   },
@@ -101,8 +101,8 @@ const VENUE_EDITIONS: VenueEdition[] = [
       { day: 'Day 03', date: '6th August 2027', open: '10:00 AM', close: '5:00 PM' },
     ],
     checkinNotes: [
-      'Sri Lanka Raw Space Booths — Monday, August 02 from 2 PM onwards.',
-      'Sri Lanka Shell Scheme Booths — Tuesday, August 03 from 10 AM onwards.',
+      'Sri Lanka Raw Space Booths â€” Monday, August 02 from 2 PM onwards.',
+      'Sri Lanka Shell Scheme Booths â€” Tuesday, August 03 from 10 AM onwards.',
     ],
     buyerRegRoute: '/buyer-registration?country=sl',
   },
@@ -198,7 +198,7 @@ const VenuePage: React.FC = () => {
         <div className="border-b border-archive-charcoal/20 pb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="space-y-4">
             <div className="w-14 h-1 rounded-full bg-archive-clay" />
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal">
               Exhibition <span className="text-archive-clay">Venues</span>
             </h1>
           </div>
@@ -242,7 +242,7 @@ const VenuePage: React.FC = () => {
                 <div className="space-y-5">
                   <div className="inline-flex items-center gap-2 text-sm font-bold tracking-wider uppercase text-archive-clay">
                     <span>{activeVenue.regionLabel}</span>
-                    <span>·</span>
+                    <span>Â·</span>
                     <span>{activeVenue.editionTitle}</span>
                   </div>
 
@@ -305,7 +305,7 @@ const VenuePage: React.FC = () => {
                 >
                   <img
                     src={activeVenue.imageUrl}
-                    alt={`${activeVenue.editionTitle} — ${activeVenue.venueName}`}
+                    alt={`${activeVenue.editionTitle} â€” ${activeVenue.venueName}`}
                     className="w-full h-full object-cover"
                     loading="eager"
                     decoding="async"
@@ -396,7 +396,7 @@ const VenuePage: React.FC = () => {
                           {t.date}
                         </p>
                         <p className="text-sm font-medium text-archive-charcoal/80">
-                          {t.open} – {t.close}
+                          {t.open} â€“ {t.close}
                         </p>
                       </div>
                     ))}

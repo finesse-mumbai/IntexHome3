@@ -68,7 +68,7 @@ const B2BNetworkingPage: React.FC = () => {
 
         {/* CLEAN TITLE */}
         <div className="space-y-6">
-          <h1 className="font-sora text-3xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight text-archive-charcoal leading-none">
+          <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold uppercase tracking-tight text-archive-charcoal leading-none">
             B2B Meetings & <span className="text-archive-clay">Networking Session</span>
           </h1>
 

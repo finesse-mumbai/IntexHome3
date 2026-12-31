@@ -21,7 +21,7 @@ const OrganiserPage: React.FC = () => {
               </span>
             </div>
 
-            <h1 className="font-sora text-3xl sm:text-5xl md:text-[54px] font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora md:text-[54px] font-extrabold tracking-tight leading-[1.08] text-archive-charcoal">
               Worldex India Exhibition &amp;{' '}
               <span className="text-archive-clay">Promotion Pvt. Ltd.</span>
             </h1>
@@ -33,7 +33,7 @@ const OrganiserPage: React.FC = () => {
               </span>
               <span className="inline-flex items-center gap-2">
                 <MapPin size={16} className="text-archive-clay" />
-                Headquarters: Mumbai · Branch Office: New Delhi
+                Headquarters: Mumbai Â· Branch Office: New Delhi
               </span>
             </div>
           </div>
@@ -52,7 +52,7 @@ const OrganiserPage: React.FC = () => {
         </motion.div>
       </section>
 
-      {/* 2. About Us — Executive Overview (Open Cream Canvas) */}
+      {/* 2. About Us â€” Executive Overview (Open Cream Canvas) */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Title + High-Contrast Metrics */}
@@ -137,7 +137,7 @@ const OrganiserPage: React.FC = () => {
           {/* Right Column: Verbatim Overview Paragraphs */}
           <div className="lg:col-span-8 space-y-5">
             <p className="text-base md:text-[17px] font-medium leading-[1.85] text-archive-charcoal text-justify">
-              <strong className="font-extrabold text-archive-charcoal">Worldex India Exhibition &amp; Promotion Pvt. Ltd.</strong> is a vertically integrated international trade promotion company, established in 2004, with headquarters in Mumbai and a branch office in New Delhi. For more than 21 years, Worldex India has been building bridges between businesses, markets and opportunities—connecting global suppliers with buyers and helping Indian enterprises access international markets.
+              <strong className="font-extrabold text-archive-charcoal">Worldex India Exhibition &amp; Promotion Pvt. Ltd.</strong> is a vertically integrated international trade promotion company, established in 2004, with headquarters in Mumbai and a branch office in New Delhi. For more than 21 years, Worldex India has been building bridges between businesses, markets and opportunitiesâ€”connecting global suppliers with buyers and helping Indian enterprises access international markets.
             </p>
             <p className="text-base md:text-[17px] font-medium leading-[1.85] text-archive-charcoal/90 text-justify">
               Our business goes beyond organising exhibitions. We conceptualise, develop and deliver international B2B trade shows, conferences, summits, seminars, buyer-seller meets, business-matching programmes and inbound and outbound trade missions across India, South Asia and international markets. We also represent international trade bodies and exhibition organisers, working closely with governments, export councils, chambers of commerce, federations and industry associations to create meaningful business platforms.
@@ -214,7 +214,7 @@ const OrganiserPage: React.FC = () => {
         {/* Open Editorial Closing Quote */}
         <div className="border-y border-archive-charcoal/20 py-8 md:py-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <p className="font-sora text-lg sm:text-xl md:text-2xl font-bold text-archive-charcoal leading-snug max-w-3xl">
-            21+ years. Global networks. Integrated capabilities. One purpose —{' '}
+            21+ years. Global networks. Integrated capabilities. One purpose â€”{' '}
             <span className="text-archive-clay">to connect businesses to the world.</span>
           </p>
 
