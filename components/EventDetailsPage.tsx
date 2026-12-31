@@ -57,12 +57,12 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     videoUrl: '/assets/website video intex  Copy 03.mp4',
     youtubeId: 'TzxjSwl0h2I',
     region: 'Intex South Asia',
-    overview: 'Bangladesh is one of the defining forces in global apparel manufacturing. Built on an immense production ecosystem and a formidable export industry, the country is entering its next chapterâ€”one shaped by diversification, higher-value manufacturing and an evolving role in the global textile supply chain.',
+    overview: 'Bangladesh is one of the defining forces in global apparel manufacturing. Built on an immense production ecosystem and a formidable export industry, the country is entering its next chapter—one shaped by diversification, higher-value manufacturing and an evolving role in the global textile supply chain.',
     whyTitle: 'WHY INTEX BANGLADESH',
-    headline: 'BE WHERE THE WORLDâ€™S APPAREL INDUSTRY IS BEING MADE.',
+    headline: 'BE WHERE THE WORLD’S APPAREL INDUSTRY IS BEING MADE.',
     paragraphs: [
-      'Bangladesh is one of the defining forces in global apparel manufacturing. Built on an immense production ecosystem and a formidable export industry, the country is entering its next chapterâ€”one shaped by diversification, higher-value manufacturing and an evolving role in the global textile supply chain.',
-      'For businesses looking to understand where global apparel production is headed, Bangladesh is more than a manufacturing destination. Bangladesh Apparel exports reached US$38.7 billion in FY2025â€“26, with an industry ambition of US$100 billion in RMG exports by 2035. It is a market where the next generation of textile demand is taking shape. Through its established presence in Bangladesh, Intex brings the market into a wider international sourcing conversation, strengthening the connections that support new opportunities, industry growth and cross-border trade.'
+      'Bangladesh is one of the defining forces in global apparel manufacturing. Built on an immense production ecosystem and a formidable export industry, the country is entering its next chapter—one shaped by diversification, higher-value manufacturing and an evolving role in the global textile supply chain.',
+      'For businesses looking to understand where global apparel production is headed, Bangladesh is more than a manufacturing destination. Bangladesh Apparel exports reached US$38.7 billion in FY2025–26, with an industry ambition of US$100 billion in RMG exports by 2035. It is a market where the next generation of textile demand is taking shape. Through its established presence in Bangladesh, Intex brings the market into a wider international sourcing conversation, strengthening the connections that support new opportunities, industry growth and cross-border trade.'
     ],
     keyTakeaway: 'Bangladesh: Where manufacturing scale meets the next wave of textile opportunity.',
     stats: {
@@ -75,7 +75,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
       'Direct access to Bangladesh RMG export leaders and decision-makers',
       'Pre-scheduled B2B matchmaking meetings with verified international buyers',
       'Showcase latest textile innovations to top apparel brand sourcing heads',
-      'Expand market share in one of the worldâ€™s fastest-growing garment hubs'
+      'Expand market share in one of the world’s fastest-growing garment hubs'
     ],
     buyerBenefits: [
       'Source high-quality fibers, yarns, and fabrics from global manufacturers',
@@ -102,7 +102,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     headline: 'A MARKET DEFINED BY WHAT IT CAN CREATE, NOT JUST WHAT IT CAN PRODUCE.',
     paragraphs: [
       'Sri Lanka has carved out a distinctive place in global apparel manufacturing through quality, responsible production, technical expertise and a strong culture of innovation. Its strength lies in moving beyond volume to create specialised, higher-value products for an increasingly demanding global market.',
-      'Sri Lankan Apparel exports generated approximately US$5.05 billion in 2024, with the industry targeting US$7 billion by 2030. As the industry pursues its next phase of growth, innovation, sustainability and deeper value-chain integration are becoming even more important. Intex Sri Lanka has grown alongside this evolution, connecting the market to a wider international textile ecosystem and reinforcing its place in South Asiaâ€™s sourcing landscape.',
+      'Sri Lankan Apparel exports generated approximately US$5.05 billion in 2024, with the industry targeting US$7 billion by 2030. As the industry pursues its next phase of growth, innovation, sustainability and deeper value-chain integration are becoming even more important. Intex Sri Lanka has grown alongside this evolution, connecting the market to a wider international textile ecosystem and reinforcing its place in South Asia’s sourcing landscape.',
       'For businesses looking beyond scale towards specialisation, Sri Lanka offers a compelling story of manufacturing excellence and future-ready growth.'
     ],
     keyTakeaway: 'Sri Lanka: Where quality, innovation and responsible manufacturing converge.',
@@ -113,7 +113,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
       categories: '08'
     },
     exhibitorBenefits: [
-      'Partner with Sri Lankaâ€™s top ethical apparel exporters',
+      'Partner with Sri Lanka’s top ethical apparel exporters',
       'Target niche, high-value activewear and intimate apparel manufacturers',
       'Network with regional sourcing heads from USA, EU, and UK apparel brands',
       'Promote high-margin functional and technical fabric collections'
@@ -128,7 +128,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
   'ex-in': {
     id: 'ex-in',
     title: 'Intex India',
-    subtitle: 'The Gateway to Indiaâ€™s USD 150+ Billion Textile & Apparel Ecosystem',
+    subtitle: 'The Gateway to India’s USD 150+ Billion Textile & Apparel Ecosystem',
     edition: '',
     date: 'Announcing Soon',
     location: 'India',
@@ -138,12 +138,12 @@ const EVENTS_DATABASE: Record<string, EventData> = {
     videoUrl: '/assets/website video intex  Copy 03.mp4',
     youtubeId: 'EBAE3yjNzt8',
     region: 'Intex South Asia',
-    overview: 'Few markets bring together the breadth, depth and diversity of Indiaâ€™s textile ecosystem. From its rich manufacturing heritage to emerging material technologies, expanding domestic demand and growing global ambitions, India is shaping a new chapter in textile and apparel development.',
+    overview: 'Few markets bring together the breadth, depth and diversity of India’s textile ecosystem. From its rich manufacturing heritage to emerging material technologies, expanding domestic demand and growing global ambitions, India is shaping a new chapter in textile and apparel development.',
     whyTitle: 'WHY INTEX INDIA',
     headline: 'THE FUTURE OF TEXTILES WILL BE SUSTAINABLE. FASHIONABLE. FUNCTIONAL.',
     paragraphs: [
-      'Few markets bring together the breadth, depth and diversity of Indiaâ€™s textile ecosystem. From its rich manufacturing heritage to emerging material technologies, expanding domestic demand and growing global ambitions, India is shaping a new chapter in textile and apparel development. The domestic textile and apparel market is projected to grow from approximately US$147 billion in FY2024â€“25 to US$250 billion by 2030.',
-      'But the opportunity is no longer defined by scale alone. The industry is evolving towards materials and products that are sustainable in their impact, fashionable in their appeal and functional in their performance. This is where Indiaâ€™s next growth story takes shapeâ€”and where Intex India finds its relevance.',
+      'Few markets bring together the breadth, depth and diversity of India’s textile ecosystem. From its rich manufacturing heritage to emerging material technologies, expanding domestic demand and growing global ambitions, India is shaping a new chapter in textile and apparel development. The domestic textile and apparel market is projected to grow from approximately US$147 billion in FY2024–25 to US$250 billion by 2030.',
+      'But the opportunity is no longer defined by scale alone. The industry is evolving towards materials and products that are sustainable in their impact, fashionable in their appeal and functional in their performance. This is where India’s next growth story takes shape—and where Intex India finds its relevance.',
       'As part of the wider Intex South Asia network, Intex India reflects a market moving forward: embracing innovation, responding to changing demand and strengthening its role in the global textile economy.'
     ],
     keyTakeaway: 'India: Where material innovation meets the next generation of textile demand.',
@@ -154,7 +154,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
       categories: '08'
     },
     exhibitorBenefits: [
-      'Capitalize on Indiaâ€™s booming domestic apparel retail market',
+      'Capitalize on India’s booming domestic apparel retail market',
       'Connect with major Indian garment export conglomerates',
       'Establish distribution networks across North & West India',
       'Leverage national trade association partnerships'
@@ -169,7 +169,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
   'ex-id': {
     id: 'ex-id',
     title: 'Intex Indonesia',
-    subtitle: 'Expanding Intex Horizons into South-East Asiaâ€™s Apparel Hub',
+    subtitle: 'Expanding Intex Horizons into South-East Asia’s Apparel Hub',
     edition: '1st Edition',
     date: '11-12-13 November, 2027',
     location: 'Jakarta, Indonesia',
@@ -193,7 +193,7 @@ const EVENTS_DATABASE: Record<string, EventData> = {
       categories: '08'
     },
     exhibitorBenefits: [
-      'First-mover advantage in South-East Asiaâ€™s premier new sourcing hub',
+      'First-mover advantage in South-East Asia’s premier new sourcing hub',
       'Connect with Indonesian garment factories supplying global markets',
       'Establish brand presence in the ASEAN regional corridor',
       'Tap into growing ASEAN intra-regional textile trade'
@@ -325,7 +325,7 @@ const EventDetailsPage: React.FC<EventDetailsPageProps> = ({ eventId = 'ex-bg' }
                       <span className="px-3 py-1 bg-archive-clay/10 text-archive-clay text-sm font-bold tracking-wider uppercase rounded">
                         {event.edition}
                       </span>
-                      <span className="text-archive-charcoal/40 text-sm">â€¢</span>
+                      <span className="text-archive-charcoal/40 text-sm">•</span>
                     </>
                   )}
                   <span className="text-sm font-bold tracking-wider uppercase text-archive-charcoal">

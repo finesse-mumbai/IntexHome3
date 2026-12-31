@@ -391,7 +391,7 @@ const EnquiryFormPage: React.FC = () => {
       id: 'id',
       value: 'Indonesia',
       label: 'Intex Indonesia',
-      dates: '1st Edition Â· 11-12-13 November, 2027',
+      dates: '1st Edition · 11-12-13 November, 2027',
       venue: 'JICC, Jakarta'
     }
   ];
@@ -406,33 +406,33 @@ const EnquiryFormPage: React.FC = () => {
     switch (targetEvent) {
       case 'srilanka':
         return {
-          badge: 'Intex South Asia Â· 17th Edition Â· Colombo',
-          title: 'Intex Sri Lanka Â· Booth Booking Enquiry',
-          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Sri Lanka (BMICH, Colombo) â€” South Asiaâ€™s premier international textile sourcing exhibition.'
+          badge: 'Intex South Asia · 17th Edition · Colombo',
+          title: 'Intex Sri Lanka · Booth Booking Enquiry',
+          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Sri Lanka (BMICH, Colombo) — South Asia’s premier international textile sourcing exhibition.'
         };
       case 'bangladesh':
         return {
-          badge: 'Intex South Asia Â· 18th Edition Â· Dhaka',
-          title: 'Intex Bangladesh Â· Booth Booking Enquiry',
-          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Bangladesh (ICCB, Dhaka) â€” South Asiaâ€™s fastest growing garment & textile manufacturing hub.'
+          badge: 'Intex South Asia · 18th Edition · Dhaka',
+          title: 'Intex Bangladesh · Booth Booking Enquiry',
+          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Bangladesh (ICCB, Dhaka) — South Asia’s fastest growing garment & textile manufacturing hub.'
         };
       case 'india':
         return {
-          badge: 'Intex South Asia Â· India Edition',
-          title: 'Intex India Â· Booth Booking Enquiry',
-          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex India â€” the gateway to Indiaâ€™s massive domestic & export textile markets.'
+          badge: 'Intex South Asia · India Edition',
+          title: 'Intex India · Booth Booking Enquiry',
+          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex India — the gateway to India’s massive domestic & export textile markets.'
         };
       case 'indonesia':
         return {
-          badge: 'Intex ASEAN Â· Jakarta Edition',
-          title: 'Intex Indonesia Â· Booth Booking Enquiry',
-          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Indonesia (JICC, Jakarta) â€” connecting global suppliers with Indonesia and ASEAN textile & apparel manufacturers.'
+          badge: 'Intex ASEAN · Jakarta Edition',
+          title: 'Intex Indonesia · Booth Booking Enquiry',
+          desc: 'Reserve your booth or explore partnership & sponsorship opportunities at Intex Indonesia (JICC, Jakarta) — connecting global suppliers with Indonesia and ASEAN textile & apparel manufacturers.'
         };
       default:
         return {
           badge: 'Exhibitor & sponsor registration',
           title: 'Booth booking enquiry form',
-          desc: "Reserve your booth or explore partnership & sponsorship opportunities at Intex 2027 â€” premier textile sourcing international exhibitions across South Asia & ASEAN."
+          desc: "Reserve your booth or explore partnership & sponsorship opportunities at Intex 2027 — premier textile sourcing international exhibitions across South Asia & ASEAN."
         };
     }
   };

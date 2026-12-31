@@ -90,7 +90,7 @@ const PrivacyPolicyPage: React.FC = () => {
               communicate updates, and for promotional purposes. We do not sell,
               rent, or trade personal data to third parties. However, we may share
               information with authorized service providers and partners solely for
-              purposes related to the eventâ€™s operation.
+              purposes related to the event’s operation.
             </p>
 
             <h2>Collection and use of your data</h2>

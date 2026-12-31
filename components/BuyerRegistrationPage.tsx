@@ -172,7 +172,7 @@ const COUNCILS_LIST = [
   'Jute Products Development & Export Promotion Council (JPDEPC)',
   'Apparel Export Promotion Council (AEPC)',
   'The Cotton Textiles Export Promotion Council (TEXPROCIL)',
-  'Manmade and Technical Textiles Export Promotion Council (MATEXIL) â€“ (Formerly SRTEPC)',
+  'Manmade and Technical Textiles Export Promotion Council (MATEXIL) – (Formerly SRTEPC)',
   'Wool and Woolens Export Promotion Council (WWEPC)',
   'Wool Industry Export Promotion Council (WOOLTEXPRO)',
   'Hindustan Chamber of Commerce (HCC)',
@@ -651,10 +651,10 @@ export const BuyerRegistrationPage: React.FC = () => {
 
   const getEventName = () => {
     switch (formData.visiting_country) {
-      case '1': return 'Intex Bangladesh Â· [18-19-20 June 2026]';
-      case '3': return 'Intex India Â· [Dates to be Announced Soon]';
-      case '4': return 'Intex Indonesia Â· [11-12-13 November 2027 Â· JICC, Jakarta]';
-      default: return 'Intex Sri Lanka Â· [5-6-7 August 2026 Â· BMICH, Colombo]';
+      case '1': return 'Intex Bangladesh · [18-19-20 June 2026]';
+      case '3': return 'Intex India · [Dates to be Announced Soon]';
+      case '4': return 'Intex Indonesia · [11-12-13 November 2027 · JICC, Jakarta]';
+      default: return 'Intex Sri Lanka · [5-6-7 August 2026 · BMICH, Colombo]';
     }
   };
 
@@ -668,7 +668,7 @@ export const BuyerRegistrationPage: React.FC = () => {
           <div className="flex items-center gap-3">
             <div className="w-10 h-[2px] bg-archive-clay"></div>
             <span className="text-sm font-black tracking-[0.25em] text-archive-clay uppercase">
-              {isIndonesiaSelected ? 'Intex Indonesia 2027 Â· Buyer Portal' : 'Official Visitor & Buyer Portal'}
+              {isIndonesiaSelected ? 'Intex Indonesia 2027 · Buyer Portal' : 'Official Visitor & Buyer Portal'}
             </span>
           </div>
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -684,7 +684,7 @@ export const BuyerRegistrationPage: React.FC = () => {
                 </div>
               )}
               <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold text-archive-charcoal tracking-tight uppercase leading-none">
-                {isIndonesiaSelected ? 'Intex Indonesia Â· Pre-Buyer Registration' : 'Pre-Buyer Registration'}
+                {isIndonesiaSelected ? 'Intex Indonesia · Pre-Buyer Registration' : 'Pre-Buyer Registration'}
               </h1>
               <p className="mt-3 text-sm md:text-base text-archive-charcoal/70 max-w-2xl font-medium leading-relaxed">
                 {isIndonesiaSelected

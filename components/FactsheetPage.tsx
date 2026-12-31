@@ -210,7 +210,7 @@ const FACTSHEET_DATA: FactsheetItem[] = [
     edition: '1st Edition',
     logo: 'https://sl.intexsouthasia.com/_next/image?url=%2Fassets%2Fimg%2Forgi.png&w=384&q=75',
     theme: 'The Premier International Textile Sourcing Show of South Asia',
-    date: '1st Edition Â· 11-12-13 November, 2027',
+    date: '1st Edition · 11-12-13 November, 2027',
     time: '10:00 AM - 07:00 PM',
     venue: 'JICC, Jakarta',
     venueFull: 'Jakarta International Convention Center (JICC), Jakarta',
@@ -586,7 +586,7 @@ const FactsheetPage: React.FC = () => {
                           key={catIdx}
                           className="px-4 py-2.5 bg-archive-clay/10 text-archive-clay font-black text-[12px] tracking-[0.035em] rounded-sm"
                         >
-                          â—† {cat}
+                          ◆ {cat}
                         </span>
                       ))}
                     </div>

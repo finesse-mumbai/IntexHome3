@@ -36,7 +36,7 @@ const buildYearPhotos = (
   }));
 
 const VIP_CEREMONY_DATA: CeremonyPhoto[] = [
-  // Intex Sri Lanka â€” VIP Opening Ceremony (Year-wise)
+  // Intex Sri Lanka — VIP Opening Ceremony (Year-wise)
   ...buildYearPhotos('Sri Lanka', '2026', '/assets/intex-srilanka/img/Gallery/2026', [
     '2.jpg',
     '37.jpeg',
@@ -95,7 +95,7 @@ const VIP_CEREMONY_DATA: CeremonyPhoto[] = [
     '4.png',
   ]),
 
-  // Intex Bangladesh â€” VIP Opening Ceremony (Year-wise)
+  // Intex Bangladesh — VIP Opening Ceremony (Year-wise)
   ...buildYearPhotos('Bangladesh', '2026', '/assets/intex-bangladesh/img/Gallery/2026', [
     '1.jpg',
     '2.jpg',
@@ -320,7 +320,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                             {yearGroup.year}
                           </span>
                           <span className="text-sm font-bold uppercase tracking-widest text-archive-charcoal/50">
-                            Intex {section.country} Â· VIP Opening Ceremony
+                            Intex {section.country} · VIP Opening Ceremony
                           </span>
                         </div>
                       </div>
@@ -346,7 +346,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             <div className="absolute inset-x-0 bottom-0 p-4 flex items-end justify-between text-white opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
                               <span className="text-sm font-black uppercase tracking-widest">
-                                Intex {photo.country} Â· {photo.year}
+                                Intex {photo.country} · {photo.year}
                               </span>
                               <span className="w-8 h-8 rounded-lg bg-white/20 backdrop-blur-sm flex items-center justify-center">
                                 <Maximize2 size={13} />
@@ -384,7 +384,7 @@ const VipOpeningCeremonyPage: React.FC = () => {
                 <span className="text-sm font-black uppercase tracking-widest text-archive-clay">
                   Intex {activePhoto.country}
                 </span>
-                <span className="text-white/30">â€¢</span>
+                <span className="text-white/30">•</span>
                 <span className="text-sm font-bold uppercase tracking-widest">
                   {activePhoto.year}
                 </span>

@@ -38,8 +38,8 @@ const BROCHURES: BrochureItem[] = [
     country: 'Bangladesh',
     title: 'Intex Bangladesh',
     edition: 'Official Show Brochure',
-    tagline: 'South Asiaâ€™s premier international textile & apparel sourcing show in Dhaka.',
-    dates: '22â€“24 June, 2027',
+    tagline: 'South Asia’s premier international textile & apparel sourcing show in Dhaka.',
+    dates: '22–24 June, 2027',
     venue: 'ICCB, Dhaka, Bangladesh',
     fileSize: '4.45 MB',
     coverImage: '/assets/brochure-images/brochure-bangladesh-2026_page-0001.jpg',
@@ -57,8 +57,8 @@ const BROCHURES: BrochureItem[] = [
     country: 'Sri Lanka',
     title: 'Intex Sri Lanka',
     edition: 'Official Show Brochure',
-    tagline: 'Connecting global textile mills with South Asiaâ€™s high-value apparel hub in Colombo.',
-    dates: '04â€“06 August, 2027',
+    tagline: 'Connecting global textile mills with South Asia’s high-value apparel hub in Colombo.',
+    dates: '04–06 August, 2027',
     venue: 'BMICH, Colombo, Sri Lanka',
     fileSize: '3.89 MB',
     coverImage: '/assets/brochure-images/srilanka-Show-Brochure_page-0001.jpg',
@@ -75,9 +75,9 @@ const BROCHURES: BrochureItem[] = [
     id: 'indonesia',
     country: 'Indonesia',
     title: 'Intex Indonesia',
-    edition: '1st Edition Â· Show Brochure',
-    tagline: 'Expanding Intex horizons into ASEANâ€™s premier textile & apparel manufacturing hub in Jakarta.',
-    dates: '11â€“13 November, 2027',
+    edition: '1st Edition · Show Brochure',
+    tagline: 'Expanding Intex horizons into ASEAN’s premier textile & apparel manufacturing hub in Jakarta.',
+    dates: '11–13 November, 2027',
     venue: 'JICC, Jakarta, Indonesia',
     fileSize: '10.02 MB',
     coverImage: '/assets/brochure-images/indonesia-factsheet_page-0001.jpg',
@@ -189,7 +189,7 @@ const ShowBrochurePage: React.FC = () => {
                   </span>
 
                   <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-sm font-bold uppercase tracking-widest text-white/75">
-                    PDF Â· {brochure.fileSize}
+                    PDF · {brochure.fileSize}
                   </span>
                 </div>
 
@@ -302,10 +302,10 @@ const ShowBrochurePage: React.FC = () => {
                   </div>
                   <div className="min-w-0">
                     <h2 className="text-sm sm:text-base font-black uppercase tracking-wider text-white truncate">
-                      {activeBrochure.title} â€” Show Brochure
+                      {activeBrochure.title} — Show Brochure
                     </h2>
                     <span className="text-sm font-mono uppercase tracking-widest text-white/50">
-                      Official PDF Document Â· {activeBrochure.fileSize}
+                      Official PDF Document · {activeBrochure.fileSize}
                     </span>
                   </div>
                 </div>
@@ -422,7 +422,7 @@ const ShowBrochurePage: React.FC = () => {
               <div className="flex items-center gap-3 min-w-0">
                 <BookOpen size={18} className="text-archive-clay shrink-0" />
                 <span className="text-sm font-black uppercase tracking-wider text-white truncate">
-                  {fullscreenBrochure.title} â€” Show Brochure
+                  {fullscreenBrochure.title} — Show Brochure
                 </span>
               </div>
               <div className="flex items-center gap-2">

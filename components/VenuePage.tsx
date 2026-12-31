@@ -71,8 +71,8 @@ const VENUE_EDITIONS: VenueEdition[] = [
       { day: 'Day 03', date: '24th June 2027', open: '10:00 AM', close: '5:00 PM' },
     ],
     checkinNotes: [
-      'Bangladesh Raw Space Booths â€” June 20 from 2 PM onwards.',
-      'Bangladesh Shell Scheme Booths â€” June 21 from 10 AM onwards.',
+      'Bangladesh Raw Space Booths — June 20 from 2 PM onwards.',
+      'Bangladesh Shell Scheme Booths — June 21 from 10 AM onwards.',
     ],
     buyerRegRoute: '/buyer-registration?country=bd',
   },
@@ -101,8 +101,8 @@ const VENUE_EDITIONS: VenueEdition[] = [
       { day: 'Day 03', date: '6th August 2027', open: '10:00 AM', close: '5:00 PM' },
     ],
     checkinNotes: [
-      'Sri Lanka Raw Space Booths â€” Monday, August 02 from 2 PM onwards.',
-      'Sri Lanka Shell Scheme Booths â€” Tuesday, August 03 from 10 AM onwards.',
+      'Sri Lanka Raw Space Booths — Monday, August 02 from 2 PM onwards.',
+      'Sri Lanka Shell Scheme Booths — Tuesday, August 03 from 10 AM onwards.',
     ],
     buyerRegRoute: '/buyer-registration?country=sl',
   },
@@ -242,7 +242,7 @@ const VenuePage: React.FC = () => {
                 <div className="space-y-5">
                   <div className="inline-flex items-center gap-2 text-sm font-bold tracking-wider uppercase text-archive-clay">
                     <span>{activeVenue.regionLabel}</span>
-                    <span>Â·</span>
+                    <span>·</span>
                     <span>{activeVenue.editionTitle}</span>
                   </div>
 
@@ -305,7 +305,7 @@ const VenuePage: React.FC = () => {
                 >
                   <img
                     src={activeVenue.imageUrl}
-                    alt={`${activeVenue.editionTitle} â€” ${activeVenue.venueName}`}
+                    alt={`${activeVenue.editionTitle} — ${activeVenue.venueName}`}
                     className="w-full h-full object-cover"
                     loading="eager"
                     decoding="async"
@@ -396,7 +396,7 @@ const VenuePage: React.FC = () => {
                           {t.date}
                         </p>
                         <p className="text-sm font-medium text-archive-charcoal/80">
-                          {t.open} â€“ {t.close}
+                          {t.open} – {t.close}
                         </p>
                       </div>
                     ))}

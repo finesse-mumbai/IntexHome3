@@ -59,7 +59,7 @@ const TestimonialPlaybackPage: React.FC = () => {
       {/* BODY: LEFT player + RIGHT playlist */}
       <div className="flex flex-col lg:flex-row gap-6 flex-1 min-h-0">
 
-        {/* ====== LEFT â€“ ACTIVE PLAYER ====== */}
+        {/* ====== LEFT – ACTIVE PLAYER ====== */}
         <div className="flex-1 flex flex-col bg-[#0E0E0E] overflow-hidden rounded-lg min-h-[400px]">
 
           {/* Video iframe */}
@@ -92,14 +92,14 @@ const TestimonialPlaybackPage: React.FC = () => {
               </div>
               <div className="min-w-0">
                 <p className="text-[14px] font-black text-white uppercase tracking-wide truncate">{active.author}</p>
-                <p className="text-[14px] font-bold text-white/30 uppercase tracking-widest truncate">{active.role} Â· {active.company}</p>
+                <p className="text-[14px] font-bold text-white/30 uppercase tracking-widest truncate">{active.role} · {active.company}</p>
               </div>
               <span className="ml-auto text-[14px] font-mono text-white/15 tracking-widest hidden md:block">STREAM_SRC // INTEX_ARCHIVE_NODE</span>
             </div>
           )}
         </div>
 
-        {/* ====== RIGHT â€“ PLAYLIST ====== */}
+        {/* ====== RIGHT – PLAYLIST ====== */}
         <motion.div
           initial={{ opacity: 0, x: 30 }}
           animate={{ opacity: 1, x: 0 }}

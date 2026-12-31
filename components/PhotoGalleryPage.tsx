@@ -292,7 +292,7 @@ const PhotoGalleryPage: React.FC = () => {
               <div className="flex flex-col justify-between bg-white/10 p-6 sm:p-8 text-white backdrop-blur-md rounded-2xl">
                 <div className="space-y-5">
                   <span className="inline-block text-[12px] font-black uppercase tracking-[0.25em] text-archive-clay">
-                    Intex {selectedAsset.event} Â· {selectedAsset.year}
+                    Intex {selectedAsset.event} · {selectedAsset.year}
                   </span>
                   <h2 className="text-2xl font-black uppercase leading-tight">
                     Intex {selectedAsset.event}
@@ -398,7 +398,7 @@ const EditionGallery: React.FC<{
         <div className="relative flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div className="space-y-2.5">
             <span className="inline-block text-[12px] font-black uppercase tracking-[0.3em] text-archive-clay">
-              Intex South Asia Â· {edition.year}
+              Intex South Asia · {edition.year}
             </span>
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
               Intex {edition.event} <span className="text-archive-clay">{edition.year}</span>
@@ -451,7 +451,7 @@ const EditionGallery: React.FC<{
               <div className="flex items-end justify-between gap-4">
                 <div className="space-y-1">
                   <span className="text-sm font-black uppercase tracking-widest text-archive-clay">
-                    {edition.event} Â· {edition.year}
+                    {edition.event} · {edition.year}
                   </span>
                   <p className="text-sm font-black uppercase tracking-tight text-white/90">Click to expand</p>
                 </div>
@@ -471,7 +471,7 @@ const EditionGallery: React.FC<{
             onClick={() => setExpanded(true)}
             className="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-archive-clay text-white text-sm font-black uppercase tracking-widest transition-all"
           >
-            View More Photos â€” {edition.event} {edition.year}
+            View More Photos — {edition.event} {edition.year}
           </button>
         </div>
       )}

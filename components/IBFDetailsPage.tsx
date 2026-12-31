@@ -94,7 +94,7 @@ const IBFDetailsPage: React.FC = () => {
               <div className="absolute top-0 right-0 w-full h-full bg-archive-clay/5 scale-x-0 group-hover:scale-x-100 transition-transform origin-right duration-700" />
               <div className="relative z-10 space-y-10">
                 <p className="text-xl md:text-3xl font-black text-archive-charcoal leading-tight uppercase tracking-tight">
-                  "IBF brings together top industry experts to share cutting-edge insights on global trends. This yearâ€™s spotlight is on AI in Fashion â€” revolutionizing the design-to-consumer ecosystem."
+                  "IBF brings together top industry experts to share cutting-edge insights on global trends. This year’s spotlight is on AI in Fashion — revolutionizing the design-to-consumer ecosystem."
                 </p>
                 <div className="grid grid-cols-2 gap-12 pt-10 border-t border-archive-charcoal/5">
                   <div className="space-y-2">

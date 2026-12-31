@@ -16,7 +16,7 @@ export const blogs: BlogItem[] = [
   {
     id: 18,
     heading: "Intex & InMac Sri Lanka 2026: When Global Sourcing Meets the Future of Manufacturing",
-    excerpt: "Beyond the numbers, Intexâ€“InMac Sri Lanka 2026 reflected something much more important: Sri Lankaâ€™s textile and apparel industry is actively looking outward.",
+    excerpt: "Beyond the numbers, Intex–InMac Sri Lanka 2026 reflected something much more important: Sri Lanka’s textile and apparel industry is actively looking outward.",
     image: "/assets/intex-srilanka/img/Blogs/new_blog_6/image_1.jpeg",
     link: "/blogs/intex-inmac-sourcing-meets-manufacturing",
     categories: ["Sri Lanka"],
@@ -24,7 +24,7 @@ export const blogs: BlogItem[] = [
   {
     id: 17,
     heading: "Where the Global Textile Supply Chain Meets Sri Lanka's Apparel Excellence",
-    excerpt: "Every successful apparel industry is built on two essentialsâ€”access to the right products and access to the right partners.",
+    excerpt: "Every successful apparel industry is built on two essentials—access to the right products and access to the right partners.",
     image: "/assets/intex-srilanka/img/Blogs/new_blog_5/image_1.png",
     link: "/blogs/global-textile-supply-chain-meets-sri-lanka",
     categories: ["Sri Lanka"],
@@ -39,7 +39,7 @@ export const blogs: BlogItem[] = [
   },
   {
     id: 15,
-    heading: "Top 10 Garment Manufacturers in Sri Lanka â€“ Leaders Driving the Industry Forward",
+    heading: "Top 10 Garment Manufacturers in Sri Lanka – Leaders Driving the Industry Forward",
     excerpt: "An insider's look at the pioneers and manufacturers building Sri Lanka's $5 billion apparel industry brick by brick.",
     image: "/assets/intex-srilanka/img/Blogs/new_blog_2/image_1.png",
     link: "/blogs/top-10-garment-manufacturers-sri-lanka",
@@ -72,7 +72,7 @@ export const blogs: BlogItem[] = [
   {
     id: 10,
     heading: "Intex Bangladesh 2026 Set to Open in Dhaka, Bringing Global Textile Leaders Together for Sourcing, Innovation & Collaboration",
-    excerpt: "A new chapter in global textile sourcing is set to begin. Intex Bangladesh 2026, South Asiaâ€™s premier international textile sourcing platform, opens at the International Convention City Bashundhara (ICCB), Dhaka.",
+    excerpt: "A new chapter in global textile sourcing is set to begin. Intex Bangladesh 2026, South Asia’s premier international textile sourcing platform, opens at the International Convention City Bashundhara (ICCB), Dhaka.",
     image: "/assets/intex-bangladesh/img/Blogs/opening-day1.png",
     link: "/blogs/openingDay",
     categories: ["Bangladesh"],
@@ -127,7 +127,7 @@ export const blogs: BlogItem[] = [
   },
   {
     id: 5,
-    heading: "Where Do Zara & H&M Source Their Clothes in 2026â€”and Why Is Bangladesh Becoming the Worldâ€™s Go-To Apparel Hub",
+    heading: "Where Do Zara & H&M Source Their Clothes in 2026—and Why Is Bangladesh Becoming the World’s Go-To Apparel Hub",
     excerpt: "Exploring the sourcing strategies of global retail giants and the competitive advantages that make Bangladesh their preferred destination.",
     image: "/assets/img/Blogs/blog6.png",
     link: "/blogs/zara-hm-sourcing",
@@ -151,7 +151,7 @@ export const blogs: BlogItem[] = [
   },
   {
     id: 8,
-    heading: "From Cotton to MMF: How Bangladeshâ€™s Garment Exports Are Entering a New Growth Era",
+    heading: "From Cotton to MMF: How Bangladesh’s Garment Exports Are Entering a New Growth Era",
     excerpt: "The decisive shift toward man-made fibre (MMF) production is reshaping Bangladesh's global export identity and signaling a new era of growth.",
     image: "/assets/img/Blogs/blog13.png",
     link: "/blogs/cotton-to-mmf",
