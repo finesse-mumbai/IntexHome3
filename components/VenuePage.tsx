@@ -56,7 +56,7 @@ const VENUE_EDITIONS: VenueEdition[] = [
     venueName: 'International Convention City Bashundhara (ICCB)',
     shortVenue: 'ICCB, Dhaka',
     address: 'Next to 300 ft. Purbachal Express Highway, Dhaka 1229, Bangladesh',
-    imageUrl: '/assets/bangladesh.png',
+    imageUrl: '/assets/intex-bangladesh/img/Gallery/2025/20.png',
     galleryImages: [
       '/assets/img/GalleryBD/2024/large/1.jpg',
       '/assets/img/GalleryBD/2024/large/2.jpg',
@@ -85,7 +85,7 @@ const VENUE_EDITIONS: VenueEdition[] = [
     venueName: 'Bandaranaike Memorial International Conference Hall (BMICH)',
     shortVenue: 'BMICH, Colombo',
     address: 'Bauddhaloka Mawatha, Colombo 00700, Sri Lanka',
-    imageUrl: '/assets/sri lanka.jpg.jpeg',
+    imageUrl: '/assets/intex-srilanka/img/Gallery/2026/6.jpg',
     galleryImages: [
       '/assets/img/GallerySL/2023/1.png',
       '/assets/img/GallerySL/2023/2.png',
@@ -297,40 +297,21 @@ const VenuePage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Location Hero Photo + 3-Photo Show Floor Highlights Strip */}
-              <div className="lg:col-span-7 flex flex-col gap-3">
+              {/* Single Full High-Resolution Venue Image */}
+              <div className="lg:col-span-7 flex">
                 <button
                   type="button"
                   onClick={() => setLightboxImg(activeVenue.imageUrl)}
-                  className="group relative w-full h-[240px] sm:h-[300px] md:h-[340px] rounded-2xl overflow-hidden bg-archive-charcoal/5 cursor-pointer block"
+                  className="group relative w-full h-[280px] sm:h-[360px] lg:h-full lg:min-h-[420px] rounded-2xl overflow-hidden bg-archive-charcoal/5 cursor-pointer block"
                 >
                   <img
                     src={activeVenue.imageUrl}
                     alt={`${activeVenue.editionTitle} — ${activeVenue.venueName}`}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    className="w-full h-full object-cover"
                     loading="eager"
                     decoding="async"
                   />
                 </button>
-
-                <div className="grid grid-cols-3 gap-3">
-                  {activeVenue.galleryImages.map((imgSrc, idx) => (
-                    <button
-                      key={imgSrc}
-                      type="button"
-                      onClick={() => setLightboxImg(imgSrc)}
-                      className="group relative w-full h-24 sm:h-28 md:h-32 rounded-xl overflow-hidden bg-archive-charcoal/5 cursor-pointer block"
-                    >
-                      <img
-                        src={imgSrc}
-                        alt={`${activeVenue.editionTitle} Show Floor ${idx + 1}`}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                        loading="eager"
-                        decoding="async"
-                      />
-                    </button>
-                  ))}
-                </div>
               </div>
             </div>
 
