@@ -1,7 +1,7 @@
 
-import React, { useState, useMemo } from 'react';
+import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Star, Phone, Mail, Download, MapPin, Globe, Info, Clock, UserCheck } from 'lucide-react';
+import { Star, Phone, Mail, Download, MapPin, ArrowUpRight, Info, Clock, UserCheck } from 'lucide-react';
 
 interface Hotel {
   name: string;
@@ -326,6 +326,9 @@ const HOTELS_DATA: Record<string, Hotel[]> = {
 };
 
 
+const SECTION_HEADING = 'text-xl sm:text-2xl';
+const BODY_TEXT = 'text-base';
+
 const HotelsTravelPage: React.FC = () => {
   const [activeShow, setActiveShow] = useState('Sri Lanka');
   const shows = Object.keys(HOTELS_DATA);
@@ -336,9 +339,9 @@ const HotelsTravelPage: React.FC = () => {
     return Array.from({ length: 5 }, (_, i) => (
       <Star
         key={i}
-        size={10}
-        fill={i < count ? "#EE7539" : "none"}
-        className={i < count ? "text-archive-clay" : "text-archive-charcoal/10"}
+        size={14}
+        fill={i < count ? '#EE7539' : 'none'}
+        className={i < count ? 'text-archive-clay' : 'text-archive-charcoal/20'}
       />
     ));
   };
@@ -346,184 +349,231 @@ const HotelsTravelPage: React.FC = () => {
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Header Section */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
-        <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
-          <div>
-            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              Hotels & <br className="hidden lg:inline" />
-              <span className="text-white">Travel</span>
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="border-b border-archive-charcoal/20 pb-8 flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8"
+        >
+          <div className="space-y-4">
+            <div className="inline-flex items-center gap-3">
+              <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+              <span className={`${BODY_TEXT} font-bold tracking-wide text-archive-clay`}>
+                Official Partner Hotels &amp; Travel
+              </span>
+            </div>
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+              Hotels &amp; <span className="text-archive-clay">Travel</span>
             </h1>
           </div>
 
           {/* Show Tabs Selector */}
-          <div className="flex border border-archive-charcoal/10 bg-white p-2 shrink-0">
-            {shows.map((show) => (
-              <button
-                key={show}
-                onClick={() => setActiveShow(show)}
-                className={`px-8 py-4 text-[14px] font-black tracking-widest transition-all uppercase ${activeShow === show ? 'bg-archive-charcoal text-white' : 'text-archive-charcoal/40 hover:text-archive-charcoal'}`}
-              >
-                {show.toUpperCase()}
-              </button>
-            ))}
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            {shows.map((show) => {
+              const isActive = activeShow === show;
+              return (
+                <button
+                  key={show}
+                  type="button"
+                  onClick={() => setActiveShow(show)}
+                  className={`px-6 py-2.5 rounded-full ${BODY_TEXT} font-bold tracking-wide transition-all duration-300 cursor-pointer ${
+                    isActive
+                      ? 'bg-archive-charcoal text-white shadow-md'
+                      : 'bg-white/85 text-archive-charcoal hover:bg-white border border-archive-charcoal/10'
+                  }`}
+                >
+                  {show}
+                </button>
+              );
+            })}
           </div>
-        </div>
+        </motion.div>
       </section>
 
       {/* Grid of Hotels */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-32">
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-20">
         <AnimatePresence mode="wait">
           <motion.div
             key={activeShow}
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2"
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"
           >
-            {activeHotels.map((hotel, idx) => (
-              <motion.div
+            {activeHotels.map((hotel) => (
+              <div
                 key={hotel.name}
-                className="bg-white border border-archive-charcoal/10 group relative overflow-hidden flex flex-col h-full hover:bg-archive-charcoal transition-all duration-700 shadow-sm"
+                className="group bg-white rounded-2xl border border-archive-charcoal/10 overflow-hidden flex flex-col h-full shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-archive-clay/40 transition-all duration-300"
               >
                 {/* Image Frame */}
-                <div className="aspect-video relative overflow-hidden bg-archive-cream/30">
+                <div className="aspect-[16/10] relative overflow-hidden bg-archive-cream/40 shrink-0">
                   <img
                     src={hotel.image}
                     alt={hotel.name}
-                    className="w-full h-full object-cover transition-all duration-[2000ms] group-hover:scale-110 group-hover:brightness-50"
-                    loading="lazy" decoding="async" />
-                  <div className="absolute top-4 left-4 bg-white/90 px-3 py-1 flex items-center gap-1 group-hover:bg-archive-clay transition-colors">
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div className="absolute top-4 left-4 rounded-full bg-white/95 backdrop-blur-sm px-3.5 py-1.5 flex items-center gap-1 shadow-sm">
                     {renderStars(hotel.star)}
                   </div>
                 </div>
 
                 {/* Content Frame */}
-                <div className="p-10 flex flex-col justify-between flex-1 group-hover:text-white transition-colors duration-700">
-                  <div className="space-y-6">
+                <div className="p-6 sm:p-7 flex flex-col justify-between flex-1 gap-6">
+                  <div className="space-y-5">
                     <div className="space-y-2">
-                      <h3 className="text-lg font-black tracking-tighter leading-tight group-hover:text-archive-clay transition-colors duration-500">
-                        {hotel.name.toUpperCase()}
-                      </h3>
-                      <div className="flex items-start gap-2 text-[14px] font-bold tracking-widest text-archive-charcoal/40 group-hover:text-white/40">
-                        <MapPin size={10} className="text-archive-clay mt-0.5" />
-                        <span className="line-clamp-2 uppercase">{hotel.address}</span>
+                      <h2 className={`font-sora ${SECTION_HEADING} font-bold tracking-tight leading-snug text-archive-charcoal group-hover:text-archive-clay transition-colors`}>
+                        {hotel.name}
+                      </h2>
+                      <div className={`flex items-start gap-2 ${BODY_TEXT} font-medium text-archive-charcoal/75 leading-relaxed`}>
+                        <MapPin size={17} className="text-archive-clay mt-1 shrink-0" />
+                        <span>{hotel.address}</span>
                       </div>
                     </div>
 
-                    <div className="space-y-4 pt-4 border-t border-archive-charcoal/5 group-hover:border-white/10">
-                      <div className="flex justify-between items-center">
-                        <span className="text-[14px] font-black tracking-widest opacity-40 group-hover:opacity-100 uppercase">Room Type</span>
-                        <span className="text-[14px] font-bold">{hotel.roomType}</span>
+                    {/* Structured Room & Rate Box */}
+                    <div className={`rounded-xl bg-archive-cream/70 border border-archive-charcoal/10 p-4 space-y-2.5 ${BODY_TEXT}`}>
+                      <div className="flex items-baseline justify-between gap-3 pb-2 border-b border-archive-charcoal/10">
+                        <span className="font-semibold text-archive-charcoal/70 shrink-0">Room Type</span>
+                        <span className="font-bold text-archive-charcoal text-right">{hotel.roomType}</span>
                       </div>
-                      <div className="grid grid-cols-2 gap-4">
-                        <div className="space-y-1">
-                          <span className="text-[14px] font-black tracking-widest opacity-20 group-hover:opacity-60 uppercase">Single</span>
-                          <p className="text-[14px] font-bold">{hotel.rates.single}</p>
-                        </div>
-                        <div className="space-y-1 text-right">
-                          <span className="text-[14px] font-black tracking-widest opacity-20 group-hover:opacity-60 uppercase">Double</span>
-                          <p className="text-[14px] font-bold">{hotel.rates.double}</p>
-                        </div>
+                      <div className="flex items-baseline justify-between gap-3">
+                        <span className="font-semibold text-archive-charcoal/70 shrink-0">Single</span>
+                        <span className="font-bold text-archive-charcoal text-right">{hotel.rates.single}</span>
+                      </div>
+                      <div className="flex items-baseline justify-between gap-3">
+                        <span className="font-semibold text-archive-charcoal/70 shrink-0">Double</span>
+                        <span className="font-bold text-archive-charcoal text-right">{hotel.rates.double}</span>
                       </div>
                       {hotel.rates.twin && (
-                        <div className="flex justify-between gap-4">
-                          <span className="text-[14px] font-black tracking-widest opacity-20 group-hover:opacity-60 uppercase">Twin</span>
-                          <p className="text-right text-[14px] font-bold">{hotel.rates.twin}</p>
+                        <div className="flex items-baseline justify-between gap-3">
+                          <span className="font-semibold text-archive-charcoal/70 shrink-0">Twin</span>
+                          <span className="font-bold text-archive-charcoal text-right">{hotel.rates.twin}</span>
                         </div>
                       )}
                       {hotel.airportTransfers && (
-                        <div className="flex justify-between gap-4">
-                          <span className="text-[14px] font-black tracking-widest opacity-20 group-hover:opacity-60 uppercase">Airport Transfers</span>
-                          <p className="text-right text-[14px] font-bold">{hotel.airportTransfers}</p>
+                        <div className="flex items-baseline justify-between gap-3 pt-2 border-t border-archive-charcoal/10">
+                          <span className="font-semibold text-archive-charcoal/70 shrink-0">Airport Transfers</span>
+                          <span className="font-bold text-archive-charcoal text-right">{hotel.airportTransfers}</span>
                         </div>
                       )}
-                      {hotel.remarks && (
-                        <p className="text-[14px] font-bold leading-relaxed text-archive-charcoal/50 group-hover:text-white/50">
-                          {hotel.remarks}
-                        </p>
-                      )}
                     </div>
+
+                    {hotel.remarks && (
+                      <p className={`${BODY_TEXT} font-medium leading-relaxed text-archive-charcoal/75 text-justify`}>
+                        {hotel.remarks}
+                      </p>
+                    )}
                   </div>
 
-                  <div className="pt-8 space-y-4">
-                    <div className="flex items-center gap-3 text-[14px] font-bold tracking-widest">
-                      <Clock size={12} className="text-archive-clay" />
-                      <span className="opacity-40 group-hover:opacity-100">{hotel.distance}</span>
+                  {/* Card Footer */}
+                  <div className={`pt-4 border-t border-archive-charcoal/10 flex flex-wrap items-center justify-between gap-3 ${BODY_TEXT}`}>
+                    <div className="inline-flex items-center gap-2 font-semibold text-archive-charcoal/80">
+                      <Clock size={16} className="text-archive-clay shrink-0" />
+                      <span>{hotel.distance}</span>
                     </div>
                     <a
                       href={hotel.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-[14px] font-black tracking-[0.3em] text-archive-clay border-b border-transparent hover:border-archive-clay transition-all"
+                      className="inline-flex items-center gap-1.5 font-bold text-archive-clay hover:text-archive-charcoal transition-colors"
                     >
-                      VISIT WEBSITE <Globe size={12} className="uppercase" />
+                      <span>Visit Website</span>
+                      <ArrowUpRight size={17} />
                     </a>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </motion.div>
         </AnimatePresence>
       </section>
 
       {/* Important Information & Contact Section */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-2">
-
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         {/* Important Info Column */}
-        <div className="lg:col-span-7 bg-white p-12 md:p-20 space-y-12 border border-archive-charcoal/10 shadow-sm">
+        <div className="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 md:p-12 space-y-8 border border-archive-charcoal/10 shadow-sm flex flex-col justify-between">
           <div className="space-y-6">
-            <div className="flex items-center gap-4">
-              <Info size={16} className="text-archive-clay" />
-              <h2 className="text-xl font-black tracking-tight text-archive-charcoal uppercase">Important Information</h2>
+            <div className="space-y-3 border-b border-archive-charcoal/15 pb-5">
+              <div className="inline-flex items-center gap-3">
+                <Info size={20} className="text-archive-clay shrink-0" />
+                <h2 className={`font-sora ${SECTION_HEADING} font-bold tracking-tight text-archive-charcoal`}>
+                  Important Information
+                </h2>
+              </div>
             </div>
-            <div className="w-12 h-px bg-archive-clay"></div>
+
+            <ul className="space-y-4">
+              {[
+                `Kindly send us the duly filled hotel booking form on or before ${bookingDeadline}.`,
+                'The room rates include Buffet Breakfast, Wi-Fi & Complimentary In-Room Amenities.',
+                'Full payment should be made in advance for booking the rooms.',
+                'Above room rates are applicable on a first come, first served basis.',
+                'Rooms are subject to availability at the time of booking.',
+                'Airport & Venue transfers can be arranged on request at an additional cost.',
+              ].map((item, i) => (
+                <li
+                  key={i}
+                  className={`flex items-start gap-3.5 ${BODY_TEXT} font-medium leading-[1.75] text-archive-charcoal/90`}
+                >
+                  <span className="w-2 h-2 rounded-full bg-archive-clay mt-2.5 shrink-0" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
-          <ul className="space-y-6">
-            {[
-              `Kindly send us the duly filled hotel booking form on or before ${bookingDeadline}.`,
-              "The room rates include Buffet Breakfast, Wi-Fi & Complimentary In-Room Amenities.",
-              "Full payment should be made in advance for booking the rooms.",
-              "Above room rates are applicable on a first come, first served basis.",
-              "Rooms are subject to availability at the time of booking.",
-              "Airport & Venue transfers can be arranged on request at an additional cost."
-            ].map((item, i) => (
-              <li key={i} className="flex items-start gap-4 text-[14px] font-bold tracking-widest leading-relaxed text-archive-charcoal/60">
-                <div className="w-1.5 h-1.5 bg-archive-clay rotate-45 mt-1 shrink-0"></div>
-                {item.toUpperCase()}
-              </li>
-            ))}
-          </ul>
-
-          <div className="p-8 border border-archive-charcoal/5 bg-archive-cream/30 text-[14px] font-medium text-archive-charcoal/80 leading-relaxed">
-            "I hereby confirm booking with hotel selected above and would be responsible to pay all relevant charges occurring during the duration of my stay."
+          <div className={`p-6 rounded-2xl border border-archive-charcoal/10 bg-archive-cream/60 ${BODY_TEXT} font-medium italic text-archive-charcoal leading-relaxed text-justify`}>
+            &ldquo;I hereby confirm booking with hotel selected above and would be responsible to pay all relevant charges occurring during the duration of my stay.&rdquo;
           </div>
         </div>
 
         {/* Contact Registry Column */}
-        <div className="lg:col-span-5 bg-archive-charcoal p-12 md:p-20 text-white flex flex-col justify-between">
-          <div className="space-y-12">
-            <div className="space-y-4">
-              <span className="text-archive-clay text-[14px] font-black tracking-[0.5em] uppercase">Booking Registry</span>
-              <h3 className="text-xl font-black leading-[0.9] uppercase">For more info <br /> & hotel bookings.</h3>
+        <div className="lg:col-span-5 bg-archive-charcoal rounded-3xl border-l-4 border-archive-clay p-8 sm:p-10 md:p-12 text-white flex flex-col justify-between gap-10 relative overflow-hidden shadow-lg">
+          <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-archive-clay/15 rounded-full blur-[90px] pointer-events-none" />
+
+          <div className="space-y-8 relative z-10">
+            <div className="space-y-3">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-8 h-[2px] rounded-full bg-archive-clay" />
+                <span className={`${BODY_TEXT} font-bold text-archive-clay`}>
+                  Booking Registry
+                </span>
+              </div>
+              <h3 className={`font-sora ${SECTION_HEADING} font-bold leading-snug text-white`}>
+                For More Info &amp; Hotel Bookings
+              </h3>
             </div>
 
-            <div className="space-y-8">
+            <div className="space-y-4">
               {[
-                { name: "Mr. Vijay Pathak", tel: "+91 9082331784", mail: "vijay@worldexindia.com" }
+                { name: 'Mr. Vijay Pathak', tel: '+91 9082331784', mail: 'vijay@worldexindia.com' },
               ].map((contact, i) => (
-                <div key={i} className="space-y-4 p-8 border border-white/10 group hover:border-archive-clay transition-all">
-                  <div className="flex items-center gap-3">
-                    <UserCheck size={14} className="text-archive-clay" />
-                    <span className="text-[14px] font-black tracking-widest uppercase">{contact.name}</span>
+                <div
+                  key={i}
+                  className="space-y-4 p-6 rounded-2xl bg-white/[0.05] border border-white/15 hover:border-archive-clay/50 transition-colors"
+                >
+                  <div className={`flex items-center gap-3 ${BODY_TEXT} font-bold text-white`}>
+                    <UserCheck size={18} className="text-archive-clay shrink-0" />
+                    <span>{contact.name}</span>
                   </div>
-                  <div className="space-y-2">
-                    <a href={`tel:${contact.tel}`} className="flex items-center gap-3 text-[14px] font-bold text-white/40 hover:text-white transition-colors">
-                      <Phone size={12} /> {contact.tel}
+                  <div className="space-y-2.5">
+                    <a
+                      href={`tel:${contact.tel}`}
+                      className={`flex items-center gap-3 ${BODY_TEXT} font-medium text-white/85 hover:text-archive-clay transition-colors`}
+                    >
+                      <Phone size={16} className="text-archive-clay shrink-0" />
+                      <span>{contact.tel}</span>
                     </a>
-                    <a href={`mailto:${contact.mail}`} className="flex items-center gap-3 text-[14px] font-bold text-white/40 hover:text-white transition-colors">
-                      <Mail size={12} /> {contact.mail}
+                    <a
+                      href={`mailto:${contact.mail}`}
+                      className={`flex items-center gap-3 ${BODY_TEXT} font-medium text-white/85 hover:text-archive-clay transition-colors break-all`}
+                    >
+                      <Mail size={16} className="text-archive-clay shrink-0" />
+                      <span>{contact.mail}</span>
                     </a>
                   </div>
                 </div>
@@ -531,10 +581,16 @@ const HotelsTravelPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="pt-12">
-            <button className="w-full p-6 border border-white/20 text-white font-black text-[14px] tracking-[0.4em] hover:bg-archive-clay hover:border-archive-clay transition-all flex items-center justify-center gap-4 group">
-              DOWNLOAD BOOKING FORM <Download size={16} className="group-hover:translate-y-1 transition-transform uppercase" />
-            </button>
+          <div className="relative z-10">
+            <a
+              href="/assets/intex-srilanka/pdf/Hotel-Booking-Form.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`w-full py-4 px-7 rounded-full bg-archive-clay hover:bg-white text-white hover:text-archive-charcoal font-bold ${BODY_TEXT} tracking-wide transition-colors flex items-center justify-center gap-3 group shadow-md`}
+            >
+              <span>Download Booking Form</span>
+              <Download size={18} className="group-hover:translate-y-0.5 transition-transform shrink-0" />
+            </a>
           </div>
         </div>
       </section>
