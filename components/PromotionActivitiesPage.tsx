@@ -58,15 +58,23 @@ const PromotionActivitiesPage: React.FC = () => {
   return (
     <div className="bg-archive-cream min-h-screen pt-32 pb-24 overflow-hidden">
       {/* Hero Section */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
-        <div className="flex flex-col gap-12">
-          <div className="space-y-6">
-            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              Promotion <br />
-              <span>Activities</span>
-            </h1>
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-14">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="border-b border-archive-charcoal/20 pb-8 space-y-4"
+        >
+          <div className="inline-flex items-center gap-3">
+            <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+            <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
+              Multi-Channel Outreach
+            </span>
           </div>
-        </div>
+          <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+            Promotion <span className="text-archive-clay">Activities</span>
+          </h1>
+        </motion.div>
       </section>
 
       {/* Activities Grid */}

@@ -164,16 +164,19 @@ export default function BlogsPage() {
     <main className="min-h-screen bg-archive-cream pt-32 pb-24 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         {/* Page Header */}
-        <div className="border-b border-archive-charcoal/10 pb-10 mb-14">
-          <div className="space-y-4">
-            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              LATEST <br />
-              <span className="text-white">INSIGHTS</span>
-            </h1>
-            <p className="text-archive-charcoal/70 text-sm md:text-base max-w-2xl font-medium">
-              Stay updated with the latest trends, market reports, and strategic shifts in the South Asian textile and garment landscape.
-            </p>
+        <div className="border-b border-archive-charcoal/20 pb-8 mb-14 space-y-4">
+          <div className="inline-flex items-center gap-3">
+            <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+            <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
+              Industry Perspectives
+            </span>
           </div>
+          <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+            Latest <span className="text-archive-clay">Insights</span>
+          </h1>
+          <p className="text-archive-charcoal/75 text-base max-w-2xl font-medium leading-relaxed">
+            Stay updated with the latest trends, market reports, and strategic shifts in the South Asian textile and garment landscape.
+          </p>
         </div>
 
         {/* Blogs List */}

@@ -33,19 +33,32 @@ const PromotionsPage: React.FC = () => {
   return (
     <div className="bg-archive-cream text-archive-charcoal min-h-screen pt-28 pb-20 overflow-hidden selection:bg-archive-clay selection:text-white">
       {/* Page Header */}
-      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-10">
-        <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 pb-8 border-b border-archive-charcoal/10">
+      <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
+          className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8 pb-8 border-b border-archive-charcoal/20"
+        >
           <div className="space-y-4">
-            <button
-              onClick={() => navigate('/')}
-              className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.2em] text-archive-charcoal/60 hover:text-archive-clay transition-colors"
-            >
-              <ArrowLeft size={14} />
-              <span>Back to Home</span>
-            </button>
+            <div className="flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                onClick={() => navigate('/')}
+                className="inline-flex items-center gap-2 text-sm font-bold text-archive-charcoal/70 hover:text-archive-clay transition-colors cursor-pointer"
+              >
+                <ArrowLeft size={15} />
+                <span>Back to Home</span>
+              </button>
+              <span className="text-archive-charcoal/25">·</span>
+              <span className="inline-flex items-center gap-2.5 text-sm font-bold text-archive-clay">
+                <span className="w-8 h-[3px] rounded-full bg-archive-clay" />
+                Social Media &amp; Campaigns
+              </span>
+            </div>
 
-            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight uppercase leading-[1.08] text-archive-charcoal">
-              INTEX <span className="text-archive-clay">PROMOTIONS</span>
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+              Intex <span className="text-archive-clay">Promotions</span>
             </h1>
           </div>
 
@@ -54,21 +67,21 @@ const PromotionsPage: React.FC = () => {
               href={PROMOTIONS_PDF_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-3 bg-white hover:bg-archive-charcoal text-archive-charcoal hover:text-white border border-archive-charcoal/15 text-sm font-black tracking-[0.2em] uppercase transition-all flex items-center gap-2 rounded-xl shadow-sm"
+              className="px-6 py-3 rounded-full bg-white hover:bg-archive-charcoal text-archive-charcoal hover:text-white border border-archive-charcoal/15 text-sm font-bold tracking-wide transition-colors flex items-center gap-2 shadow-sm"
             >
-              <ExternalLink size={14} />
+              <ExternalLink size={15} />
               <span>Open PDF</span>
             </a>
             <a
               href={PROMOTIONS_PDF_URL}
               download="social-media-promotions-2027.pdf"
-              className="px-6 py-3 bg-archive-clay hover:bg-archive-charcoal text-white text-sm font-black tracking-[0.2em] uppercase transition-all flex items-center gap-2.5 rounded-xl shadow-md"
+              className="px-6 py-3 rounded-full bg-archive-clay hover:bg-archive-charcoal text-white text-sm font-bold tracking-wide transition-colors flex items-center gap-2 shadow-md"
             >
-              <Download size={14} />
+              <Download size={15} />
               <span>Download PDF</span>
             </a>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       {/* Modernised PDF Scroller Container */}

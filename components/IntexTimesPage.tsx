@@ -194,15 +194,25 @@ const IntexTimesPage: React.FC = () => {
       {/* Page Header */}
       <section className="px-6 md:px-12 max-w-[1440px] mx-auto mb-16">
         <div className="flex flex-col gap-10">
-          <div className="space-y-4">
-            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-bold tracking-tight leading-[1.08] text-archive-charcoal uppercase">
-              INTEX <br />
-              <span className="text-white">TIMES</span>
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, ease: 'easeOut' }}
+            className="border-b border-archive-charcoal/20 pb-8 space-y-4"
+          >
+            <div className="inline-flex items-center gap-3">
+              <span className="w-10 h-[3px] rounded-full bg-archive-clay" />
+              <span className="text-sm sm:text-base font-bold tracking-wide text-archive-clay">
+                Official Show Bulletins
+              </span>
+            </div>
+            <h1 className="text-4xl sm:text-5xl md:text-[62px] font-sora font-extrabold tracking-tight leading-[1.06] text-archive-charcoal">
+              Intex <span className="text-archive-clay">Times</span>
             </h1>
-            <p className="text-sm md:text-base text-archive-charcoal/70 max-w-2xl font-medium">
+            <p className="text-base text-archive-charcoal/75 max-w-2xl font-medium leading-relaxed">
               Official daily show bulletins &amp; event previews across Intex Bangladesh and Intex Sri Lanka, organised by edition year and country.
             </p>
-          </div>
+          </motion.div>
 
           {/* Country & Year Filters */}
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 border-y border-archive-charcoal/10 py-10">
