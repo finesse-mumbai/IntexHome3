@@ -92,13 +92,33 @@ const OrganiserPage: React.FC = () => {
               </div>
               <div className="grid grid-cols-2 gap-3.5">
                 {[
-                  { src: '/assets/intex-logo.png', alt: 'Intex South Asia' },
-                  { src: '/assets/inmac-logo.png', alt: 'INMAC' },
-                  { src: '/assets/wofx-logo.png', alt: 'WOFX World Furniture Expo' },
-                  { src: '/assets/Consumer-Electronics-Home-Appliances.webp', alt: 'Consumer Electronics & Home Appliances' },
+                  {
+                    src: '/assets/intex-logo.png',
+                    alt: 'Intex South Asia',
+                    href: 'https://www.intexworldexpo.com/',
+                  },
+                  {
+                    src: '/assets/inmac-logo.png',
+                    alt: 'INMAC',
+                    href: 'https://www.inmacworldexpo.com/',
+                  },
+                  {
+                    src: '/assets/wofx-logo.png',
+                    alt: 'WOFX World Furniture Expo',
+                    href: 'https://www.wofxworldexpo.com/',
+                  },
+                  {
+                    src: '/assets/Consumer-Electronics-Home-Appliances.webp',
+                    alt: 'Consumer Electronics & Home Appliances',
+                    href: 'https://www.ceiworldexpo.com/',
+                  },
                 ].map((logo) => (
-                  <div
+                  <a
                     key={logo.alt}
+                    href={logo.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={logo.alt}
                     className="rounded-2xl bg-white border border-archive-charcoal/10 px-4 py-3.5 h-24 flex items-center justify-center hover:border-archive-clay/40 hover:shadow-md transition-all duration-300"
                   >
                     <img
@@ -108,7 +128,7 @@ const OrganiserPage: React.FC = () => {
                       loading="lazy"
                       decoding="async"
                     />
-                  </div>
+                  </a>
                 ))}
               </div>
             </div>
