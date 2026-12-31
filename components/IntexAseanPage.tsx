@@ -100,7 +100,7 @@ const IntexAseanPage: React.FC = () => {
               <h2 className="text-2xl sm:text-3xl md:text-3xl font-black uppercase tracking-tight text-white leading-snug">
                 ONE REGION. NEW CONNECTIONS. A BIGGER FUTURE.
               </h2>
-              <p className="text-base sm:text-lg text-white/80 leading-relaxed max-w-4xl font-normal">
+              <p className="text-base sm:text-lg text-white/80 leading-relaxed font-normal text-justify">
                 Intex ASEAN is where the connections built across South Asia begin a new chapter in Southeast Asia—bringing global textile supply closer to Indonesia’s manufacturing demand and opening new possibilities across the region.
               </p>
               <div className="pt-2 text-sm font-mono font-bold tracking-widest text-archive-clay uppercase">
@@ -125,7 +125,7 @@ const IntexAseanPage: React.FC = () => {
           {/* 2-Column Content Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Column: Full Editorial Narrative */}
-            <div className="lg:col-span-7 space-y-6 text-slate-700 text-base md:text-lg leading-relaxed font-normal">
+            <div className="lg:col-span-7 space-y-6 text-slate-700 text-base md:text-lg leading-relaxed font-normal text-justify">
               <p>
                 <strong className="text-slate-900 font-bold">Indonesia’s textile sector presents a compelling opportunity:</strong> a substantial manufacturing base, strong export ambitions and growing domestic demand, alongside continued reliance on imported fabrics, fibres, materials and machinery. Intex Indonesia is designed to help bridge these interconnected markets and supply chains.
               </p>
@@ -145,7 +145,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight leading-snug">
                 The Complete Textile Value Chain Under One Roof
               </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-relaxed text-justify">
                 Intex Indonesia brings together international suppliers, regional manufacturers, sourcing professionals and decision-makers across the textile ecosystem.
               </p>
 
@@ -198,7 +198,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-xl font-black uppercase text-white tracking-tight leading-snug">
                 A Market Entering Its Next Growth Phase
               </h3>
-              <p className="text-sm font-normal text-white/70 leading-relaxed">
+              <p className="text-sm font-normal text-white/70 leading-relaxed text-justify">
                 With textile exports reaching USD 12.08 billion in 2025 and ambitious long-term export targets, Indonesia is working to strengthen its position in the global textile industry. Its evolving manufacturing landscape creates opportunities for businesses looking to participate in the sector’s next phase.
               </p>
             </div>
@@ -209,7 +209,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-xl font-black uppercase text-white tracking-tight leading-snug">
                 A Clear Supply-Chain Opportunity
               </h3>
-              <p className="text-sm font-normal text-white/70 leading-relaxed">
+              <p className="text-sm font-normal text-white/70 leading-relaxed text-justify">
                 The reported USD 3.76 billion fabric trade deficit and 92% dependence on imported textile machinery highlight areas where international capabilities remain important to Indonesia’s manufacturing ecosystem.
               </p>
             </div>
@@ -220,7 +220,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-xl font-black uppercase text-white tracking-tight leading-snug">
                 Modernisation and Industry Transformation
               </h3>
-              <p className="text-sm font-normal text-white/70 leading-relaxed">
+              <p className="text-sm font-normal text-white/70 leading-relaxed text-justify">
                 As Indonesian manufacturers pursue greater productivity, competitiveness and production efficiency, the demand for modern manufacturing capabilities and Industry 4.0-compatible solutions is becoming increasingly relevant. The government’s Making Indonesia 4.0 initiative provides a broader framework for industrial modernisation.
               </p>
             </div>
@@ -231,7 +231,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-xl font-black uppercase text-white tracking-tight leading-snug">
                 A Gateway to the Wider ASEAN Region
               </h3>
-              <p className="text-sm font-normal text-white/70 leading-relaxed">
+              <p className="text-sm font-normal text-white/70 leading-relaxed text-justify">
                 Located in Jakarta, Indonesia’s principal commercial centre, Intex Indonesia offers a strategic starting point for businesses exploring the country and the wider Southeast Asian market. Its significance lies not only in access to one national market, but also in the opportunity to build connections across a broader regional manufacturing network.
               </p>
             </div>
@@ -242,7 +242,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-xl font-black uppercase text-white tracking-tight leading-snug">
                 A Platform Built on Regional Experience
               </h3>
-              <p className="text-sm font-normal text-white/70 leading-relaxed max-w-3xl">
+              <p className="text-sm font-normal text-white/70 leading-relaxed text-justify">
                 Intex Indonesia builds on Intex’s established presence across South Asia, extending a proven regional exhibition platform into a new geography. The expansion reflects a larger ambition: to strengthen the links between textile markets, encourage cross-border industry engagement and create more connected opportunities for global textile trade.
               </p>
             </div>
@@ -274,7 +274,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-2xl sm:text-3xl font-black uppercase text-slate-900 tracking-tight">
                 1. Market Scale and Economic Contribution
               </h3>
-              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2">
+              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2 text-justify">
                 <p>
                   Indonesia’s textile market is valued at USD 40.65 billion in 2025 and is projected to reach USD 47.36 billion by 2031, registering a CAGR of 2.79%. The textile and textile products (TPT) industry contributes nearly 1% to Indonesia’s GDP, employs approximately 4 million workers and generates around USD 12 billion in annual exports.
                 </p>
@@ -289,7 +289,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-2xl sm:text-3xl font-black uppercase text-slate-900 tracking-tight">
                 2. Export Performance and Growth Ambitions
               </h3>
-              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2">
+              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2 text-justify">
                 <p>
                   Indonesia’s textile and apparel exports reached USD 12.08 billion in 2025, recording year-on-year growth of 3.55% and a trade surplus of USD 3.45 billion. Ready-made garment exports rose 2.65% to USD 7.26 billion, with the United States accounting for 56.4% of apparel export volume. The industry also recorded 6.36% growth in Q2 2026, signalling a strengthening recovery.
                 </p>
@@ -304,7 +304,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-2xl sm:text-3xl font-black uppercase text-slate-900 tracking-tight">
                 3. Import Dependence and the Supply-Chain Gap
               </h3>
-              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2">
+              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2 text-justify">
                 <p>
                   Despite its manufacturing strength, Indonesia continues to rely on international markets for significant portions of its textile requirements. Textile imports reached USD 8.57 billion in 2025, comprising USD 7.48 billion in textile fabrics and USD 1.09 billion in apparel and textile products. China remains the dominant supplier, followed by South Korea, Vietnam, Chinese Taipei, Hong Kong and India.
                 </p>
@@ -322,7 +322,7 @@ const IntexAseanPage: React.FC = () => {
               <h3 className="text-2xl sm:text-3xl font-black uppercase text-slate-900 tracking-tight">
                 4. A Growing Domestic Market
               </h3>
-              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2">
+              <div className="space-y-4 text-slate-700 text-base md:text-lg leading-relaxed pt-2 text-justify">
                 <p>
                   Indonesia’s apparel and footwear retail market reached IDR 201.2 trillion in 2025, supported by economic recovery, a growing middle-income segment and rising discretionary spending. The apparel market is projected to grow from USD 23.41 billion in 2025 to USD 31.22 billion by 2032, at a CAGR of 4.20%.
                 </p>
